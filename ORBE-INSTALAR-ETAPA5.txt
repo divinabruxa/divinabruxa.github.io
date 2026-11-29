@@ -1,0 +1,35 @@
+DIVINA BRUXA — A VERDADE DA ORBE — MACROETAPA 5 DE 8
+
+Base: etapa 4 já instalada em divinabruxa/divinabruxa.github.io (877f36f).
+Extraia o ZIP e envie os arquivos soltos à raiz do mesmo repositório.
+
+SUBSTITUIR JUNTOS:
+sw.js
+whit-alma-divina-core-v1.js
+whit-alma-divina-tiragens-v1.js
+whit-alma-divina-tiragens.test.mjs
+whit-alma-divina-modalidades-etapa4.test.mjs
+
+ADICIONAR:
+whit-alma-divina-mesas-etapa5.test.mjs
+
+Não altere app.js, index.html ou imagens. Não carregue os testes como scripts da página.
+Os arquivos ORBE-* são documentação/evidências que também podem ficar na raiz.
+
+Aguarde o GitHub Pages terminar a publicação. Reabra o site online para buscar a atualização. Uma aba antiga pode precisar ser fechada e reaberta. Não apague os dados do navegador: preserve Diário, preferências e leituras locais.
+
+CONFERIR:
+- Cruz Celta -> revele dez posições -> Aprofundar leitura -> Capítulos da tiragem.
+- Abra os três capítulos e confira como situação, raízes, postura e direção conversam.
+- Releia: a mesa e o capítulo aberto devem permanecer.
+- Com uma conta Premium legitimamente ativa, Mesa Real -> 78 cartas -> seis linhas, centro e relações entre linhas. Não altere armazenamento local para liberar acesso.
+- Na leitura completa da Mesa Real, cada linha contribui para a integração. Nos capítulos estão todos os pares horizontais e verticais revelados.
+- A Carta do Dia já salva continua igual.
+
+TESTAR EM CÓPIA LOCAL COM NODE 20+:
+node --test whit-alma-divina-*.test.mjs
+npm test
+
+Resultado desta entrega: 167 específicos aprovados. Suíte geral com 226 aprovados e as mesmas quatro falhas anteriores, em 230 testes. Logs completos no pacote.
+
+A Cruz Celta foi verificada na prévia Chrome. A renderização longa da Mesa Real foi verificada numa página local com dados sintéticos, sem alterar o acesso Premium. O fluxo Premium autenticado e iPhone/Safari real permanecem pendentes. Esta atualização não foi publicada pela assistente.

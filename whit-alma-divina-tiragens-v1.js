@@ -1,92 +1,166 @@
 /** Capítulos relacionais de Cruz Celta e Mesa Real. Não sorteia nem altera acesso. */
-import { WHIT_THEME_AXES } from './whit-alma-divina-base-v1.js';
 import { WHIT_SPREADS } from './whit-alma-divina-posicoes-v1.js';
-export const WHIT_SPREAD_NARRATIVE_VERSION='1.1.0';
+export const WHIT_SPREAD_NARRATIVE_VERSION='1.2.0';
 const lower=s=>s.charAt(0).toLocaleLowerCase('pt-BR')+s.slice(1);
-const unique=list=>[...new Set(list.filter(Boolean))];
-const natural=list=>list.length<2?list.join(''):list.slice(0,-1).join(', ')+' e '+list.at(-1);
 function ordered(layout){return [...layout.contexts].sort((a,b)=>a.position.index-b.position.index);}
-function themes(contexts){const counts=new Map();for(const c of contexts)for(const t of c.card.themes)counts.set(t,(counts.get(t)||0)+1);return [...counts].sort((a,b)=>b[1]-a[1]).slice(0,3).map(([t])=>WHIT_THEME_AXES[t]).filter(Boolean);}
-function chapter({key,label,contexts,links=[],frame,closing}){
-  if(!contexts.length)return null;
-  const first=contexts[0],last=contexts.at(-1);
-  const transition=unique(links.filter(l=>l.kind==='transition').map(l=>l.narrative)).slice(0,2);
-  const contrasts=contexts.find(c=>['challenge','cost','hopeFear'].includes(c.position.role))||contexts.find(c=>c.card.themes.some(t=>['ruptura','conflito','incerteza','dor','apego'].includes(t)))||first;
-  const dialogue=transition.length?transition.join(' '):`A força de ${first.card.strength} encontra a exigência de ${last.card.strength}. Essa aproximação pede cuidado com o risco de ${contrasts.card.tension}.`;
-  const paragraphs=[
-    `${frame} A imagem de abertura mostra que ${lower(first.card.scene)}. ${first.functionText} O conjunto deste capítulo convida a ${natural(themes(contexts))}; esses temas pertencem às imagens presentes, sem preencher as posições que ainda não foram reveladas.`,
-    `${dialogue} O contraste não precisa ser resolvido por uma frase otimista. Pode indicar a diferença entre o que se deseja preservar e o que precisa de outra forma para continuar. A força de ${contrasts.card.strength} pede medida quando encontra o risco de ${contrasts.card.tension}.`,
-    `${closing} Uma atitude a considerar é: ${lower(last.card.action)}. Compare essa proposta com as condições reais da pergunta. O valor do capítulo está em perceber uma relação e localizar um gesto possível, sem transformar a história em um resultado inevitável.`
-  ];
-  return {key,label,positions:contexts.map(c=>c.position.index),canonicalIds:contexts.map(c=>c.card.canonicalId),paragraphs,text:paragraphs.join('\n\n')};
+function contextAt(layout,index){return layout.contexts.find(c=>c.position.index===index);}
+function linkEnds(layout,link){return [contextAt(layout,link.fromPosition),contextAt(layout,link.toPosition)];}
+function spatialPair(layout,link,{compact=false}={}){
+  const [a,b]=linkEnds(layout,link);
+  if(!a||!b)throw new Error('Relação sem cartas reveladas.');
+  if(compact){
+    if(link.kind==='reinforcement')return `A força de ${a.card.strength} encontra eco em ${b.card.strength}; o cuidado é ${b.card.tension}.`;
+    if(link.kind==='transition')return `Uma passagem aproxima ${a.card.strength} de ${b.card.strength}; vale observar o risco de ${b.card.tension}.`;
+    return `A força de ${a.card.strength} precisa de medida ao encontrar ${b.card.strength}; o cuidado é ${b.card.tension}.`;
+  }
+  return `Entre “${a.position.label.toLocaleLowerCase('pt-BR')}” e “${b.position.label.toLocaleLowerCase('pt-BR')}”, ${lower(a.card.scene)}. Ao lado, ${lower(b.card.scene)}. ${link.narrative}`;
+}
+function chapterRecord({key,label,contexts,links,paragraphs}){
+  const positions=contexts.map(c=>c.position.index);
+  return {key,label,positions,canonicalIds:contexts.map(c=>c.card.canonicalId),
+    relatedPositions:[...new Set([...positions,...links.flatMap(l=>[l.fromPosition,l.toPosition])])].sort((a,b)=>a-b),
+    links:links.map(l=>({fromPosition:l.fromPosition,toPosition:l.toPosition,from:l.from,to:l.to,kind:l.kind})),
+    paragraphs,text:paragraphs.join('\n\n')};
+}
+function celticStatement(c){
+  const image=lower(c.card.scene),strength=c.card.strength,risk=c.card.tension;
+  switch(c.position.index){
+    case 0:return `A situação presente é simbolizada pela cena em que ${image}; sua força é ${strength}.`;
+    case 1:return `O desafio que atravessa pede atenção ao risco de ${risk}; a força de ${strength} deve ser examinada por esse limite.`;
+    case 2:return `A intenção procura ${strength}, mas precisa verificar o risco de ${risk}.`;
+    case 3:return `Como base simbólica, ${image}; essa sustentação pode oferecer ${strength}, sem afirmar uma causa conhecida da sua vida.`;
+    case 4:return `O padrão que se afasta evoca ${c.card.symbol}; a passagem pede distinguir ${strength} do risco de ${risk}, sem declarar que esse passado aconteceu.`;
+    case 5:return `O movimento possível aparece quando ${image}; a possibilidade de ${strength} precisa de condições e atenção ao risco de ${risk}.`;
+    case 6:return `Uma postura a explorar encontra apoio em ${strength}; uma proposta de participação é esta: ${lower(c.card.action)}.`;
+    case 7:return `No ambiente simbólico, ${image}; a tensão de ${risk} sugere o que conversar ou verificar, sem conhecer os pensamentos de outras pessoas.`;
+    case 8:return `As expectativas aproximam o desejo de ${strength} do receio de ${risk}; nenhum dos dois é evidência de um acontecimento.`;
+    case 9:return `A direção recebe o percurso numa proposta: ${lower(c.card.action)}. A força de ${strength} deve responder às tensões anteriores, sem decidir um destino.`;
+    default:throw new Error('Posição celta inválida.');
+  }
 }
 function celtic(layout){
-  const all=ordered(layout),select=ids=>all.filter(c=>ids.includes(c.position.index));
   const groups=[
-    {key:'celtic-knot',label:'O nó central',ids:[0,1],frame:'O nó central reúne a situação presente e aquilo que a atravessa. A segunda imagem é uma tensão, não um anúncio de desastre.',closing:'Antes de procurar uma conclusão, observe o que essa tensão muda na forma de participar da situação.'},
-    {key:'celtic-roots',label:'Raízes e movimento',ids:[2,3,4,5],frame:'Intenção, base, passado e movimento possível dialogam sem se tornarem uma biografia conhecida. O passado é uma função simbólica; o futuro é uma possibilidade.',closing:'Uma passagem ganha sentido quando reconhece o que oferece sustentação e o que está deixando de servir.'},
-    {key:'celtic-direction',label:'Postura, vínculos e direção',ids:[6,7,8,9],frame:'Postura, ambiente, expectativas e direção mostram como uma escolha pode conversar com o contexto. A mesa não conhece pensamentos privados de outras pessoas.',closing:'A síntese recebe o percurso inteiro. Um conselho só se torna útil quando respeita a tensão da mesa e os limites da situação.'}
+    {key:'celtic-knot',label:'O nó central',ids:[0,1],frame:'O nó central aproxima a situação e aquilo que a atravessa. A segunda carta exige rever a expressão da primeira; não anuncia um desastre.'},
+    {key:'celtic-roots',label:'Raízes e movimento',ids:[2,3,4,5],frame:'Intenção, base, padrão que se afasta e movimento possível conversam com o nó central. O passado permanece uma lente simbólica, e o futuro uma possibilidade.'},
+    {key:'celtic-direction',label:'Postura, vínculos e direção',ids:[6,7,8,9],frame:'Postura, ambiente, expectativas e direção precisam responder ao que já apareceu. A casa final não apaga o desafio, não conhece sentimentos privados e não garante um resultado.'}
   ];
-  return groups.map(g=>{
-    const result=chapter({...g,contexts:select(g.ids),links:layout.links.filter(l=>g.ids.includes(l.fromPosition)&&g.ids.includes(l.toPosition))});
-    if(!result)return null;
-    const get=i=>all.find(c=>c.position.index===i);
-    const segments=g.key==='celtic-roots'
-      ? [get(2)&&`A intenção procura ${get(2).card.strength}.`,get(3)&&`Como base simbólica, ${lower(get(3).card.scene)}.`,get(4)&&`O padrão que se afasta evoca ${get(4).card.symbol}.`,get(5)&&`O movimento possível pede cuidado com ${get(5).card.tension}.`]
-      : g.key==='celtic-direction'
-      ? [get(6)&&`Uma postura a explorar encontra força em ${get(6).card.strength}.`,get(7)&&`No ambiente simbólico, ${lower(get(7).card.scene)}.`,get(8)&&`As expectativas pedem distinguir ${get(8).card.strength} do risco de ${get(8).card.tension}.`,get(9)&&`A direção reúne esse contraste numa proposta: ${lower(get(9).card.action)}.`]
-      : [];
-    if(segments.some(Boolean)){result.paragraphs.splice(1,0,segments.filter(Boolean).join(' '));result.text=result.paragraphs.join('\n\n');}
-    return result;
-  }).filter(Boolean);
+  return groups.flatMap(g=>{
+    const contexts=g.ids.map(i=>contextAt(layout,i)).filter(Boolean);
+    if(!contexts.length)return [];
+    const selected=new Set(g.ids);
+    const links=layout.links.filter(l=>g.key==='celtic-knot'
+      ?l.fromPosition===0&&l.toPosition===1
+      :selected.has(l.fromPosition)||selected.has(l.toPosition));
+    const pairs=links.map(l=>spatialPair(layout,l));
+    const paragraphs=[g.frame,contexts.map(celticStatement).join(' '),
+      ...(pairs.length?[`As funções presentes podem ser relacionadas assim: ${pairs.join(' ')}`]:['Ainda não há uma relação revelada para esta parte. As casas ocultas permanecem sem interpretação.']),
+      'Compare o que estas imagens aproximam e o que mantêm em tensão. Uma direção útil precisa respeitar as condições da pergunta; não basta escolher a frase mais confortável.'];
+    return [chapterRecord({...g,contexts,links,paragraphs})];
+  });
+}
+function royalLineIntegration(layout,contexts){
+  const segments=[];
+  for(let i=0;i<contexts.length;i++){
+    const a=contexts[i],b=contexts[i+1];
+    const link=b&&layout.links.find(l=>l.fromPosition===a.position.index&&l.toPosition===b.position.index&&b.position.column===a.position.column+1);
+    if(link){segments.push(spatialPair(layout,link,{compact:true}));i++;}
+    else segments.push(`A força de ${a.card.strength} pede medida diante do risco de ${a.card.tension}.`);
+  }
+  return `Na linha ${contexts[0].position.row}, ${segments.map((s,i)=>i? s:lower(s)).join(' ')} Essas necessidades coexistem na linha; uma imagem não prevê o que acontecerá depois da outra.`;
 }
 function royal(layout){
   const all=ordered(layout),chapters=[];
   for(let row=1;row<=6;row++){
     const contexts=all.filter(c=>c.position.row===row);
+    if(!contexts.length)continue;
     const positions=new Set(contexts.map(c=>c.position.index));
-    const c=chapter({key:'royal-row-'+row,label:`Linha ${row} · os fios desta passagem`,contexts,
-      links:layout.links.filter(l=>positions.has(l.fromPosition)&&positions.has(l.toPosition)),
-      frame:`Nesta linha, ${contexts.length} ${contexts.length===1?'imagem foi revelada':'imagens foram reveladas'}. A linha é uma sequência espacial, sem representar um mês ou uma área fixa da vida.`,
-      closing:'Observe como as imagens se aproximam ou mudam de tom ao longo da linha. A última casa não é um destino; participa do contraste e da direção deste capítulo.'});
-    if(c)chapters.push(c);
+    const links=layout.links.filter(l=>positions.has(l.fromPosition)&&positions.has(l.toPosition));
+    const connected=new Set(links.flatMap(l=>[l.fromPosition,l.toPosition]));
+    const isolated=contexts.filter(c=>!connected.has(c.position.index));
+    const paragraphs=[`Nesta linha, ${contexts.length} ${contexts.length===1?'imagem foi revelada':'imagens foram reveladas'}. A posição é espacial; a linha não representa um mês nem uma área fixa da vida.`,
+      royalLineIntegration(layout,contexts),
+      ...links.map(l=>spatialPair(layout,l)),
+      ...isolated.map(c=>`Uma imagem ainda sem vizinha revelada mostra que ${lower(c.card.scene)}. Sua força de ${c.card.strength} pede cuidado com ${c.card.tension}; nenhuma vizinhança oculta é preenchida.`),
+      'Repare onde duas necessidades se apoiam e onde exigem outra medida. A leitura da linha recebe todas as cartas reveladas, sem transformar cada casa numa definição isolada ou a última num destino.'];
+    chapters.push(chapterRecord({key:'royal-row-'+row,label:`Linha ${row} · os fios desta passagem`,contexts,links,paragraphs}));
   }
   const center=all.filter(c=>[32,45].includes(c.position.index));
-  if(center.length)chapters.push(chapter({key:'royal-center',label:'O centro da mesa',contexts:center,
-    links:layout.links.filter(l=>l.fromPosition===32&&l.toPosition===45),
-    frame:'O centro geométrico fica entre duas linhas. As imagens efetivamente presentes ali oferecem um ponto de aproximação entre os fios da mesa; não representam uma autoridade superior às demais.',
-    closing:'Compare o centro com os padrões das linhas antes de tratá-lo como a resposta principal.'}));
+  if(center.length){
+    const links=layout.links.filter(l=>l.fromPosition===32&&l.toPosition===45);
+    const paragraphs=['O centro geométrico fica entre duas linhas e oferece uma referência de comparação, sem autoridade sobre o restante da mesa.',
+      ...center.map(c=>`Na posição ${c.position.label.toLocaleLowerCase('pt-BR')}, ${lower(c.card.scene)}. O símbolo “${c.card.symbol}” aproxima a força de ${c.card.strength} do risco de ${c.card.tension}.`),
+      ...(links.length?links.map(l=>spatialPair(layout,l)):['A outra casa central ainda não está revelada; o encontro das duas permanece aberto.']),
+      'Compare o centro com as necessidades das seis linhas. Ele pode orientar uma pergunta sem substituir a diversidade das outras regiões.'];
+    chapters.push(chapterRecord({key:'royal-center',label:'O centro da mesa',contexts:center,links,paragraphs}));
+  }
   const vertical=layout.links.filter(l=>l.toPosition-l.fromPosition===13);
   if(vertical.length){
-    const strongest=vertical.find(l=>l.kind==='transition')||vertical.find(l=>l.kind==='contrast')||vertical[0];
-    const selected=all.filter(c=>[strongest.fromPosition,strongest.toPosition].includes(c.position.index));
-    chapters.push(chapter({key:'royal-crossings',label:'Relações entre as linhas',contexts:selected,links:[strongest],
-      frame:'As vizinhanças verticais aproximam imagens de linhas diferentes. Uma relação selecionada ajuda a ler o contraste; ela não substitui as outras relações da mesa.',
-      closing:`Neste ponto, as posições ${selected.map(c=>c.position.label).join(' e ')} dialogam espacialmente. Confira como esse diálogo se aproxima dos temas que reaparecem nas outras linhas.`}));
+    const ids=new Set(vertical.flatMap(l=>[l.fromPosition,l.toPosition]));
+    const paragraphs=['As relações entre linhas percorrem as vizinhas verticais reveladas. Cada coluna é uma comparação espacial, não uma hierarquia entre pessoas nem uma previsão cronológica.'];
+    for(let column=1;column<=13;column++){
+      const links=vertical.filter(l=>contextAt(layout,l.fromPosition).position.column===column);
+      if(!links.length)continue;
+      paragraphs.push(`Coluna ${column}. `+links.map(l=>{const [a,b]=linkEnds(layout,l);return `Entre as linhas ${a.position.row} e ${b.position.row}, ${lower(spatialPair(layout,l,{compact:true}))}`;}).join(' '));
+    }
+    paragraphs.push('Estas aproximações percorrem todas as vizinhanças verticais presentes. Nenhuma coluna precisa dar a mesma resposta que outra; observe o que muda de expressão e confira como isso conversa com as linhas horizontais.');
+    chapters.push(chapterRecord({key:'royal-crossings',label:'Relações entre as linhas',contexts:all.filter(c=>ids.has(c.position.index)),links:vertical,paragraphs}));
   }
   return chapters;
 }
+function spatialScore(layout,link){
+  const [a,b]=linkEnds(layout,link);
+  return (link.kind==='transition'?4:link.kind==='contrast'?2:1)+[a,b].reduce((sum,c)=>sum+c.card.themes.filter(t=>['ruptura','conflito','incerteza','dor','sobrecarga','limite'].includes(t)).length,0);
+}
+function spatialHighlights(layout){
+  const sorted=[...layout.links].sort((a,b)=>spatialScore(layout,b)-spatialScore(layout,a)||a.fromPosition-b.fromPosition||a.toPosition-b.toPosition);
+  return sorted.filter((link,index)=>index===0||Math.floor(link.fromPosition/13)!==Math.floor(sorted[0].fromPosition/13)).slice(0,2);
+}
+function celticOverview(layout,{includeDirection=true}={}){
+  const get=i=>contextAt(layout,i),parts=[];
+  if(get(0))parts.push(`A situação encontra força em ${get(0).card.strength}.`);
+  if(get(1))parts.push(`O desafio pede cuidado com ${get(1).card.tension}.`);
+  if(get(2))parts.push(`A intenção procura ${get(2).card.strength}.`);
+  if(get(3))parts.push(`Como base, a imagem oferece ${get(3).card.strength}.`);
+  if(get(4))parts.push(`O padrão que se afasta evoca ${get(4).card.symbol}.`);
+  if(get(5))parts.push(`O movimento possível precisa distinguir ${get(5).card.strength} do risco de ${get(5).card.tension}.`);
+  if(get(6))parts.push(`A postura pode explorar ${get(6).card.strength}.`);
+  if(get(7))parts.push(`O ambiente simbólico convida a verificar ${get(7).card.strength}, sem presumir disponibilidade real.`);
+  if(get(8))parts.push(`As expectativas pedem cuidado com ${get(8).card.tension}.`);
+  if(get(9)&&includeDirection)parts.push(`A direção propõe: ${lower(get(9).card.action)}.`);
+  return parts.join(' ');
+}
+function spatialCounsel(layout,highlights){
+  if(layout.spreadId==='cruz-celta'){
+    const direction=contextAt(layout,9);
+    return direction?`${direction.card.action}. Para avaliar essa proposta no conjunto, considere: ${celticOverview(layout,{includeDirection:false})} Compare esse gesto com as condições reais da pergunta, sem tomar a posição final como garantia.`:'A casa de síntese e direção ainda não foi revelada. Observe as funções presentes sem antecipar o desfecho; por enquanto, cuide de uma necessidade que você reconhece na realidade.';
+  }
+  if(!highlights.length)return `Ainda não há uma vizinhança revelada para integrar. A imagem simbólica “${ordered(layout)[0].card.symbol}” oferece um foco de observação, sem preencher o restante da mesa.`;
+  const [a,b]=linkEnds(layout,highlights[0]);
+  return `Na relação entre ${a.position.label.toLocaleLowerCase('pt-BR')} e ${b.position.label.toLocaleLowerCase('pt-BR')}, considere duas atitudes: ${lower(a.card.action)}; ${lower(b.card.action)}. O cuidado com ${b.card.tension} ajuda a ajustar a medida. Confira se essa proposta também cabe nas outras linhas e nas condições da pergunta; a vizinhança destacada não decide pela mesa inteira.`;
+}
 function enrichSpatialSpread(text,layout){
   if(!['cruz-celta','mesa-real'].includes(layout.spreadId))return text;
-  const all=ordered(layout),total=layout.spreadId==='cruz-celta'?10:78,complete=all.length===total;
-  const chapters=layout.spreadId==='cruz-celta'?celtic(layout):royal(layout);
-  const themeText=natural(themes(all));
-  const present=all.find(c=>c.position.index===0),obstacle=all.find(c=>c.position.index===1);
-  const knot=present&&obstacle?`A situação encontra força em ${present.card.strength}, mas é atravessada pelo risco de ${obstacle.card.tension}.`:present?present.functionText:'';
-  const summary=layout.spreadId==='cruz-celta'
-    ? `A Cruz Celta reúne uma tensão central, suas raízes e uma direção possível. ${knot} ${complete?'As dez posições estão presentes.':'A história está em formação: '+all.length+' de dez posições foram reveladas.'} Os temas que atravessam a composição convidam a ${themeText}. ${text.tendencyText} ${text.counselText}`
-    : `A Mesa Real reúne fios que precisam ser observados juntos. ${complete?'As 78 cartas estão presentes.':'A mesa está em formação: '+all.length+' de 78 cartas foram reveladas.'} Entre as imagens reveladas, os temas recorrentes convidam a ${themeText}. ${text.tendencyText} ${text.counselText}`;
-  // Cada fio de linha contribui para a integração, sem transformar 78 cartas em 78 definições.
-  const integration=layout.spreadId==='mesa-real'
-    ? `Na leitura conjunta, ${chapters.filter(c=>c.key.startsWith('royal-row')).map(c=>`a linha ${c.key.split('-').at(-1)} convida a ${natural(themes(all.filter(x=>c.positions.includes(x.position.index))))}`).join('; ')}. Essas recorrências não apagam as diferenças de uma linha para outra. Elas ajudam a reconhecer onde um tema insiste, onde muda de expressão e onde encontra contraste. Uma predominância não define a personalidade de ninguém: descreve o repertório simbólico desta mesa.`
-    : `Para integrar a Cruz Celta, não basta olhar apenas a posição final. O desafio modifica a forma de ler a situação; a base e o passado ajudam a explorar o que sustenta ou antecede o movimento; postura, ambiente e expectativas mostram o que precisa ser considerado antes de concluir. As posições ainda ocultas não recebem uma história inventada. Quando todas estiverem presentes, a direção poderá ser comparada ao percurso inteiro.`;
-  const bridge=`A leitura profunda nasce dessa comparação. Se um capítulo parece pedir avanço e outro pede pausa, vale perguntar o que deve avançar e o que precisa de tempo. Duas necessidades podem coexistir sem que uma delas torne a outra falsa. A mente separa interpretação e evidência; o amor examina reciprocidade e limite; a atitude encontra escala possível; a espiritualidade dá linguagem à passagem. ${text.closing}`;
-  const paragraphs=[...text.paragraphs,integration,bridge];
-  const responses={...text.depthResponses,...Object.fromEntries(chapters.map(c=>[c.key,c.text]))};
-  responses.complete=[text.symbolicNotice||'Uma história simbólica criada a partir do Tarot para inspirar reflexão.',...paragraphs].join('\n\n');
-  return {...text,essence:'Ficção simbólica para reflexão. '+summary,paragraphs,story:paragraphs.join('\n\n'),depthResponses:responses,
-    depthOptions:[...text.depthOptions.filter(o=>o.key!=='positions'),...chapters.map(c=>({key:c.key,label:c.label}))],
-    chapters,spreadProfile:{version:WHIT_SPREAD_NARRATIVE_VERSION,total,revealed:all.length,complete,coveredCanonicalIds:all.map(c=>c.card.canonicalId),spatialRelations:layout.links.length}
+  const all=ordered(layout),isRoyal=layout.spreadId==='mesa-real',total=isRoyal?78:10,complete=all.length===total;
+  const chapters=isRoyal?royal(layout):celtic(layout);
+  const highlights=spatialHighlights(layout);
+  const integration=isRoyal
+    ? chapters.filter(c=>c.key.startsWith('royal-row')).map(c=>c.paragraphs[1])
+    : chapters.map(c=>c.paragraphs[1]).concat(layout.links.map(l=>spatialPair(layout,l,{compact:true})));
+  const overview=isRoyal
+    ? [chapters.find(c=>c.key==='royal-center')?.paragraphs.slice(1,3).join(' '),...highlights.map(l=>spatialPair(layout,l,{compact:true}))].filter(Boolean).join(' ')||`A imagem simbólica “${all[0].card.symbol}” está presente; as relações ainda precisam ser reveladas.`
+    : celticOverview(layout);
+  const status=complete?(isRoyal?'As 78 cartas estão presentes.':'As dez posições estão presentes.'):`A mesa está em formação: ${all.length} de ${total} posições foram reveladas.`;
+  const counsel=spatialCounsel(layout,highlights);
+  const action=text.depthResponses.action+'\n\n'+counsel;
+  const paragraphs=[...text.paragraphs.map(p=>p===text.depthResponses.action?action:p),...integration,
+    'Integrar não é escolher a imagem mais agradável. Compare onde o conjunto oferece sustentação, onde pede limite e que atitude pode ser conferida no cotidiano. A interpretação pode fazer sentido sem se tornar uma prova sobre acontecimentos ou pessoas.'];
+  const responses={...text.depthResponses,action,...Object.fromEntries(chapters.map(c=>[c.key,c.text]))};
+  responses.complete=[text.symbolicNotice,...paragraphs].join('\n\n');
+  return {...text,essence:`Leitura simbólica para reflexão. ${status} ${overview} A síntese é uma possibilidade de compreensão, sem garantir um resultado.`,
+    paragraphs,story:paragraphs.join('\n\n'),counselText:counsel,depthResponses:responses,
+    depthOptions:[...text.depthOptions.filter(o=>o.key!=='positions'),...chapters.map(c=>({key:c.key,label:c.label}))],chapters,
+    spreadProfile:{version:WHIT_SPREAD_NARRATIVE_VERSION,total,revealed:all.length,complete,coveredCanonicalIds:all.map(c=>c.card.canonicalId),spatialRelations:layout.links.length},
+    spatialProfile:{version:'1.0.0',coveredPositions:all.map(c=>c.position.index),horizontalRelations:isRoyal?layout.links.filter(l=>l.toPosition-l.fromPosition===1).length:0,verticalRelations:isRoyal?layout.links.filter(l=>l.toPosition-l.fromPosition===13).length:0,highlights:highlights.map(l=>({fromPosition:l.fromPosition,toPosition:l.toPosition})),integrationSections:integration}
   };
 }
 
@@ -152,13 +226,14 @@ function applyMethodGuide(text,layout){
     };
     practice=[branch('A',1,2),branch('B',3,4),action?`Como critério simbólico, ${lower(action.card.action)}.`:'A casa do critério ainda não foi revelada.',guide.question].join(' ');
   }
-  const methodText=[guide.frame,status,...sections.map(s=>s.text),practice].join('\n\n');
+  if(text.spatialProfile)practice=text.counselText;
+  const methodText=[guide.frame,status,...sections.map(s=>s.text),practice,...(text.spatialProfile?[guide.question]:[])].join('\n\n');
   const oldAction=text.depthResponses.action;
-  const actionText=oldAction+'\n\n'+practice;
+  const actionText=text.spatialProfile?oldAction:oldAction+'\n\n'+practice;
   const paragraphs=[guide.frame,...text.paragraphs.map(p=>p===oldAction?actionText:p),...sections.map(s=>s.text)];
   const responses={...text.depthResponses,action:actionText,method:methodText};
   responses.complete=[text.symbolicNotice||'Leitura simbólica para reflexão.',...paragraphs].join('\n\n');
-  return {...text,title:guide.name+' · '+text.title,essence:text.essence+' '+status+' '+guide.frame,
+  return {...text,title:guide.name+' · '+text.title,essence:text.essence+' '+(text.spatialProfile?'':status+' ')+guide.frame,
     paragraphs,story:paragraphs.join('\n\n'),counselText:practice,
     depthResponses:responses,depthOptions:[...text.depthOptions,{key:'method',label:'O sentido desta tiragem'}],
     methodSections:sections,methodProfile:{version:WHIT_SPREAD_NARRATIVE_VERSION,id:layout.spreadId,total,revealed:all.length,complete,integration:guide.integration||'positions',coveredPositions:[...new Set(sections.flatMap(s=>s.positions))]}

@@ -1,0 +1,1208 @@
+{
+  "baseline": "877f36f",
+  "gateway": "alma-divina-1.6.0",
+  "spatialAdapter": "1.2.0",
+  "spatialProfile": "1.0.0",
+  "files": [
+    {
+      "name": "sw.js",
+      "bytes": 3331,
+      "sha256": "b66b289406b615ebd2031f2e2c9a858197d6344e0ce703bf79e6106d831b1890",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-core-v1.js",
+      "bytes": 8853,
+      "sha256": "65e36dc67273d9a2d28eac9a8a8355863c7c88078a3754ad3f89da79b3578e98",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-tiragens-v1.js",
+      "bytes": 33036,
+      "sha256": "65187aea635ab897513dfc39f7870e7bc8740c3f45ccf4c8d3836e00f35ff11f",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-tiragens.test.mjs",
+      "bytes": 5385,
+      "sha256": "af73d572b29629bd89ca3196dba2fa05e0c3e4ec8a1711f2455167107cdc70c7",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-modalidades-etapa4.test.mjs",
+      "bytes": 10170,
+      "sha256": "e8b15527a57b2ef5696d0171bc96c90fc1689571036e2d0f4da8fa76aea9620b",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-mesas-etapa5.test.mjs",
+      "bytes": 10803,
+      "sha256": "f2b769b18edc4c622bb9c1e37f647c469a0d909cdb33812b1a09fd0f63c6b7aa",
+      "syntaxPassed": true
+    }
+  ],
+  "specificTests": {
+    "total": 167,
+    "pass": 167,
+    "fail": 0
+  },
+  "generalTests": {
+    "total": 230,
+    "pass": 226,
+    "fail": 4,
+    "failuresPreexisting": true
+  },
+  "horizontalRelations": 72,
+  "verticalRelations": 65,
+  "uniqueSpatialRelations": 137,
+  "celticMutations": [
+    {
+      "position": 0,
+      "summaryChanged": true,
+      "counselChanged": true,
+      "bodyChanged": true
+    },
+    {
+      "position": 1,
+      "summaryChanged": true,
+      "counselChanged": true,
+      "bodyChanged": true
+    },
+    {
+      "position": 2,
+      "summaryChanged": true,
+      "counselChanged": true,
+      "bodyChanged": true
+    },
+    {
+      "position": 3,
+      "summaryChanged": true,
+      "counselChanged": true,
+      "bodyChanged": true
+    },
+    {
+      "position": 4,
+      "summaryChanged": true,
+      "counselChanged": true,
+      "bodyChanged": true
+    },
+    {
+      "position": 5,
+      "summaryChanged": true,
+      "counselChanged": true,
+      "bodyChanged": true
+    },
+    {
+      "position": 6,
+      "summaryChanged": true,
+      "counselChanged": true,
+      "bodyChanged": true
+    },
+    {
+      "position": 7,
+      "summaryChanged": true,
+      "counselChanged": true,
+      "bodyChanged": true
+    },
+    {
+      "position": 8,
+      "summaryChanged": true,
+      "counselChanged": true,
+      "bodyChanged": true
+    },
+    {
+      "position": 9,
+      "summaryChanged": true,
+      "counselChanged": true,
+      "bodyChanged": true
+    }
+  ],
+  "rowMutations": [
+    {
+      "position": 0,
+      "swappedWith": 1,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 1,
+      "swappedWith": 2,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 2,
+      "swappedWith": 3,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 3,
+      "swappedWith": 4,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 4,
+      "swappedWith": 5,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 5,
+      "swappedWith": 6,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 6,
+      "swappedWith": 7,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 7,
+      "swappedWith": 8,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 8,
+      "swappedWith": 9,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 9,
+      "swappedWith": 10,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 10,
+      "swappedWith": 11,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 11,
+      "swappedWith": 12,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 12,
+      "swappedWith": 11,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 13,
+      "swappedWith": 14,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 14,
+      "swappedWith": 15,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 15,
+      "swappedWith": 16,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 16,
+      "swappedWith": 17,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 17,
+      "swappedWith": 18,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 18,
+      "swappedWith": 19,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 19,
+      "swappedWith": 20,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 20,
+      "swappedWith": 21,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 21,
+      "swappedWith": 22,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 22,
+      "swappedWith": 23,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 23,
+      "swappedWith": 24,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 24,
+      "swappedWith": 25,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 25,
+      "swappedWith": 24,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 26,
+      "swappedWith": 27,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 27,
+      "swappedWith": 28,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 28,
+      "swappedWith": 29,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 29,
+      "swappedWith": 30,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 30,
+      "swappedWith": 31,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 31,
+      "swappedWith": 32,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 32,
+      "swappedWith": 33,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 33,
+      "swappedWith": 34,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 34,
+      "swappedWith": 35,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 35,
+      "swappedWith": 36,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 36,
+      "swappedWith": 37,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 37,
+      "swappedWith": 38,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 38,
+      "swappedWith": 37,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 39,
+      "swappedWith": 40,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 40,
+      "swappedWith": 41,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 41,
+      "swappedWith": 42,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 42,
+      "swappedWith": 43,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 43,
+      "swappedWith": 44,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 44,
+      "swappedWith": 45,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 45,
+      "swappedWith": 46,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 46,
+      "swappedWith": 47,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 47,
+      "swappedWith": 48,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 48,
+      "swappedWith": 49,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 49,
+      "swappedWith": 50,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 50,
+      "swappedWith": 51,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 51,
+      "swappedWith": 50,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 52,
+      "swappedWith": 53,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 53,
+      "swappedWith": 54,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 54,
+      "swappedWith": 55,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 55,
+      "swappedWith": 56,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 56,
+      "swappedWith": 57,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 57,
+      "swappedWith": 58,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 58,
+      "swappedWith": 59,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 59,
+      "swappedWith": 60,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 60,
+      "swappedWith": 61,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 61,
+      "swappedWith": 62,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 62,
+      "swappedWith": 63,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 63,
+      "swappedWith": 64,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 64,
+      "swappedWith": 63,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 65,
+      "swappedWith": 66,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 66,
+      "swappedWith": 67,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 67,
+      "swappedWith": 68,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 68,
+      "swappedWith": 69,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 69,
+      "swappedWith": 70,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": true
+    },
+    {
+      "position": 70,
+      "swappedWith": 71,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 71,
+      "swappedWith": 72,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 72,
+      "swappedWith": 73,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 73,
+      "swappedWith": 74,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 74,
+      "swappedWith": 75,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 75,
+      "swappedWith": 76,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 76,
+      "swappedWith": 77,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    },
+    {
+      "position": 77,
+      "swappedWith": 76,
+      "bodyChanged": true,
+      "lineChanged": true,
+      "verticalChanged": true,
+      "otherLinesStable": true,
+      "summaryChanged": false
+    }
+  ],
+  "dayRegression": [
+    {
+      "id": "00-o-louco",
+      "unchanged": true
+    },
+    {
+      "id": "01-o-mago",
+      "unchanged": true
+    },
+    {
+      "id": "02-a-sacerdotisa",
+      "unchanged": true
+    },
+    {
+      "id": "03-a-imperatriz",
+      "unchanged": true
+    },
+    {
+      "id": "04-o-imperador",
+      "unchanged": true
+    },
+    {
+      "id": "05-o-hierofante",
+      "unchanged": true
+    },
+    {
+      "id": "06-os-enamorados",
+      "unchanged": true
+    },
+    {
+      "id": "07-o-carro",
+      "unchanged": true
+    },
+    {
+      "id": "08-a-forca",
+      "unchanged": true
+    },
+    {
+      "id": "09-o-eremita",
+      "unchanged": true
+    },
+    {
+      "id": "10-a-roda-da-fortuna",
+      "unchanged": true
+    },
+    {
+      "id": "11-a-justica",
+      "unchanged": true
+    },
+    {
+      "id": "12-o-pendurado",
+      "unchanged": true
+    },
+    {
+      "id": "13-a-morte",
+      "unchanged": true
+    },
+    {
+      "id": "14-a-temperanca",
+      "unchanged": true
+    },
+    {
+      "id": "15-o-diabo",
+      "unchanged": true
+    },
+    {
+      "id": "16-a-torre",
+      "unchanged": true
+    },
+    {
+      "id": "17-a-estrela",
+      "unchanged": true
+    },
+    {
+      "id": "18-a-lua",
+      "unchanged": true
+    },
+    {
+      "id": "19-o-sol",
+      "unchanged": true
+    },
+    {
+      "id": "20-o-julgamento",
+      "unchanged": true
+    },
+    {
+      "id": "21-o-mundo",
+      "unchanged": true
+    },
+    {
+      "id": "22-as-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "23-2-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "24-3-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "25-4-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "26-5-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "27-6-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "28-7-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "29-8-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "30-9-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "31-10-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "32-pajem-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "33-cavaleiro-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "34-rainha-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "35-rei-de-copas",
+      "unchanged": true
+    },
+    {
+      "id": "36-as-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "37-2-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "38-3-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "39-4-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "40-5-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "41-6-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "42-7-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "43-8-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "44-9-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "45-10-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "46-pajem-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "47-cavaleiro-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "48-rainha-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "49-rei-de-espadas",
+      "unchanged": true
+    },
+    {
+      "id": "50-as-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "51-2-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "52-3-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "53-4-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "54-5-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "55-6-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "56-7-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "57-8-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "58-9-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "59-10-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "60-pajem-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "61-cavaleiro-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "62-rainha-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "63-rei-de-paus",
+      "unchanged": true
+    },
+    {
+      "id": "64-as-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "65-2-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "66-3-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "67-4-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "68-5-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "69-6-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "70-7-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "71-8-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "72-9-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "73-10-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "74-pajem-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "75-cavaleiro-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "76-rainha-de-ouros",
+      "unchanged": true
+    },
+    {
+      "id": "77-rei-de-ouros",
+      "unchanged": true
+    }
+  ],
+  "methodRegression": [
+    {
+      "id": "conselho",
+      "unchanged": true
+    },
+    {
+      "id": "tres-tempos",
+      "unchanged": true
+    },
+    {
+      "id": "dois-caminhos",
+      "unchanged": true
+    },
+    {
+      "id": "amor-relacao",
+      "unchanged": true
+    },
+    {
+      "id": "vinculo-percepcoes",
+      "unchanged": true
+    },
+    {
+      "id": "trabalho-vocacao",
+      "unchanged": true
+    },
+    {
+      "id": "dinheiro-recursos",
+      "unchanged": true
+    },
+    {
+      "id": "sombra-integracao",
+      "unchanged": true
+    },
+    {
+      "id": "ciclo-12-meses",
+      "unchanged": true
+    },
+    {
+      "id": "mandala-ano",
+      "unchanged": true
+    },
+    {
+      "id": "arvore-da-vida",
+      "unchanged": true
+    },
+    {
+      "id": "proposito-caminho",
+      "unchanged": true
+    },
+    {
+      "id": "cura-emocional",
+      "unchanged": true
+    }
+  ],
+  "permutationScenarios": 48,
+  "maxComplete": 11953,
+  "maxChapter": 11905,
+  "maxResponse": 11953,
+  "browserQA": {
+    "celticTenRevealed": true,
+    "celticThreeChaptersOpened": true,
+    "celticRereadPreserved": true,
+    "royalLongTextFixture": true,
+    "royalAuthenticated": false
+  },
+  "limitations": [
+    "O resumo da Mesa Real seleciona centro e destaques: nem toda troca muda o resumo curto; as 78 posições participam do corpo integrado e dos capítulos.",
+    "QA Chrome em prévia local; sem iPhone real, offline instalado ou liberação Premium autenticada.",
+    "Composição simbólica por regras editoriais; não comprova pensamentos ou acontecimentos."
+  ]
+}

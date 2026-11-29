@@ -1,5 +1,5 @@
 /* Divina Bruxa 4.2.1 · Lançamento público. */
-const CACHE = 'divina-bruxa-3-shell-20261129-tiragens-4';
+const CACHE = 'divina-bruxa-3-shell-20261129-mesas-5';
 const PREFIX = 'divina-bruxa-';
 const CORE = [
   './whit-carta-do-dia-conteudo-v1.js',
