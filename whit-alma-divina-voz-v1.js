@@ -2,7 +2,7 @@
 import { SYMBOLIC_NOTICE, WHIT_THEME_AXES } from './whit-alma-divina-base-v1.js';
 import { whitHash, normalizeWhitText } from './whit-alma-divina-utils-v1.js';
 import { DAILY_CARD_CONTENT, DAILY_CONTENT_VERSION } from './whit-carta-do-dia-conteudo-v1.js';
-export const WHIT_VOICE_VERSION='1.3.0';
+export const WHIT_VOICE_VERSION='1.4.0';
 const lower=s=>s.charAt(0).toLocaleLowerCase('pt-BR')+s.slice(1);
 const sentence=s=>/[.!?]$/.test(s)?s:s+'.';
 const unique=list=>[...new Set(list.filter(Boolean))];
@@ -141,7 +141,7 @@ export function writeWhitNarrative({layout,topic='general',intent='understanding
     ? `O movimento pede reconhecer o risco de ${direction.card.tension}, em vez de ampliá-lo.`
     : `A direção da história encontra apoio em ${direction.card.strength}, sem garantir um resultado.`;
   const closing=daily?.question||focus?.reflection||pick([frame.question,`Onde você encontra espaço para ${WHIT_THEME_AXES[direction.card.themes[0]]||'um próximo passo'} sem ignorar o limite que apareceu?`],seed,'question');
-  const practice=daily?'Ao longo do dia, observe se o gesto cabe nas suas condições. Ele pode ser adaptado, adiado ou deixado de lado quando não fizer sentido; a carta não é uma obrigação.':focus?.practice||`Escolha uma situação concreta em que possa ${lower(direction.card.action)}. Observe o que muda e o que continua difícil, antes de ampliar esse gesto.`;
+  const practice=daily?'Ao longo do dia, observe se o gesto cabe nas suas condições. Ele pode ser adaptado, adiado ou deixado de lado quando não fizer sentido; a carta não é uma obrigação.':focus?.practice||`Para experimentar essa direção, tome como referência: ${lower(direction.card.action)}. Observe o que muda e o que continua difícil, antes de ampliar esse gesto.`;
   const final=`${counsel} ${directionText} ${practice} A tensão de ${tension.card.tension} não desaparece só porque existe uma direção; ela ajuda a ajustar o tamanho e o ritmo do passo. A história termina com uma abertura: ${lower(closing)}`;
   const base=ordered.length>5?ordered.find(c=>c.position.role==='foundation')||ordered[Math.floor(ordered.length/2)]:null;
   const support=base?`Sob a passagem principal, há outra imagem a considerar: ${lower(base.card.scene)}. Ela introduz ${base.card.strength} e pede cuidado com ${base.card.tension}. Esse fio não precisa anular o anterior. Pode mostrar por que uma mudança pede sustentação e por que uma esperança também precisa de um limite reconhecido.`:null;

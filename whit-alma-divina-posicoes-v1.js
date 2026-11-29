@@ -1,6 +1,6 @@
 /** Posições: funções narrativas, sem trocar sorteio, disposição ou acesso Premium. */
 import { SPREAD_LIST } from './spread-state-v310.js';
-export const WHIT_POSITION_VERSION = '1.0.0';
+export const WHIT_POSITION_VERSION = '1.1.0';
 const freeze = v => { if(v && typeof v==='object' && !Object.isFrozen(v)){Object.values(v).forEach(freeze);Object.freeze(v);} return v; };
 const ROLES = freeze({
   present:{ lens:'contexto presente', task:'descrever a situação simbólica em curso, sem inventar acontecimentos' },
@@ -48,6 +48,23 @@ const PLAN = {
   'proposito-caminho':['intention','resource','value','past','release','resource','counsel'],
   'cura-emocional':['emotion','need','resource','environment','boundary','counsel']
 };
+// Relações entre funções da mesa, não uma cronologia automática entre todas as casas.
+export const WHIT_SPREAD_RELATIONS=freeze({
+  conselho:[],
+  'tres-tempos':[[0,1],[1,2],[0,2]],
+  'dois-caminhos':[[0,1],[1,2],[0,3],[3,4],[2,5],[4,5],[0,5]],
+  'cruz-celta':[[0,1],[3,0],[4,0],[0,5],[2,6],[6,9],[7,9],[8,9],[5,9]],
+  'amor-relacao':[[0,2],[1,2],[2,3],[3,5],[4,5],[5,6],[2,6]],
+  'vinculo-percepcoes':[[0,1],[1,2],[0,3],[3,4],[2,5],[4,5],[5,6]],
+  'trabalho-vocacao':[[0,3],[1,4],[2,5],[3,4],[4,6],[5,6]],
+  'dinheiro-recursos':[[0,2],[1,3],[2,4],[3,4],[4,5]],
+  'sombra-integracao':[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6]],
+  'ciclo-12-meses':Array.from({length:11},(_,i)=>[i,i+1]),
+  'mandala-ano':Array.from({length:12},(_,i)=>[0,i+1]),
+  'arvore-da-vida':[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,9],[0,9],[3,5]],
+  'proposito-caminho':[[0,2],[1,3],[2,4],[3,5],[4,6],[5,6]],
+  'cura-emocional':[[0,1],[1,2],[2,3],[3,4],[4,5],[0,5]]
+});
 export const WHIT_SPREADS = freeze(Object.fromEntries(SPREAD_LIST.map(spread => {
   const roles = PLAN[spread.id];
   if(!roles || roles.length!==spread.positions.length) throw new Error('Tiragem incompatível: '+spread.id);

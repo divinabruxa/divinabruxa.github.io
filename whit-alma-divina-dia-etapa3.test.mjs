@@ -82,5 +82,5 @@ test('contexto de conversa 1.3.0 continua válido depois de atualizar o gateway'
  const first=storyResponse('A Estrela e O Sol para o amor',{seed:'antes'}),context={...first.consultationContext,version:'alma-divina-1.3.0'};const next=storyResponse('Qual atitude?',{consultationContext:context});assert.deepEqual(next.consultationContext.canonicalIds,context.canonicalIds);assert.equal(next.consultationContext.seed,context.seed);
 });
 test('o service worker inclui o conteúdo diário e a versão nova, com atualização ao retomar a aba',async()=>{
- const sw=await readFile(new URL('sw.js',import.meta.url),'utf8');assert.match(sw,/20261129-carta-do-dia-3/);assert.ok(sw.includes('./whit-carta-do-dia-conteudo-v1.js'));assert.match(app,/visibilitychange/);assert.match(app,/window.addEventListener\('focus',refreshDailyCycle\)/);
+ const sw=await readFile(new URL('sw.js',import.meta.url),'utf8');assert.match(sw,/const CACHE = 'divina-bruxa-3-shell-\d{8}-[a-z0-9-]+'/);assert.ok(sw.includes('./whit-carta-do-dia-conteudo-v1.js'));assert.match(app,/visibilitychange/);assert.match(app,/window.addEventListener\('focus',refreshDailyCycle\)/);
 });

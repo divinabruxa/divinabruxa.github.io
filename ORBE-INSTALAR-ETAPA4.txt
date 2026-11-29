@@ -1,0 +1,38 @@
+DIVINA BRUXA — A VERDADE DA ORBE — MACROETAPA 4 DE 8
+
+Base: etapa 3 já instalada em divinabruxa/divinabruxa.github.io (9034b6e).
+Extraia o ZIP e envie os arquivos soltos à raiz do mesmo repositório.
+
+SUBSTITUIR JUNTOS:
+sw.js
+whit-alma-divina-core-v1.js
+whit-alma-divina-posicoes-v1.js
+whit-alma-divina-relacoes-v1.js
+whit-alma-divina-tiragens-v1.js
+whit-alma-divina-voz-v1.js
+whit-alma-divina-voz.test.mjs
+whit-alma-divina-tiragens.test.mjs
+whit-alma-divina-orbe-etapa2.test.mjs
+whit-alma-divina-dia-etapa3.test.mjs
+
+ADICIONAR:
+whit-alma-divina-modalidades-etapa4.test.mjs
+
+Não altere index.html nem app.js. Não adicione testes como scripts da página.
+Os arquivos ORBE-* são documentação/evidências e também podem ficar na raiz.
+
+Após o GitHub Pages terminar de publicar, reabra o site online para atualizar os módulos. Uma aba antiga pode precisar ser fechada e reaberta. Não apague dados do navegador: Diário e leituras locais precisam ser preservados.
+
+VERIFICAR:
+Tiragens -> Dois Caminhos -> revele as seis posições -> Aprofundar leitura -> Dimensões da reflexão -> O sentido desta tiragem.
+Confira os dois caminhos em paralelo, cada potência junto de seu desafio, e o critério de integração.
+Releia: cartas e interpretação devem permanecer iguais para a mesma mesa e pergunta.
+A Carta do Dia já salva deve continuar igual.
+
+TESTAR COM NODE 20+:
+node --test whit-alma-divina-*.test.mjs
+npm test
+
+Resultado da entrega: 147 específicos aprovados; suíte geral com 206 aprovados e as mesmas quatro falhas anteriores, em 210 testes. Logs completos no pacote.
+
+Esta etapa aprimora grupos de treze modalidades e o enquadramento das duas mesas maiores. O aprofundamento dos capítulos da Cruz Celta e Mesa Real é a etapa 5. A atualização ainda não foi publicada pela assistente nem certificada em iPhone/Safari real.

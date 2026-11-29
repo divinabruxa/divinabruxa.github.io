@@ -1,0 +1,651 @@
+{
+  "baseline": "9034b6e",
+  "gateway": "alma-divina-1.5.0",
+  "voice": "1.4.0",
+  "positions": "1.1.0",
+  "relations": "1.1.0",
+  "spreadNarrative": "1.1.0",
+  "files": [
+    {
+      "name": "sw.js",
+      "bytes": 3334,
+      "sha256": "0c99679e712d8bb5d9c617f0f1b019b6907d788020352a2a9623da2a5df55545",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-core-v1.js",
+      "bytes": 8833,
+      "sha256": "ae1ef8d1fb28a79f645e303d47c8fedd2952335f3df1ae6b90f265172872e966",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-posicoes-v1.js",
+      "bytes": 7881,
+      "sha256": "5525a9af8e6a9477297baba6879b7175addcc5da5b6acbf14842a42c542e4bcb",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-relacoes-v1.js",
+      "bytes": 6930,
+      "sha256": "e97f67bbeb9e85981e5a1e3e2fa3826e20afed19ccf9b4572758ae4883b10f83",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-tiragens-v1.js",
+      "bytes": 28608,
+      "sha256": "c563a50b50aad0868ab37bb0773654ea757b6b6c323c9a367ae1479038d724cd",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-voz-v1.js",
+      "bytes": 31661,
+      "sha256": "5b8c817d0fce625ab36d52fd1402dcf7d6f9afefe28c80fedbb911d62742413d",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-voz.test.mjs",
+      "bytes": 5819,
+      "sha256": "bc8cf603eee1eb92c48214ef8f3d95698b78b9f00e293fb5c86da4fa128b71a3",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-tiragens.test.mjs",
+      "bytes": 5338,
+      "sha256": "5dd08d71611b961cc9fc9388ea6c8e81da3c5130da4faec3d6bf37d464a8e06b",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-orbe-etapa2.test.mjs",
+      "bytes": 6913,
+      "sha256": "e70b5309f24fd86d111fc46009d6bb5986e601f115f7c0a64fe2009edd647537",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-dia-etapa3.test.mjs",
+      "bytes": 10942,
+      "sha256": "e54626690865d1967aa6e00a81c61d3e4104594f3e7678cded7b3e07cae28f67",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-modalidades-etapa4.test.mjs",
+      "bytes": 10136,
+      "sha256": "638136449bf05fba7716dee603a52642cd5c26350acc24487e7640e4263900ba",
+      "syntaxPassed": true
+    }
+  ],
+  "methods": 15,
+  "specificTests": {
+    "total": 147,
+    "pass": 147,
+    "fail": 0
+  },
+  "generalTests": {
+    "total": 210,
+    "pass": 206,
+    "fail": 4,
+    "failuresPreexisting": true
+  },
+  "scenarioOrders": 120,
+  "maximumCompleteCharacters": 13771,
+  "dailyRegression": [
+    {
+      "id": "00-o-louco",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "01-o-mago",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "02-a-sacerdotisa",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "03-a-imperatriz",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "04-o-imperador",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "05-o-hierofante",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "06-os-enamorados",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "07-o-carro",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "08-a-forca",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "09-o-eremita",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "10-a-roda-da-fortuna",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "11-a-justica",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "12-o-pendurado",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "13-a-morte",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "14-a-temperanca",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "15-o-diabo",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "16-a-torre",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "17-a-estrela",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "18-a-lua",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "19-o-sol",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "20-o-julgamento",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "21-o-mundo",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "22-as-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "23-2-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "24-3-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "25-4-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "26-5-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "27-6-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "28-7-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "29-8-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "30-9-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "31-10-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "32-pajem-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "33-cavaleiro-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "34-rainha-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "35-rei-de-copas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "36-as-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "37-2-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "38-3-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "39-4-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "40-5-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "41-6-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "42-7-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "43-8-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "44-9-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "45-10-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "46-pajem-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "47-cavaleiro-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "48-rainha-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "49-rei-de-espadas",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "50-as-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "51-2-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "52-3-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "53-4-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "54-5-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "55-6-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "56-7-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "57-8-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "58-9-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "59-10-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "60-pajem-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "61-cavaleiro-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "62-rainha-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "63-rei-de-paus",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "64-as-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "65-2-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "66-3-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "67-4-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "68-5-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "69-6-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "70-7-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "71-8-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "72-9-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "73-10-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "74-pajem-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "75-cavaleiro-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "76-rainha-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    },
+    {
+      "id": "77-rei-de-ouros",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true,
+      "sameEvening": true
+    }
+  ],
+  "browserQA": {
+    "method": "dois-caminhos",
+    "partial": true,
+    "complete": true,
+    "methodControlOpened": true,
+    "rereadPreserved": true,
+    "premiumAuthenticated": false
+  },
+  "limits": [
+    "13 modalidades têm grupos específicos de posições; Celta e Real recebem enquadramento e conservam os capítulos anteriores para aprofundamento na etapa 5.",
+    "Prévia Chrome, sem iPhone real e sem publicação.",
+    "A composição continua editorial e baseada em regras."
+  ]
+}
