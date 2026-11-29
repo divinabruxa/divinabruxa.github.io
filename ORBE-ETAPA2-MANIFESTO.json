@@ -1,0 +1,44 @@
+{
+  "baselineCommit": "6c10f39",
+  "gatewayVersion": "alma-divina-1.3.0",
+  "voiceVersion": "1.2.0",
+  "files": [
+    {
+      "name": "whit-alma-divina-core-v1.js",
+      "bytes": 8771,
+      "sha256": "65aa2ad1ecab44c00444a33fb26d5214d3c8547655d96e73b2bbda66ec0940f5"
+    },
+    {
+      "name": "whit-alma-divina-voz-v1.js",
+      "bytes": 30440,
+      "sha256": "8c8e04ea9abdc9730ede47f657dfefb25c5e1136cca676c1c55e65d92eec2763"
+    },
+    {
+      "name": "sw.js",
+      "bytes": 3294,
+      "sha256": "29ebf351f35a3102dc67a3c05f9a91c319dab906cf83fcf98ba75751841469f5"
+    },
+    {
+      "name": "whit-alma-divina-voz.test.mjs",
+      "bytes": 5819,
+      "sha256": "3edbe7c267c364aa8b75a54b3fe50e2c91d4468d50fd29a1c78339d1d4326da4"
+    },
+    {
+      "name": "whit-alma-divina-tiragens.test.mjs",
+      "bytes": 5338,
+      "sha256": "b4be19e7faabd605f19c940710bef4416a54be8b3a14e30f57795a5ba890149e"
+    },
+    {
+      "name": "whit-alma-divina-orbe-etapa2.test.mjs",
+      "bytes": 6879,
+      "sha256": "4e8f3f407bc1cb43fc688e5ae62723c7260bf70ba019e1cbe0ef9187e737b824"
+    }
+  ],
+  "examples": 11,
+  "scope": "Voz e continuidade; sem reconstrução de interface e sem publicação.",
+  "limitations": [
+    "Permanecem quatro falhas de baseline da suíte geral.",
+    "Sem testes em iPhone real, instalação offline ou fluxo Premium autenticado.",
+    "Resposta local baseada em repertório editorial, não conversa generativa irrestrita."
+  ]
+}

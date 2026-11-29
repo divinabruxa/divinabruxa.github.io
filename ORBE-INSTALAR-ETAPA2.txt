@@ -1,0 +1,32 @@
+DIVINA BRUXA — A VERDADE DA ORBE — ETAPA 2 DE 8
+
+Base verificada: main 6c10f39, com a auditoria da etapa 1 já enviada.
+Todos os arquivos do ZIP estão soltos, sem pastas.
+
+1. No mesmo repositório divinabruxa/divinabruxa.github.io, envie os arquivos à raiz.
+2. Substitua estes arquivos existentes:
+   whit-alma-divina-core-v1.js
+   whit-alma-divina-voz-v1.js
+   sw.js
+   whit-alma-divina-voz.test.mjs
+   whit-alma-divina-tiragens.test.mjs
+3. Adicione whit-alma-divina-orbe-etapa2.test.mjs. O npm test atual já o inclui.
+4. Os arquivos ORBE-* são documentação/evidências opcionais para guardar na raiz.
+5. Não adicione os testes como scripts ao HTML. Não substitua index.html ou app.js.
+
+Após o GitHub Pages concluir a publicação, reabra o site online para atualizar o cache. Uma aba antiga pode continuar com módulos já carregados; feche e reabra a aba se necessário. Não apague os dados do navegador para atualizar, pois isso pode apagar Diário e leituras locais.
+
+Verificação manual:
+- Home -> menu -> Interior -> Whit.
+- Pergunte: A Estrela, A Torre e O Sol: posso confiar no meu relacionamento?
+- Depois: Quando isso vai acontecer?
+- Confira mudança do foco, conservação das três cartas e ausência de promessa de prazo.
+- Na Carta do Dia, uma leitura antiga já guardada deve continuar igual: preservá-la é intencional.
+
+Para testar em uma cópia local com Node 20+:
+node --test whit-alma-divina-*.test.mjs
+npm test
+
+Resultado desta entrega: 110/110 específicos aprovados. Na suíte geral, 169/173 aprovados; as quatro falhas restantes são as mesmas verificações desatualizadas documentadas na etapa 1. Nenhuma falha nova foi observada.
+
+A interface da nova voz foi verificada em prévia local Chrome. Não foi publicada pela assistente nem validada em iPhone real. O lançamento geral permanece na etapa 8.

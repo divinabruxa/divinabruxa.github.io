@@ -6,7 +6,7 @@ import { whitTarotReading, storyResponse } from './whit-alma-divina-core-v1.js';
 const trio=[CARDS[17],CARDS[16],CARDS[19]];
 const sample=changes=>whitTarotReading({cards:trio,scope:'tiragem-tres-tempos',question:'Como reconstruir meu relacionamento?',seed:'voz',...changes});
 test('a voz produz narrativa extensa e essência separada para as 78 cartas',()=>{
-  for(const card of CARDS){const r=whitTarotReading({cards:[card],scope:'carta-do-dia',seed:'voz'});assert.ok(r.story.split(/\s+/).length>=250);assert.ok(r.story.length>r.essence.length);assert.ok(r.voiceProfile.version==='1.1.0');}
+  for(const card of CARDS){const r=whitTarotReading({cards:[card],scope:'carta-do-dia',seed:'voz'});assert.ok(r.story.split(/\s+/).length>=250);assert.ok(r.story.length>r.essence.length);assert.ok(r.voiceProfile.version==='1.2.0');}
 });
 test('a história preserva seis ou mais parágrafos sem repetir parágrafos inteiros',()=>{const r=sample();assert.ok(r.paragraphs.length>=6);assert.equal(new Set(r.paragraphs).size,r.paragraphs.length);});
 test('a narrativa principal não lista nomes e definições das cartas',()=>{
@@ -47,7 +47,7 @@ test('textos da Whit cabem no limite de mensagem ampliado e não são cortados e
   const long=whitTarotReading({cards:CARDS,scope:'tiragem-mesa-real'}).depthResponses.complete;assert.ok(long.length<18000);
 });
 test('núcleo e cache carregam a voz nova sem importar o compositor antigo',async()=>{
-  const core=await readFile(new URL('whit-alma-divina-core-v1.js',import.meta.url),'utf8');assert.match(core,/writeWhitNarrative\(\{layout,topic,intent,seed\}\)/);assert.doesNotMatch(core,/function compose\(/);
+  const core=await readFile(new URL('whit-alma-divina-core-v1.js',import.meta.url),'utf8');assert.match(core,/writeWhitNarrative\(\{layout,topic,intent,seed,question:focusQuestion\}\)/);assert.doesNotMatch(core,/function compose\(/);
   const sw=await readFile(new URL('sw.js',import.meta.url),'utf8');assert.ok(sw.includes('./whit-alma-divina-voz-v1.js'));
 });
 test('fragmentos de junção não expõem construções de artigo quebradas',()=>{

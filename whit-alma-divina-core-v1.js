@@ -6,8 +6,8 @@ import { enrichWhitSpread } from './whit-alma-divina-tiragens-v1.js';
 import { WHIT_SPREADS } from './whit-alma-divina-posicoes-v1.js';
 import { analyzeWhitLayout } from './whit-alma-divina-relacoes-v1.js';
 import { cleanWhitText, normalizeWhitText, whitHash, secureWhitSeed } from './whit-alma-divina-utils-v1.js';
-export const STORY_ENGINE_VERSION='alma-divina-1.2.0';
-export const WHIT_READING_GATEWAY_VERSION='alma-divina-1.2.0';
+export const STORY_ENGINE_VERSION='alma-divina-1.3.0';
+export const WHIT_READING_GATEWAY_VERSION='alma-divina-1.3.0';
 const freeze=v=>{if(v&&typeof v==='object'&&!Object.isFrozen(v)){Object.values(v).forEach(freeze);Object.freeze(v);}return v;};
 const TOPICS=[
   ['love',/\b(amor|amar|ama|namoro|casamento|relacionamento|relacionamentos|vinculo|sentimento|sentimentos|voltar|reciprocidade|gosta de mim|sente por mim)\b/],
@@ -71,14 +71,15 @@ export function whitTarotReading(options={}){
   const spreadId=spreadFrom(options);
   const layout=analyzeWhitLayout({cards:options.cards,spreadId,positions:adaptedPositions(spreadId,options)});
   const seed=cleanWhitText(options.seed,128)||whitHash(JSON.stringify([layout.contexts.map(c=>[c.card.canonicalId,c.position.index]),question,spreadId])).toString(16);
-  const initial=writeWhitNarrative({layout,topic,intent,seed});
+  const focusQuestion=cleanWhitText(options.focusQuestion??question,700);
+  const initial=writeWhitNarrative({layout,topic,intent,seed,question:focusQuestion});
   const text=enrichWhitSpread({...initial,symbolicNotice:SYMBOLIC_NOTICE},layout);
   if(!text.essence||!text.story||!text.counselText||text.provenance.length!==options.cards.length)throw new Error('A leitura não passou pela verificação.');
   return freeze({...text,engine:'Whit Alma Divina',version:STORY_ENGINE_VERSION,signature:'ALMA DIVINA · SIMBÓLICA',
     symbolicNotice:SYMBOLIC_NOTICE,scope:options.scope||spreadId,spreadId,topic,intent,seed,
     analysis:layout,validation:{passed:true,cardsConsidered:layout.contexts.length,positionAware:true},
     engineProfile:{gateway:WHIT_READING_GATEWAY_VERSION,legacyFallback:false},
-    consultationContext:{version:STORY_ENGINE_VERSION,canonicalIds:layout.contexts.map(c=>c.card.canonicalId),positions:layout.contexts.map(c=>c.position.index),spreadId,question,seed},
+    consultationContext:{version:STORY_ENGINE_VERSION,canonicalIds:layout.contexts.map(c=>c.card.canonicalId),positions:layout.contexts.map(c=>c.position.index),spreadId,question,focusQuestion,seed},
     tarotGrounded:true
   });
 }
@@ -91,16 +92,18 @@ export function storyResponse(input,options={}){
   const context=options.consultationContext;
   const named=CARDS.map(c=>({card:c,index:(' '+text+' ').indexOf(' '+normalizeWhitText(c.name)+' ')})).filter(v=>v.index>=0).sort((a,b)=>a.index-b.index).map(v=>v.card);
   const draw=/\b(tire|tirar|puxe|puxar|sortear|sorteie|revelar|revele)\b/.test(text)&&/\bcarta\b/.test(text);
-  let cards=named,spreadId='tarot-livre',positions,seed=cleanWhitText(options.seed,128),question=raw;
-  if(!named.length&&!draw&&['alma-divina-1.0.0','alma-divina-1.1.0',STORY_ENGINE_VERSION].includes(context?.version)){
+  let cards=named,spreadId='tarot-livre',positions,seed=cleanWhitText(options.seed,128),question=raw,focusQuestion=raw;
+  if(!named.length&&!draw&&['alma-divina-1.0.0','alma-divina-1.1.0','alma-divina-1.2.0',STORY_ENGINE_VERSION].includes(context?.version)){
     cards=context.canonicalIds.map(id=>CARDS.find(c=>c.canonicalId===id));
     spreadId=context.spreadId;positions=context.positions;seed=context.seed;
     question=classifyWhitQuestion(raw)!=='general'?raw:classifyWhitIntent(raw)!=='understanding'?`${context.question} ${raw}`:context.question;
+    // Pedidos genéricos de aprofundamento mantêm o foco; perguntas novas o substituem sem sortear cartas.
+    if(/^(?:e )?(?:qual atitude(?: posso tomar)?|qual conselho|me de um conselho|conselho|aprofundar|continue|continua|pode continuar|explique mais|me explique melhor|me explica melhor|como assim)$/.test(text))focusQuestion=context.focusQuestion??context.question;
   }else if(draw&&!named.length){
     seed=seed||secureWhitSeed();cards=[CARDS[whitHash(seed)%CARDS.length]];
   }
   if(!cards.length)return freeze({safety:false,storyTitle:'Antes da história, a sua mesa',storySignature:'ALMA DIVINA',text:'Posso construir uma história simbólica com as cartas que você revelar. Abra uma tiragem, escreva o nome de uma carta ou peça para tirar uma carta. Sua pergunta pode orientar a leitura; não vou inventar uma biografia para preencher o que você não contou.',actions:[routeAction('tarot','Abrir o Tarot Livre','Revelar cartas no seu ritmo'),routeAction('tiragens','Escolher uma tiragem','Relacionar cartas e posições')],consultationContext:null});
-  const reading=whitTarotReading({cards,spreadId,positions,seed,question});
+  const reading=whitTarotReading({cards,spreadId,positions,seed,question,focusQuestion});
   const focus=/\b(conselho|atitude|agir)\b/.test(text)?'action':/\b(espiritual|espiritualidade)\b/.test(text)?'spirit':/\b(mente|tensao)\b/.test(text)?'mind':null;
   return freeze({text:focus?SYMBOLIC_NOTICE+'\n\n'+reading.depthResponses[focus]:reading.depthResponses.complete,
     storyTitle:reading.title,storySignature:reading.signature,storyCard:cards[0],safety:false,actions:[],

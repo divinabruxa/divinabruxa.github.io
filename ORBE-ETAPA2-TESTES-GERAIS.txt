@@ -1,0 +1,378 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> divina-bruxa-3-release@4.2.1 test
+> node --test tests/*.test.mjs whit-alma-divina-*.test.mjs
+
+✔ contato manual inclui protocolo e serviço, sem código privado ou dados da cliente (1.129578ms)
+✔ contato sem recibo ou com protocolo inválido permite pedir atendimento sem simular registro (0.258474ms)
+✔ a virada diária obedece à meia-noite de Brasília (30.539365ms)
+✔ a mesma data sempre produz a mesma carta direta (0.493356ms)
+✔ datas e tamanhos inválidos são rejeitados (0.692719ms)
+✔ a chave de persistência é isolada por ciclo (0.202898ms)
+✔ Encontro e Criações possuem sete seções reais e controladores ligados (6.102289ms)
+✔ a Consulta preserva quatro serviços e os quatro valores oficiais (0.828695ms)
+✔ a Consulta reserva um horário real antes de criar o protocolo (0.984068ms)
+✔ Premium não abre cobrança real e mantém os valores canônicos (0.287293ms)
+✔ a Loja possui 21 escolhas únicas e links afiliados transparentes (0.311847ms)
+✔ Música contém somente os dois álbuns oficiais verificados (0.362377ms)
+✔ as 30 skins têm identidade única e miniaturas leves (2.67155ms)
+✔ Conta guarda sessão apenas na aba e nenhum segredo de servidor entra no cliente (1.749877ms)
+✔ Vídeos exige gesto, limita o player e possui estúdio de publicação (0.739012ms)
+✔ a Home preserva uma única Orbe com seu canvas decorativo aprovado (12.823977ms)
+✔ não há IDs HTML duplicados (1.579473ms)
+✖ os recursos iniciais são locais e existem (4.779998ms)
+✔ as 78 cartas canônicas possuem uma imagem otimizada (14.817838ms)
+✔ movimento reduzido e safe areas fazem parte da fundação (2.155933ms)
+✔ o novo service worker remove caches legados e mantém o chão offline leve (0.862471ms)
+✖ a Home publica metadados canônicos e uma política de conteúdo explícita (1.631095ms)
+✔ links publicados antes do roteador atual entram na realidade correta (132.694174ms)
+✔ todas as 78 cartas produzem essência, tendência, conselho e aprofundamento (141.235905ms)
+✔ carta, ordem, posição e pergunta mudam a leitura com a mesma semente (36.566842ms)
+✔ a Mesa Real considera as 78 cartas e entrega síntese antes do aprofundamento (58.126256ms)
+✔ sinais dos motores mudam o conteúdo interpretado, não apenas metadados (0.897849ms)
+✔ o chão offline inclui recursivamente as dependências da Whit e do roteador (11.545906ms)
+✔ a Home apresenta identidade estruturada e caminhos sem JavaScript (0.866847ms)
+✔ a Biblioteca possui quatorze guias editoriais únicos (1.512472ms)
+✔ as 78 cartas apontam para 78 páginas públicas distintas (0.633527ms)
+✔ conexão travada é abortada e retorna a cópia local (12.126151ms)
+✔ rede disponível atualiza a cópia e libera o temporizador (2.561078ms)
+✔ falha sem cópia retorna erro sem inventar um arquivo (1.417142ms)
+✖ o corte público preserva as 320 páginas e o domínio oficial (3.770095ms)
+✔ toda referência local declarada pelas páginas públicas existe (311.629713ms)
+✔ folhas de estilo e módulos não apontam para arquivos removidos (30.661793ms)
+✔ as páginas SEO e o aplicativo compartilham uma única coleção leve de 78 cartas (2.580074ms)
+✔ a ponte PWA pública não reabre a cadeia de módulos legados (0.660065ms)
+✔ o repositório preserva somente as funções ativas sem segredos incorporados (1.108298ms)
+✖ manifesto e chão offline usam somente arquivos existentes (0.681413ms)
+✔ a Escola possui dezessete módulos ordenados e únicos (1.84009ms)
+✔ cada módulo da Escola possui conteúdo real (0.327899ms)
+✔ os módulos de cartas cobrem os Maiores, os quatro naipes e a Corte (0.367413ms)
+✔ sitemaps públicos não incluem duplicatas, páginas ausentes ou bloqueadas (154.529807ms)
+✔ robots permite o rastreamento e declara o sitemap oficial (3.717383ms)
+✔ as cinco tiragens possuem o número correto de posições (1.032794ms)
+✔ uma tiragem revela somente cartas únicas até completar (0.650191ms)
+✔ a Mesa Real usa as 78 cartas em treze por seis (0.270361ms)
+✔ estados corrompidos são recusados e a intenção é limitada (0.283579ms)
+✔ cria um círculo com 78 cartas únicas (1.29204ms)
+✔ revela as 78 cartas sem repetição e termina com segurança (0.427565ms)
+✔ embaralha somente as cartas ocultas e não muda as reveladas (1.084266ms)
+✔ a função de embaralhar não altera a lista recebida (0.221594ms)
+✔ aceita apenas estados íntegros e limita o cursor (0.387381ms)
+✔ as quatro realidades de Sabedoria possuem seções próprias e são ativadas pelo roteador (8.328479ms)
+✔ Diário e Whit permanecem locais e não chamam APIs remotas (1.798564ms)
+✔ ações destrutivas locais exigem confirmação em dois toques (1.343771ms)
+✔ a Biblioteca preserva a ponte para páginas públicas sem duplicar a Orbe (1.522335ms)
+✔ o mapa vivo contém as quinze realidades previstas (1.325166ms)
+✔ toda realidade tem identidade, descrição, sigilo e cor válidos (0.542783ms)
+✔ cada ponta do pentagrama possui ao menos um destino (0.215916ms)
+✔ a reconstrução declara os quatorze destinos como mundos funcionais (0.212872ms)
+✔ as 78 identidades existentes preservam ordem, elemento e orientação (1.052432ms)
+✔ cada carta tem conteúdo editorial próprio e quatro dimensões (0.621191ms)
+✔ a base distingue dor, perda e ruptura de celebração (0.191453ms)
+✔ identificadores desconhecidos e orientação invertida não são reinterpretados silenciosamente (0.564954ms)
+✔ dados editoriais e perfis são imutáveis em profundidade (0.188828ms)
+✔ todas as 15 tiragens existentes têm posições e acesso preservados (1.732744ms)
+✔ a mesma carta em obstáculo e conselho desempenha funções diferentes (0.386259ms)
+✔ inverter posições de Três Tempos altera o papel narrativo (0.674684ms)
+✔ relações são direcionais e identificam esperança, ruptura e clareza (0.242643ms)
+✔ Duas alternativas não viram uma sequência entre os caminhos A e B (0.549032ms)
+✔ Mesa Real tem 6 linhas por 13 casas e não atravessa bordas (3.670188ms)
+✔ tiragem parcial só relaciona posições efetivamente presentes (0.191993ms)
+✔ Mandala liga o centro às casas, sem inventar ordem causal entre elas (0.243433ms)
+✔ naipes, números repetidos, Maiores e corte são contexto correto (3.646896ms)
+✔ entradas incoerentes são recusadas sem criar uma leitura (0.229745ms)
+✔ Carta do Dia não interpreta a data como posição tarológica (0.226781ms)
+✔ novos módulos não importam motores narrativos antigos ou APIs externas (12.331072ms)
+✔ 78 cartas geram textos distintos com história, atitude e aviso simbólico (10.439361ms)
+✔ mesmas entradas preservam texto e seed sem regeneração acidental (1.355186ms)
+✔ carta, posição, pergunta e intenção alteram o conteúdo (4.070637ms)
+✔ todas as tiragens existentes usam o novo núcleo e cobrem suas cartas (5.98547ms)
+✔ Mesa Real mantém 78 cartas e relações espaciais, com capítulos acessíveis (1.595265ms)
+✔ adaptadores aceitam posição atual do Tarot Livre, data diária e Biblioteca (0.448204ms)
+✔ entradas inválidas e idiomas não implementados não acionam fallback (0.381382ms)
+✔ área Whit pede uma mesa antes de inventar detalhes pessoais (1.663188ms)
+✔ área Whit reconhece cartas nomeadas em ordem e evita sorteio implícito (0.896468ms)
+✔ pedido explícito sorteia uma carta e acompanhamento conserva a mesa (1.045412ms)
+✔ nova carta nomeada substitui contexto antigo de forma explícita (0.634549ms)
+✔ acompanhamento no amor muda o enquadramento sem mudar as cartas (0.78878ms)
+✔ pedido explícito de dano imediato interrompe a ficção (0.566096ms)
+✔ pergunta tem assunto e intenção distintos (0.089163ms)
+✔ todos os pontos ativos importam o novo núcleo e utilidades neutras (9.804762ms)
+✔ o grafo ativo da aplicação não importa nenhum motor antigo (35.633088ms)
+✔ o cache inicial não inclui os 23 módulos aposentados (3.89093ms)
+✔ geradores de Arbítrio foram desativados; utilidade de hash continua disponível (2.659733ms)
+✔ as duas fontes de Arbítrio não conservam bancos de histórias ou motor do Amor (2.230646ms)
+✔ o acesso contextual à Whit não muda as cinco intenções do menu (2.172726ms)
+✔ o primeiro controle é a história completa, com grupos recolhidos para dimensões e capítulos (1.692999ms)
+✔ o clique abre o conteúdo correto e marca só o botão escolhido (1.601944ms)
+✔ re-renderizar a mesma leitura conserva os elementos e o aprofundamento aberto (0.704035ms)
+✔ quando o texto muda, o renderer substitui os controles e fecha a resposta anterior (0.763776ms)
+✔ uma leitura sem aprofundamento não deixa botões vazios (1.117021ms)
+✔ o CSS local define tamanho de toque, coluna móvel e quebra de texto (3.861941ms)
+✔ a essência da Cruz Celta muda ao trocar situação e obstáculo (5.939537ms)
+✔ a essência da Cruz Celta considera o papel das posições, não só o conjunto (1.123529ms)
+✔ 40 cenários de tiragens e temas têm saída íntegra, sem textos vazios (17.509676ms)
+✔ o conselho e a história não prometem resultado certo ou revelam fatos privados (6.107627ms)
+✔ mesmas cartas e assunto afetivo distinguem confiança, retorno, data e sentimento privado (4.514655ms)
+✔ espiritualidade acolhe significado sem confirmar telepatia nem vínculo recíproco (0.948359ms)
+✔ saúde não produz diagnóstico nem manda suspender tratamento (0.956901ms)
+✔ luto e cansaço recebem acolhimento e gestos diferentes (0.620299ms)
+✔ cada posição das mesas de 2 a 13 cartas contribui ao texto, inclusive cartas intermediárias (18.509265ms)
+✔ trocar funções de posições altera sentido com o mesmo conjunto (0.383966ms)
+✔ Dois Caminhos não cria relação causal entre as alternativas (0.313099ms)
+✔ acompanhamento muda foco sem mudar cartas, posições e semente, incluindo contexto 1.2.0 (1.916536ms)
+✔ snapshot diário anterior não é reescrito pela nova voz (1.217718ms)
+✔ todas as modalidades em quatro ordens conservam capítulos, completude e limite de conversa (13.201844ms)
+✔ pergunta com marcação não é reproduzida como texto de saída nem vira instrução do motor (0.348498ms)
+✔ cache recebeu versão própria para atualizar os módulos, mantendo o mesmo núcleo (5.304947ms)
+✔ reler o dia não chama novamente o gerador (5.184983ms)
+✔ atualizar o motor ou recarregar preserva a história diária já guardada (1.417511ms)
+✔ um novo ciclo tem chave e leitura próprias (1.009032ms)
+✔ o limite do ciclo é a meia-noite de Brasília (12.712915ms)
+✔ JSON diário corrompido é recuperado sem inventar uma carta (0.681824ms)
+✔ armazenamento negado mantém a história durante a sessão e informa limitação (3.208465ms)
+✔ a sequência inteira conserva a ordem de todas as cartas (0.534442ms)
+✔ reabrir a mesma sequência não duplica o histórico nem chama o motor (1.051351ms)
+✔ adicionar carta cria outra leitura sem apagar a anterior (0.914623ms)
+✔ nova pergunta preserva cartas e cria uma leitura identificável (0.704154ms)
+✔ histórico é limitado a oito leituras e sobrevive ao recarregamento (7.001651ms)
+✔ a identidade da sequência depende da ordem e não do cursor da interface (0.148263ms)
+✔ leituras não alteram o conjunto recebido nem criam cartas repetidas (0.731532ms)
+✔ novos controles e leitura diária usam as sessões sem regeneração automática (6.444208ms)
+✔ a história anterior é marcada como anterior quando a mesa ou pergunta muda (0.395802ms)
+✔ o cache offline inclui o novo módulo (0.668746ms)
+✔ Cruz Celta tem três capítulos que cobrem as dez posições (6.880756ms)
+✔ as raízes distinguem intenção, base, passado e futuro sem listar nomes de cartas (1.620741ms)
+✔ a direção integra postura, ambiente, expectativas e gesto (1.227602ms)
+✔ trocar base e passado altera a história e o capítulo das raízes (2.726956ms)
+✔ Mesa Real possui seis linhas, centro e relações verticais (3.259005ms)
+✔ os seis capítulos de linha cobrem todas as 78 identidades sem repetição (3.374783ms)
+✔ centro geométrico usa somente as duas casas centrais (4.777635ms)
+✔ um capítulo vertical conecta casas separadas por 13, sem salto de borda (3.406376ms)
+✔ uma mudança numa linha altera seu capítulo, mantendo as outras linhas (4.81084ms)
+✔ tiragens parciais não criam capítulos com cartas ocultas (0.724303ms)
+✔ Cruz Celta parcial não inventa o capítulo final (0.356388ms)
+✔ cada botão de capítulo abre um texto real e o aprofundamento continua separado (3.413361ms)
+✔ mesmas cartas, posições e seed conservam os capítulos (3.846599ms)
+✔ outras experiências continuam com a mesma voz sem capítulos extras (0.291839ms)
+✔ profundidade completa cabe no limite da conversa da Whit (3.264172ms)
+✔ cache e núcleo incluem o adaptador novo (7.323101ms)
+✔ reler uma tiragem não renova a semente narrativa (0.916886ms)
+✔ a voz produz narrativa extensa e essência separada para as 78 cartas (16.587873ms)
+✔ a história preserva seis ou mais parágrafos sem repetir parágrafos inteiros (1.425963ms)
+✔ a narrativa principal não lista nomes e definições das cartas (0.406817ms)
+✔ a relação Estrela, Torre e Sol conserva tensão e clareza, sem positividade forçada (0.367574ms)
+✔ troca de carta, pergunta, intenção e posição muda a história (1.458628ms)
+✔ as variações de seed mudam a voz sem mudar o conselho ou tema (1.560268ms)
+✔ amor, mente e espiritualidade mudam conforme a carta e não são só metadados (0.397775ms)
+✔ cada aprofundamento pertence ao conteúdo da história principal (0.261818ms)
+✔ o conselho concretiza a direção sem prometer resultados (0.245396ms)
+✔ tema amor aborda reciprocidade sem declarar pensamentos privados (0.650021ms)
+✔ a transparência simbólica abre o texto completo sem virar sua biografia (0.292531ms)
+✔ reflexões finais não são sempre iguais entre cartas (4.312488ms)
+✔ o gateway preserva a determinabilidade mesmo com voz variada (1.251665ms)
+✔ a conversa continua uma mesa da versão anterior sem sortear outra carta (1.871674ms)
+✔ uma intenção nova no acompanhamento é incorporada à pergunta original (0.843846ms)
+✔ textos da Whit cabem no limite de mensagem ampliado e não são cortados em quatro mil caracteres (11.104041ms)
+✔ núcleo e cache carregam a voz nova sem importar o compositor antigo (0.936613ms)
+✔ fragmentos de junção não expõem construções de artigo quebradas (6.090113ms)
+ℹ tests 173
+ℹ suites 0
+ℹ pass 169
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 537.072972
+
+✖ failing tests:
+
+test at tests/integrity.test.mjs:25:1
+✖ os recursos iniciais são locais e existem (4.779998ms)
+  AssertionError [ERR_ASSERTION]: Got unwanted rejection: parcerias.html#consulta
+  Actual message: "ENOENT: no such file or directory, stat '/workspace/scratch/b2a8bd3f1f4f/divinabruxa/parcerias.html#consulta'"
+      at async TestContext.<anonymous> (file:///workspace/scratch/b2a8bd3f1f4f/divinabruxa/tests/integrity.test.mjs:31:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: Error: ENOENT: no such file or directory, stat '/workspace/scratch/b2a8bd3f1f4f/divinabruxa/parcerias.html#consulta'
+        at async stat (node:internal/fs/promises:1750:18)
+        at async waitForActual (node:assert:646:5)
+        at async strict.doesNotReject (node:assert:789:33)
+        at async TestContext.<anonymous> (file:///workspace/scratch/b2a8bd3f1f4f/divinabruxa/tests/integrity.test.mjs:31:5)
+        at async Test.run (node:internal/test_runner/test:1409:7)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
+    expected: undefined,
+    operator: 'doesNotReject',
+    diff: 'simple'
+  }
+
+test at tests/integrity.test.mjs:73:1
+✖ a Home publica metadados canônicos e uma política de conteúdo explícita (1.631095ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /rel="manifest" href="manifest\.webmanifest"/. Input:
+  
+  '<!doctype html>\n' +
+    '<html lang="pt-BR">\n' +
+    '<head>\n' +
+    '  <meta charset="utf-8">\n' +
+    `  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://kyphdsamyygavmkzyezr.supabase.co https://kyphdsamyygavmkzyezr.storage.supabase.co; connect-src 'self' https://kyphdsamyygavmkzyezr.supabase.co https://kyphdsamyygavmkzyezr.storage.supabase.co; frame-src https://open.spotify.com; media-src 'self' blob: https://kyphdsamyygavmkzyezr.supabase.co https://kyphdsamyygavmkzyezr.storage.supabase.co; worker-src 'self'; manifest-src 'self'; form-action 'self' https://kyphdsamyygavmkzyezr.supabase.co; upgrade-insecure-requests">\n` +
+    '  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' +
+    '  <meta name="divina-release" content="4.2.1-lancamento-20261003">\n' +
+    '  <meta name="theme-color" content="#240536">\n' +
+    '  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">\n' +
+    '  <meta name="description" content="Um convite ao autoconhecimento: explore o Tarot, encontre Whit Taróloga e descubra um universo de símbolos, aprendizado e música. Sua jornada começa aqui.">\n' +
+    '  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">\n' +
+    '  <meta name="referrer" content="strict-origin-when-cross-origin">\n' +
+    '  <meta property="og:type" content="website">\n' +
+    '  <meta property="og:locale" content="pt_BR">\n' +
+    '  <meta property="og:site_name" content="Divina Bruxa">\n' +
+    '  <meta property="og:title" content="Divina Bruxa — Um universo para escutar sua própria luz">\n' +
+    '  <meta property="og:description" content="Um convite ao autoconhecimento: explore o Tarot, encontre Whit Taróloga e descubra um universo de símbolos, aprendizado e música. Sua jornada começa aqui.">\n' +
+    '  <meta property="og:url" content="https://divinabruxa.com.br/">\n' +
+    '  <link rel="canonical" href="https://divinabruxa.com.br/">\n' +
+    '  <meta property="og:image" content="https://divinabruxa.com.br/icon-512.png">\n' +
+    '  <meta property="og:image:alt" content="Orbe das Realidades da Divina Bruxa">\n' +
+    '  <meta name="twitter:card" content="summary_large_image">\n' +
+    '  <meta name="twitter:title" content="Divina Bruxa — Um universo para escutar sua própria luz">\n' +
+    '  <meta name="twitter:description" content="Um convite ao autoconhecimento: explore o Tarot, encontre Whit Taróloga e descubra um universo de símbolos, aprendizado e música. Sua jornada começa aqui.">\n' +
+    '  <meta name="twitter:image" content="https://divinabruxa.com.br/icon-512.png?v=20261126">\n' +
+    '  <link rel="alternate" href="convite.html" title="Conheça a Divina Bruxa">\n' +
+    '  <link rel="icon" href="favicon.ico?v=20261126">\n' +
+    '  <link rel="icon" type="image/png" sizes="32x32" href="icon-32.png?v=20261126">\n' +
+    '  <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=20261126">\n' +
+    '  <link rel="manifest" href="manifest.webmanifest?v=20261126">\n' +
+    '  <title>Divina Bruxa — Um universo para escutar sua própria luz</title>\n' +
+    '  <link rel="preload" href="assets/orbe.webp" as="image" type="image/webp">\n' +
+    '  <link rel="preload" href="divina-universe-retina-v523.webp" as="image" type="image/webp">\n' +
+    '  <link rel="stylesheet" href="styles.css?v=4.2.1-acessibilidade-20261003">\n' +
+    '  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://divinabruxa.com.br/#organization", "name": "Divina Bruxa", "alternateName": ["Divina Bruxa 33", "Orbe das Realidades"], "url": "https://divinabruxa.com.br/", "logo": "https://divinabruxa.com.br/icon-512.png"}, {"@type": "WebSite", "@id": "https://divinabruxa.com.br/#website", "name": "Divina Bruxa", "url": "https://divinabruxa.com.br/", "inLanguage": "pt-BR", "publisher": {"@id": "https://divinabruxa.com.br/#organization"}}, {"@type": "WebPage", "@id": "https://divinabruxa.com.br/#webpage", "url": "https://divinabruxa.com.br/", "name": "Divina Bruxa — Tarot online e Whit Taróloga", "description": "Tarot online com 78 cartas, Carta do Dia e tiragens interpretadas pela Whit Taróloga. Explore a Escola do Tarot, a biblioteca e consultas na Divina Bruxa.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://divinabruxa.com.br/#website"}}]}</script>\n' +
+    '  <link rel="stylesheet" href="whit-alma-divina-sessoes-v1.css">\n' +
+    '  <link rel="stylesheet" href="whit-alma-divina-experiencia-v1.css">\n' +
+    '</head>\n' +
+    '<body data-route="home" data-menu="closed">\n' +
+    '  <a class="skip-link" href="#main">Pular para a experiência</a>\n' +
+    '\n' +
+    '  <div class="cosmos" aria-hidden="true">\n' +
+    '    <span class="cosmos__veil"></span>\n' +
+    '    <span class="cosmos__stars"></span>\n' +
+    '  </div>\n' +
+    '\n' +
+    '  <header class="journey-bar" aria-label="Navegação da jornada">\n' +
+    '    <a class="wordmark" href="#/home" data-route-link="home" aria-label="Divina Bruxa — Orbe das Realidades — início">\n' +
+    '      <img class="wordmark__orb" src="divina-orb-thumb-v1.webp" alt="" width="96" height="96" aria-hidden="true">\n' +
+    '      <span class="wordmark__copy">\n' +
+    '        <b>DIVINA BRUXA</b>\n' +
+    '        <small>ORBE DAS REALIDADES</small>\n' +
+    '      </span>\n' +
+    '    </a>\n' +
+    '    <button id="journeyTrigger" class="journey-trigger" type="button" aria-label="Abrir o Menu Mágico" aria-haspopup="dialog" aria-controls="journey" aria-expanded="false">\n' +
+    '      <span class="journey-trigger__sigil" aria-hidden="true">⛤</span>\n' +
+    '      <span>Viajar</span>\n' +
+    '    </button>\n' +
+    '  </header>\n' +
+    '\n' +
+    '  <main id="main" tabindex="-1">\n' +
+    '    <section id="home" class="world home-world is-active" data-world="home" aria-labelledby="homeTitle">\n' +
+    '      <h1 id="homeTitle" class="sr-only" tabindex="-1">Divina Bruxa — Tarot online e Orbe das Realidades</h1>\n' +
+    '      <noscript><div class="world-heading"><h2>Entre no universo da Divina Bruxa</h2><p>A Orbe interativa precisa de JavaScript. Os guias e significados continuam disponíveis:</p><p><a href="tarot-livre.html">Tarot Livre</a> · <a href="carta-do-dia.html">Carta do Dia</a> · <a href="tiragens-de-tarot.html">Tiragens</a> · <a href="cartas-do-tarot.html">Significados das 78 cartas</a> · <a href="escola-do-tarot.html">Escola do Tarot</a> · <a href="sobre-a-divina-bruxa.html">Sobre a Divina Bruxa e Whit</a></p></div></noscript>\n' +
+    '    </section>\n' +
+    '\n' +
+    '    <section id="tarot" class="world tarot-world" data-world="tarot" aria-labelledby="tarotTitle" hidden>\n' +
+    '      <div class="world-heading">\n' +
+    '        <p class="eyebrow">CÂMARA DO VAZIO VIOLETA</p>\n' +
+    '        <h1 id="tarotTitle" tabindex="-1">Tarot Livre</h1>\n' +
+    '        <p>78 cartas diretas. Revele no seu ritmo e escolha quando abrir uma história simbólica da Whit.</p>\n' +
+    '        <a href="#/whit" data-route-link="whit" class="whit-tarot-entry">Encontrar Whit Alma Divina</a>\n' +
+    '      </div>\n' +
+    '\n' +
+    '      <div class="tarot-layout">\n' +
+    '        <section class="card-chamber" aria-label="Carta revelada">\n' +
+    '          <div class="card-chamber__halo" aria-hidden="true"></div>\n' +
+    '          <button id="currentCard" class="current-card is-empty" type="button" aria-label="Nenhuma carta revelada" disabled>\n' +
+    '            <span class="current-card__empty" aria-hidden="true">\n' +
+    '              <i>✦</i>\n' +
+    '              <small>A próxima carta ainda dorme</small>\n' +
+    '            </span>\n' +
+    '            <img id="currentCardImage" alt="" width="512" height="768" hidden>\n' +
+    '          </button>\n' +
+    '          <div class="card-caption" aria-live="polite">\n' +
+    '            <p id="cardPosition">O CÍRCULO AGUARDA</p>\n' +
+    '            <h2 id="cardName">Toque na Orbe</h2>\n' +
+    '            <span id="cardMeta">Sempre direta · situação, tendência e conselho</span>\n' +
+    '          </div>\n' +
+    '        </section>\n' +
+    '\n' +
+    '        <aside class="tarot-ledger" aria-label="Estado da Mesa Real">\n' +
+    '          <div class="tarot-count">\n' +
+    '            <span><b id="revealedCount">0</b><small>reveladas</small></span>\n' +
+    '            <i aria-hidden="true"></i>\n' +
+    '            <span><b id="remainingCount">78</b><small>ocultas</small></span>\n' +
+    '          </div>\n' +
+    '          <div class="tarot-progress" aria-hidden="true"><i id="tarotProgress"></i></div>\n' +
+    '          <div id="revealedTrail" class="revealed-trail" aria-label="Últimas cartas reveladas"></div>\n' +
+    '          <button id="tarotArbitrioAction" class="arbitrio-invoke" type="button" disabled>CONSULTAR WHIT TARÓLOGA</button>\n' +
+    '          <section id="tarotArbitrio" class="arbitrio-panel" aria-labelledby="tarotArbitrioTitle" aria-live="polite" hidden>\n' +
+    '            <p class="arbitrio-panel__label">WHIT TARÓLOGA · CONSULTA DA SUA VIDA</p>\n' +
+    '            <h3 id="tarotArbitrioTitle"></h3>\n' +
+    '            <p id="tarotArbitrioWhisper" class="arbitrio-panel__whisper"></p>\n' +
+    '            <p id="tarotArbitrioStory" class="arbitrio-panel__story"></p>\n' +
+    '            <p id="tarotArbitrioClosing" class="arbitrio-panel__closing"></p>\n' +
+    '            <div id="tarotDepthChoices" class="living-depth__choices" aria-label="Aprofundar esta consulta" hidden></div>\n' +
+    '            <p id="tarotDepthResponse" class="living-depth__response" aria-live="polite" hidden></p>\n' +
+    '            <small id="tarotArbitrioSignature" class="arbitrio-signature"></small>\n' +
+    '            <small class="arbitrio-disclaimer">Leitura espiritual e simbólica — seu caminho e suas escolhas continuam livres.</small>\n' +
+    '          </section>\n' +
+    '          <details class="daily-depth">\n' +
+    '            <summary>Whit · ler a sequência da mesa</summary>\n' +
+    '            <label for="tarotSequenceQuestion">Sua pergunta (opcional)</label>\n' +
+    '            <textarea id="tarotSequenceQuestion" rows="2" maxlength="700" placeholder="Que reflexão você busca nesta sequência?"></textarea>\n' +
+    '            <button id="tarotSequenceAction" class="arbitrio-invoke" type="button" disabled>LER A SEQUÊNCIA REVELADA</button>\n' +
+    '            <label for="tarotSequenceHistory">Leituras recentes (até 8)</label>\n' +
+    '            <select id="tarotSequenceHistory" disabled><option value="">Escolha uma leitura salva</option></select>\n' +
+    '            <section id="tarotSequencePanel" class="arbitrio-panel" aria-labelledby="tarotSequenceTitle" aria-live="polite" hidden>\n' +
+    '              <p id="tarotSequenceStatus"></p>\n' +
+    '              <h3 id="tarotSequenceTitle"></h3>\n' +
+    '              <p id="tarotSequenceEssence" class="arbitrio-panel__whisper"></p>\n' +
+    '              <div id="tarotSequenceChoi'... 24964 more characters
+  
+      at TestContext.<anonymous> (file:///workspace/scratch/b2a8bd3f1f4f/divinabruxa/tests/integrity.test.mjs:76:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: `<!doctype html>\n<html lang="pt-BR">\n<head>\n  <meta charset="utf-8">\n  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://kyphdsamyygavmkzyezr.supabase.co https://kyphdsamyygavmkzyezr.storage.supabase.co; connect-src 'self' https://kyphdsamyygavmkzyezr.supabase.co https://kyphdsamyygavmkzyezr.storage.supabase.co; frame-src https://open.spotify.com; media-src 'self' blob: https://kyphdsamyygavmkzyezr.supabase.co https://kyphdsamyygavmkzyezr.storage.supabase.co; worker-src 'self'; manifest-src 'self'; form-action 'self' https://kyphdsamyygavmkzyezr.supabase.co; upgrade-insecure-requests">\n  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n  <meta name="divina-release" content="4.2.1-lancamento-20261003">\n  <meta name="theme-color" content="#240536">\n  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">\n  <meta name="description" content="Um convite ao autoconhecimento: explore o Tarot, encontre Whit Taróloga e descubra um universo de símbolos, aprendizado e música. Sua jornada começa aqui.">\n  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">\n  <meta name="referrer" content="strict-origin-when-cross-origin">\n  <meta property="og:type" content="website">\n  <meta property="og:locale" content="pt_BR">\n  <meta property="og:site_name" content="Divina Bruxa">\n  <meta property="og:title" content="Divina Bruxa — Um universo para escutar sua própria luz">\n  <meta property="og:description" content="Um convite ao autoconhecimento: explore o Tarot, encontre Whit Taróloga e descubra um universo de símbolos, aprendizado e música. Sua jornada começa aqui.">\n  <meta property="og:url" content="https://divinabruxa.com.br/">\n  <link rel="canonical" href="https://divinabruxa.com.br/">\n  <meta property="og:image" content="https://divinabruxa.com.br/icon-512.png">\n  <meta property="og:image:alt" content="Orbe das Realidades da Divina Bruxa">\n  <meta name="twitter:card" content="summary_large_image">\n  <meta name="twitter:title" content="Divina Bruxa — Um universo para escutar sua própria luz">\n  <meta name="twitter:description" content="Um convite ao autoconhecimento: explore o Tarot, encontre Whit Taróloga e descubra um universo de símbolos, aprendizado e música. Sua jornada começa aqui.">\n  <meta name="twitter:image" content="https://divinabruxa.com.br/icon-512.png?v=20261126">\n  <link rel="alternate" href="convite.html" title="Conheça a Divina Bruxa">\n  <link rel="icon" href="favicon.ico?v=20261126">\n  <link rel="icon" type="image/png" sizes="32x32" href="icon-32.png?v=20261126">\n  <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=20261126">\n  <link rel="manifest" href="manifest.webmanifest?v=20261126">\n  <title>Divina Bruxa — Um universo para escutar sua própria luz</title>\n  <link rel="preload" href="assets/orbe.webp" as="image" type="image/webp">\n  <link rel="preload" href="divina-universe-retina-v523.webp" as="image" type="image/webp">\n  <link rel="stylesheet" href="styles.css?v=4.2.1-acessibilidade-20261003">\n  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://divinabruxa.com.br/#organization", "name": "Divina Bruxa", "alternateName": ["Divina Bruxa 33", "Orbe das Realidades"], "url": "https://divinabruxa.com.br/", "logo": "https://divinabruxa.com.br/icon-512.png"}, {"@type": "WebSite", "@id": "https://divinabruxa.com.br/#website", "name": "Divina Bruxa", "url": "https://divinabruxa.com.br/", "inLanguage": "pt-BR", "publisher": {"@id": "https://divinabruxa.com.br/#organization"}}, {"@type": "WebPage", "@id": "https://divinabruxa.com.br/#webpage", "url": "https://divinabruxa.com.br/", "name": "Divina Bruxa — Tarot online e Whit Taróloga", "description": "Tarot online com 78 cartas, Carta do Dia e tiragens interpretadas pela Whit Taróloga. Explore a Escola do Tarot, a biblioteca e consultas na Divina Bruxa.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://divinabruxa.com.br/#website"}}]}</script>\n  <link rel="stylesheet" href="whit-alma-divina-sessoes-v1.css">\n  <link rel="stylesheet" href="whit-alma-divina-experiencia-v1.css">\n</head>\n<body data-route="home" data-menu="closed">\n  <a class="skip-link" href="#main">Pular para a experiência</a>\n\n  <div class="cosmos" aria-hidden="true">\n    <span class="cosmos__veil"></span>\n    <span class="cosmos__stars"></span>\n  </div>\n\n  <header class="journey-bar" aria-label="Navegação da jornada">\n    <a class="wordmark" href="#/home" data-route-link="home" aria-label="Divina Bruxa — Orbe das Realidades — início">\n      <img class="wordmark__orb" src="divina-orb-thumb-v1.webp" alt="" width="96" height="96" aria-hidden="true">\n      <span class="wordmark__copy">\n        <b>DIVINA BRUXA</b>\n        <small>ORBE DAS REALIDADES</small>\n      </span>\n    </a>\n    <button id="journeyTrigger" class="journey-trigger" type="button" aria-label="Abrir o Menu Mágico" aria-haspopup="dialog" aria-controls="journey" aria-expanded="false">\n      <span class="journey-trigger__sigil" aria-hidden="true">⛤</span>\n      <span>Viajar</span>\n    </button>\n  </header>\n\n  <main id="main" tabindex="-1">\n    <section id="home" class="world home-world is-active" data-world="home" aria-labelledby="homeTitle">\n      <h1 id="homeTitle" class="sr-only" tabindex="-1">Divina Bruxa — Tarot online e Orbe das Realidades</h1>\n      <noscript><div class="world-heading"><h2>Entre no universo da Divina Bruxa</h2><p>A Orbe interativa precisa de JavaScript. Os guias e significados continuam disponíveis:</p><p><a href="tarot-livre.html">Tarot Livre</a> · <a href="carta-do-dia.html">Carta do Dia</a> · <a href="tiragens-de-tarot.html">Tiragens</a> · <a href="cartas-do-tarot.html">Significados das 78 cartas</a> · <a href="escola-do-tarot.html">Escola do Tarot</a> · <a href="sobre-a-divina-bruxa.html">Sobre a Divina Bruxa e Whit</a></p></div></noscript>\n    </section>\n\n    <section id="tarot" class="world tarot-world" data-world="tarot" aria-labelledby="tarotTitle" hidden>\n      <div class="world-heading">\n        <p class="eyebrow">CÂMARA DO VAZIO VIOLETA</p>\n        <h1 id="tarotTitle" tabindex="-1">Tarot Livre</h1>\n        <p>78 cartas diretas. Revele no seu ritmo e escolha quando abrir uma história simbólica da Whit.</p>\n        <a href="#/whit" data-route-link="whit" class="whit-tarot-entry">Encontrar Whit Alma Divina</a>\n      </div>\n\n      <div class="tarot-layout">\n        <section class="card-chamber" aria-label="Carta revelada">\n          <div class="card-chamber__halo" aria-hidden="true"></div>\n          <button id="currentCard" class="current-card is-empty" type="button" aria-label="Nenhuma carta revelada" disabled>\n            <span class="current-card__empty" aria-hidden="true">\n              <i>✦</i>\n              <small>A próxima carta ainda dorme</small>\n            </span>\n            <img id="currentCardImage" alt="" width="512" height="768" hidden>\n          </button>\n          <div class="card-caption" aria-live="polite">\n            <p id="cardPosition">O CÍRCULO AGUARDA</p>\n            <h2 id="cardName">Toque na Orbe</h2>\n            <span id="cardMeta">Sempre direta · situação, tendência e conselho</span>\n          </div>\n        </section>\n\n        <aside class="tarot-ledger" aria-label="Estado da Mesa Real">\n          <div class="tarot-count">\n            <span><b id="revealedCount">0</b><small>reveladas</small></span>\n            <i aria-hidden="true"></i>\n            <span><b id="remainingCount">78</b><small>ocultas</small></span>\n          </div>\n          <div class="tarot-progress" aria-hidden="true"><i id="tarotProgress"></i></div>\n          <div id="revealedTrail" class="revealed-trail" aria-label="Últimas cartas reveladas"></div>\n          <button id="tarotArbitrioAction" class="arbitrio-invoke" type="button" disabled>CONSULTAR WHIT TARÓLOGA</button>\n          <section id="tarotArbitrio" class="arbitrio-panel" aria-labelledby="tarotArbitrioTitle" aria-live="polite" hidden>\n            <p class="arbitrio-panel__label">WHIT TARÓLOGA · CONSULTA DA SUA VIDA</p>\n            <h3 id="tarotArbitrioTitle"></h3>\n            <p id="tarotArbitrioWhisper" class="arbitrio-panel__whisper"></p>\n            <p id="tarotArbitrioStory" class="arbitrio-panel__story"></p>\n            <p id="tarotArbitrioClosing" class="arbitrio-panel__closing"></p>\n            <div id="tarotDepthChoices" class="living-depth__choices" aria-label="Aprofundar esta consulta" hidden></div>\n            <p id="tarotDepthResponse" class="living-depth__response" aria-live="polite" hidden></p>\n            <small id="tarotArbitrioSignature" class="arbitrio-signature"></small>\n            <small class="arbitrio-disclaimer">Leitura espiritual e simbólica — seu caminho e suas escolhas continuam livres.</small>\n          </section>\n          <details class="daily-depth">\n            <summary>Whit · ler a sequência da mesa</summary>\n            <label for="tarotSequenceQuestion">Sua pergunta (opcional)</label>\n            <textarea id="tarotSequenceQuestion" rows="2" maxlength="700" placeholder="Que reflexão você busca nesta sequência?"></textarea>\n            <button id="tarotSequenceAction" class="arbitrio-invoke" type="button" disabled>LER A SEQUÊNCIA REVELADA</button>\n            <label for="tarotSequenceHistory">Leituras recentes (até 8)</label>\n            <select id="tarotSequenceHistory" disabled><option value="">Escolha uma leitura salva</option></select>\n            <section id="tarotSequencePanel" class="arbitrio-panel" aria-labelledby="tarotSequenceTitle" aria-live="polite" hidden>\n              <p id="tarotSequenceStatus"></p>\n              <h3 id="tarotSequenceTitle"></h3>\n              <p id="tarotSequenceEssence" class="arbitrio-panel__whisper"></p>\n              <div id="tarotSequenceChoi`... 24964 more characters,
+    expected: /rel="manifest" href="manifest\.webmanifest"/,
+    operator: 'match',
+    diff: 'simple'
+  }
+
+test at tests/public-release.test.mjs:20:1
+✖ o corte público preserva as 320 páginas e o domínio oficial (3.770095ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  322 !== 320
+  
+      at TestContext.<anonymous> (file:///workspace/scratch/b2a8bd3f1f4f/divinabruxa/tests/public-release.test.mjs:22:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 322,
+    expected: 320,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/public-release.test.mjs:105:1
+✖ manifesto e chão offline usam somente arquivos existentes (0.681413ms)
+  Error: ENOENT: no such file or directory, stat '/workspace/scratch/b2a8bd3f1f4f/divinabruxa/icon-192.png?v=20261126'
+      at async stat (node:internal/fs/promises:1750:18)
+      at async TestContext.<anonymous> (file:///workspace/scratch/b2a8bd3f1f4f/divinabruxa/tests/public-release.test.mjs:107:38)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    errno: -2,
+    code: 'ENOENT',
+    syscall: 'stat',
+    path: '/workspace/scratch/b2a8bd3f1f4f/divinabruxa/icon-192.png?v=20261126'
+  }
