@@ -1,0 +1,13 @@
+DIVINA BRUXA — A VERDADE DA ORBE — MACROETAPA 1
+
+Entrega diagnóstica. Arquivos individuais e sem pastas no pacote.
+Pode guardar estes arquivos na raiz do GitHub como documentação.
+Não substituir index.html, app.js, sw.js ou módulos nesta etapa.
+Não adicionar o script de auditoria ao HTML: ele é exclusivo de Node 20+.
+Nenhum motor, visual, dado pessoal ou cobrança foi alterado.
+
+Leia ORBE-AUDITORIA-MACROETAPA-1.md e ORBE-PLANO-OITO-MACROETAPAS.md.
+ORBE-INVENTARIO-20261129.json contém hashes, grafo e verificações.
+ORBE-LEITURAS-BASE-20261129.json contém exemplos sintéticos atuais.
+ORBE-TESTES-ATUAIS-20261129.txt registra 157 aprovados e 4 falhas preexistentes.
+A auditoria não certifica Safari/iPhone, APIs remotas, lançamento nem todas as combinações narrativas.

@@ -1,0 +1,4545 @@
+{
+  "commit": "c3c9a6b569a6505f7b7a990259b51fce255fc117",
+  "generatedAt": "2026-11-29T05:26:03.699Z",
+  "limitations": [
+    "Grafo por imports ESM estáticos; imports dinâmicos não são rastreados.",
+    "Checks sintáticos não executam interface.",
+    "Testes não comprovam qualidade editorial integral, iPhone real, APIs autenticadas ou lançamento."
+  ],
+  "inventory": [
+    {
+      "path": "404.html",
+      "bytes": 1427,
+      "sha256": "f504bc68fc8e4aad786e90bd1398e591e7ae63f82a94c6704eb39958e345d822"
+    },
+    {
+      "path": "ATIVACAO-EMAIL-DNS-2026-10-03.txt",
+      "bytes": 2844,
+      "sha256": "cf315b3d7e5a7aa991717fc779d973d9f83c0d852e10444bd525c1c89c11c8ff"
+    },
+    {
+      "path": "CNAME",
+      "bytes": 19,
+      "sha256": "5221eb592e0235f65c0dd92e75ff80248b30ba7d08a10ee1613a80d4f791d8e6"
+    },
+    {
+      "path": "INSTALAR-WHIT-ALMA-DIVINA-ETAPA-2.txt",
+      "bytes": 769,
+      "sha256": "beaeede68889f6be23431194373fd931bb233f5aa03fc246042dec6c1aeb5db3"
+    },
+    {
+      "path": "INSTALAR-WHIT-ALMA-DIVINA-ETAPA-3.txt",
+      "bytes": 1862,
+      "sha256": "48bae2034b19f32af14990842a17309c0054457e6082c6dd44c01d8803e203f1"
+    },
+    {
+      "path": "INSTALAR-WHIT-ALMA-DIVINA-ETAPA-4.txt",
+      "bytes": 1472,
+      "sha256": "bea0edb19c67bb0325ddf906681c316ead53520ea9bfe0f6c9ff63dd77cc1912"
+    },
+    {
+      "path": "INSTALAR-WHIT-ALMA-DIVINA-ETAPA-5.txt",
+      "bytes": 1860,
+      "sha256": "34318819837adb0b00260fcac9b19b07aa61d815be7661d9dfd06052875196c1"
+    },
+    {
+      "path": "INSTALAR-WHIT-ALMA-DIVINA-ETAPA-6.txt",
+      "bytes": 1590,
+      "sha256": "d1e5bb4c4a499af04f97283c9e92baf6fdcd4e729d521f10bc2eb95cfade27b0"
+    },
+    {
+      "path": "INSTALAR-WHIT-ALMA-DIVINA-ETAPA-7.txt",
+      "bytes": 1724,
+      "sha256": "b9085b1a5733c94f90b7937965ebe81a40f0c904d0803224bf8d16b777c96187"
+    },
+    {
+      "path": "INSTALAR-WHIT-ALMA-DIVINA-ETAPA-8.txt",
+      "bytes": 1645,
+      "sha256": "d2ae9f551bbdc60d4fffb48c64946c84a693a89b483641e1a3130ea747261ab8"
+    },
+    {
+      "path": "LEIA-ANTES-DE-ENVIAR-AO-GITHUB.txt",
+      "bytes": 1477,
+      "sha256": "23319d9c96cf0f68ae2bf283a237e95b5d831a677ebdfa06834f49b3bdfa3527"
+    },
+    {
+      "path": "PLANO-LANCAMENTO-2026-10-03.txt",
+      "bytes": 4931,
+      "sha256": "4d496b096ff2bd8b4ba3fc14fddbea15abfff6083c827060f8e43745ba0696f5"
+    },
+    {
+      "path": "PLANO-SUPREMO-WHIT-ALMA-DIVINA.md",
+      "bytes": 15080,
+      "sha256": "ac4263adec8e8e5bb009bf167e431d66731a13c425de44c7680c584b6dbd0b16"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-CHECKPOINT.json",
+      "bytes": 949301,
+      "sha256": "04aa8fe9263dc6a102bd5f57ae2acd79921320bde2219978ebe04a10ebc994c8"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-CORPUS-ETAPA-4.json",
+      "bytes": 200355,
+      "sha256": "2eadb814de8d3e73f8ca2515581bd18b94a91ec0ba8c4ddeab5aaa399e4198dc"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-EXEMPLOS-ETAPA-2.md",
+      "bytes": 2114,
+      "sha256": "c4b576737022e5ec9acd4151f5ecd0314733b11ea63f2cb88fe6c5b386b46b47"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-EXEMPLOS-ETAPA-3.md",
+      "bytes": 4345,
+      "sha256": "8eadffaed42888a83736c8af4d5963fa657266d0a9690916e6e721bc87cc8b2f"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-EXEMPLOS-ETAPA-4.md",
+      "bytes": 26930,
+      "sha256": "11fe5a51e441c61fae32593124a056dcf9473cf7681d027d9e76d6f08ef526cd"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-EXEMPLOS-ETAPA-6.md",
+      "bytes": 28123,
+      "sha256": "e774951ff2f17669f3a5d904d33babf66024fc569326755cfa1d5b58e506ff3f"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-FECHAMENTO-TECNICO.md",
+      "bytes": 5497,
+      "sha256": "dcd6a7afcc7cb5415c5be0dea1ec1676d12cdb261cb23426fb75c1ca92851c73"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-GUIA-DE-VOZ.md",
+      "bytes": 2668,
+      "sha256": "204998de6408517b2553b2cc3926bea9d9d0ef094b8c0a0c76339d64c50bc0c5"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-LEITURAS-ANTES.json",
+      "bytes": 341696,
+      "sha256": "bb73f1d0f8ff022fc6f43dfbfe3eacfaef0e2d66ce3f0c03dd3e87c49d7b7a5c"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MACROETAPA-1.md",
+      "bytes": 8036,
+      "sha256": "12dbf6c301725fac02e359bc7ff00c3cc0ba916db1a0ece9e3afe21e512df37e"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MACROETAPA-2.md",
+      "bytes": 5330,
+      "sha256": "a1ca82e521517abf49d8f3a938f6296b808a5e75b314e7b7bf9b9a2024ab5f78"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MACROETAPA-3.md",
+      "bytes": 5551,
+      "sha256": "778e4cf1426a5b839d08d7548651c2cb53f8334f78884f9a75ac65303f9e75c9"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MACROETAPA-4.md",
+      "bytes": 4584,
+      "sha256": "1dfd1c71eb7b1f51abe053789d6c92aa30a4f6ccfe1f32ce9a59f4a8fb48d017"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MACROETAPA-5.md",
+      "bytes": 4748,
+      "sha256": "ceb883203e98de44ba615c856b2e3ad20ccbc42ec364f996f81ba29751134c39"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MACROETAPA-6.md",
+      "bytes": 4790,
+      "sha256": "350fba513fa546b3d246165898ca36f1edcb4ef3c3d9404413a1a7f6cc8626fc"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MACROETAPA-7.md",
+      "bytes": 4163,
+      "sha256": "9ad96789eb0de545b8f7b728bcd8b9a040e5d86bc0dee64210f624b26d07f59c"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MANIFESTO-BASE.json",
+      "bytes": 14132,
+      "sha256": "cea908caf66d9709ffa427d6266f72ca19457bd774356297d7e2d00b8b07537d"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MANIFESTO-ETAPA-2.json",
+      "bytes": 1600,
+      "sha256": "8f14bfe8d23dd941005332882d8ce5d79e517f0e3d9a12df21b1fe95220e173a"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MANIFESTO-ETAPA-3.json",
+      "bytes": 2450,
+      "sha256": "aa840f03b69dc20eee5d082015a2d7fa1de2c097c7badc41fc0f2e60ae55d92e"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MANIFESTO-ETAPA-4.json",
+      "bytes": 2705,
+      "sha256": "0afc12d8688768f40a041d2f4d666510333dfc9ed3ee04bb3cae92cb531fa389"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MANIFESTO-ETAPA-5.json",
+      "bytes": 1993,
+      "sha256": "9e095450d4343b409fff2d85a4ad94173321f1760a75c61e08e96fcd9f4d7627"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MANIFESTO-ETAPA-6.json",
+      "bytes": 2237,
+      "sha256": "35137871410ae00cb60e327a77437f908bc627a0ba390ad9cedcc5775dbe9dfb"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MANIFESTO-ETAPA-7.json",
+      "bytes": 2448,
+      "sha256": "7bd55588a90b078f10893f08da7b3186d4ab1a424576837c2982eb451a8d69a4"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MANIFESTO-ETAPA-8.json",
+      "bytes": 2100,
+      "sha256": "df052060f0b48f17025c444beeac05ebd8ce986e0322dc00658de3f7091185e1"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-MODULOS-APOSENTADOS.json",
+      "bytes": 1980,
+      "sha256": "a3487975042801ce4933618cc5dca66d3921d266d15f86e30fa3be86d9e128bc"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-RETORNO-ETAPA-3.json",
+      "bytes": 104262,
+      "sha256": "126ca889e5320d990f92c91450610fea026fac97121db7478910cb4bdca08c0a"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-RETORNO-ETAPA-4.json",
+      "bytes": 65128,
+      "sha256": "cce88305bc810dcbae061c1f511feabd75505a9bb26e1eac37413378eb3f4e2c"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-RETORNO-ETAPA-5.json",
+      "bytes": 94938,
+      "sha256": "828a8ffc4d404b47059c60e8d4c6f43ccf000898a6533dddcd03038d09eac09b"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-RETORNO-ETAPA-6.json",
+      "bytes": 108254,
+      "sha256": "0aa369a4b52983adb7cd0750b802f5567010ad3405b63cb2713fbab1a34e2d7a"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-RETORNO-ETAPA-7.json",
+      "bytes": 126060,
+      "sha256": "eebcef5e8680cd97d59c53c98ef7208a4267c0266bfc5a6f258c6569adda857c"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-RETORNO-ETAPA-8.json",
+      "bytes": 51272,
+      "sha256": "81b07248398596de390fa5d93b464715784ddcf7a1c2ad92168a54f34fc9fb82"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-VALIDACAO-ETAPA-2.txt",
+      "bytes": 6577,
+      "sha256": "be52b68332641aad8f654553535c0a3b4963997d03a7043641217d0a353579f1"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-VALIDACAO-ETAPA-3.txt",
+      "bytes": 7834,
+      "sha256": "9d6b19435e8d4c9c63255c7b19aaf9d6e1c464c602d40cc55cee059c8f566c79"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-VALIDACAO-ETAPA-4.txt",
+      "bytes": 9404,
+      "sha256": "283b7d181ccb246c8f4296570749d2847dc9c132b7c5f5f24669f4e55112c892"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-VALIDACAO-ETAPA-5.txt",
+      "bytes": 10693,
+      "sha256": "0b0fddf5965139bba92f36a4e64fd16e14e9db9ea9aeb5b5602e941e2a9e32de"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-VALIDACAO-ETAPA-6.txt",
+      "bytes": 12052,
+      "sha256": "817e24cc49c34151e147ff9b3b424068729ac64130012ffcccd6a77b1ba29e84"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-VALIDACAO-ETAPA-7.txt",
+      "bytes": 3344,
+      "sha256": "bbcc1869de813edd82d54b4dc901ab3959baad74f508169e9b8ee1c7898bfff7"
+    },
+    {
+      "path": "WHIT-ALMA-DIVINA-VALIDACAO-ETAPA-8.txt",
+      "bytes": 13508,
+      "sha256": "6ca9ef9dda69481694b89b5df86b19cf5a287df21e60927b84d4d092d3775b9b"
+    },
+    {
+      "path": "acessibilidade.html",
+      "bytes": 14269,
+      "sha256": "dc7133d71d0da7048c5fddf48c01eaf6715faf86148e699aea512fd38b41a16b"
+    },
+    {
+      "path": "amazon-store-core-v543.css",
+      "bytes": 4493,
+      "sha256": "e3f6ed12ab010a0ab6bd178ab21316e2553fa303eb1dec89834f1bb6962e4538"
+    },
+    {
+      "path": "amazon-store-core-v543.js",
+      "bytes": 4963,
+      "sha256": "f1a13129be2acc0fffa6f1aa402330285baeb106092271ae7afb12113f47defa"
+    },
+    {
+      "path": "app.js",
+      "bytes": 58529,
+      "sha256": "27352d5a2ab01c6635fcc7850c31c3bec3a54ad35edeb41770a7b87bb77cfa34"
+    },
+    {
+      "path": "arbitrio-engine-v360.js",
+      "bytes": 794,
+      "sha256": "5d0da458cc2a153696ff0520f50d0a9855196aba19372c985de617592ed07e0b"
+    },
+    {
+      "path": "arbitrio-engine-v370.js",
+      "bytes": 308,
+      "sha256": "c61c6be8b25eafc4ac69174c71c4e2be7f3cf1a0b37cacb5d15ce85fa1889c3d"
+    },
+    {
+      "path": "arcanos-maiores.html",
+      "bytes": 21186,
+      "sha256": "06be224c8916d0d6fa9aee2533087371e72db26a4eac3852ae747f70023e5eac"
+    },
+    {
+      "path": "arcanos-menores.html",
+      "bytes": 16126,
+      "sha256": "ada9899da902dbe7ac0d5c8876445610fad51215062edf77a4d1acd1fdf3e0a9"
+    },
+    {
+      "path": "arvore-da-vida-no-tarot.html",
+      "bytes": 11719,
+      "sha256": "4256b13c48416ac3e9ee4d0f0503c211fe64f2b03811b97d63a78528d6c64753"
+    },
+    {
+      "path": "assets/cards/card-00.webp",
+      "bytes": 82988,
+      "sha256": "cc896a7da93f8613bd696cf1848ec9fb7cf24a6f4eccdf65f084d344f7fc6d5c"
+    },
+    {
+      "path": "assets/cards/card-01.webp",
+      "bytes": 76994,
+      "sha256": "69803e3a7e27bd692bbe8b3363f4b909388175119c2fc949d568084071157d72"
+    },
+    {
+      "path": "assets/cards/card-02.webp",
+      "bytes": 83010,
+      "sha256": "80080b31d0642016f12d27ced17efaf2512a55c40f4fc80a73d94499e3d7c8cd"
+    },
+    {
+      "path": "assets/cards/card-03.webp",
+      "bytes": 108240,
+      "sha256": "8eb02da110957e953c40243d73e2cbd445dfb43b245c0c224bcc754343f9b964"
+    },
+    {
+      "path": "assets/cards/card-04.webp",
+      "bytes": 92022,
+      "sha256": "128146d749e972ef2ece27077f9121bf9b48b6284852c2082edb05ba33753091"
+    },
+    {
+      "path": "assets/cards/card-05.webp",
+      "bytes": 87286,
+      "sha256": "0fa378f87b2e19be4f4d0364b0a14e607863347f1dbcc35580ca70d00a8a0948"
+    },
+    {
+      "path": "assets/cards/card-06.webp",
+      "bytes": 90198,
+      "sha256": "4139fc22b6438d12ec762bdb2441c1c9260f18fbd0962cd6769bf27406f1db0f"
+    },
+    {
+      "path": "assets/cards/card-07.webp",
+      "bytes": 105714,
+      "sha256": "5d8b303934dd161c84ccc04316c9cbb19d62a28594295c0dd202f8d7b2188640"
+    },
+    {
+      "path": "assets/cards/card-08.webp",
+      "bytes": 97658,
+      "sha256": "e19588f881b7e6fd81d6630bbfcf0d8e206ee0917930ec642befccd9aa945c9b"
+    },
+    {
+      "path": "assets/cards/card-09.webp",
+      "bytes": 92490,
+      "sha256": "2a6dca80651d0281ad5b70f2a34ca8d5ddc5ff096fc64ae21ca1013e1e3b24e2"
+    },
+    {
+      "path": "assets/cards/card-10.webp",
+      "bytes": 96048,
+      "sha256": "fcd353997f731dcea33db0f944f6bc353075fcc09c07e206d91bdbdba23348e8"
+    },
+    {
+      "path": "assets/cards/card-11.webp",
+      "bytes": 84170,
+      "sha256": "7496fb69adbdbccf678dde3b24bc81135badae78b5fd8442d36f3619913e9145"
+    },
+    {
+      "path": "assets/cards/card-12.webp",
+      "bytes": 104870,
+      "sha256": "4e37d27242e21256b36bd70612adc485c165576a14f4930e783929dd61214bde"
+    },
+    {
+      "path": "assets/cards/card-13.webp",
+      "bytes": 67666,
+      "sha256": "ba16f7f49c4135ffa44bf03f59689a7b0ea297be92d04d15281bca36832ba0da"
+    },
+    {
+      "path": "assets/cards/card-14.webp",
+      "bytes": 98260,
+      "sha256": "507816325bb2409c239124ca4f5eafb1c8ca66876d7a0f2bdb5eb91a2e488ab3"
+    },
+    {
+      "path": "assets/cards/card-15.webp",
+      "bytes": 67476,
+      "sha256": "021cfd345d75ccd96fbe8f5602501233a51661b4ab204b56a8bafa26e013afdc"
+    },
+    {
+      "path": "assets/cards/card-16.webp",
+      "bytes": 89144,
+      "sha256": "6b9c3abb575d925b8afb1d40943aaa2fa79a81263d64d4a43f8daac8c5d4fe91"
+    },
+    {
+      "path": "assets/cards/card-17.webp",
+      "bytes": 97614,
+      "sha256": "a87cfeb04546ad5ac6f2c072c3960b80aa06990cbef7250ac9d534b83113cb95"
+    },
+    {
+      "path": "assets/cards/card-18.webp",
+      "bytes": 73616,
+      "sha256": "25525dd6f641c81124c2941031e239445f8878d7c7c64007689acc94d3ea840d"
+    },
+    {
+      "path": "assets/cards/card-19.webp",
+      "bytes": 95258,
+      "sha256": "379fc80781cd850ee31789222c6ac4db0e494cef3fa77619262c9ed34b12a1a5"
+    },
+    {
+      "path": "assets/cards/card-20.webp",
+      "bytes": 70574,
+      "sha256": "a2755154c35e47192cffe64f536359f2def7c0b45b5e8c63eaf7bc88a38671ed"
+    },
+    {
+      "path": "assets/cards/card-21.webp",
+      "bytes": 124766,
+      "sha256": "e077d817e473de5795bdabe14bd38a81bde8b8ec358c10a3aae07ea133179b85"
+    },
+    {
+      "path": "assets/cards/card-22.webp",
+      "bytes": 86996,
+      "sha256": "6110196652e867efc7c6d57627d9d1fafed20a442c13983dc8484d7a3c6d9802"
+    },
+    {
+      "path": "assets/cards/card-23.webp",
+      "bytes": 67298,
+      "sha256": "f887ba1de5cdd2ec3cb5a433247598446b78eaa2305de95e54925ab46875acca"
+    },
+    {
+      "path": "assets/cards/card-24.webp",
+      "bytes": 69594,
+      "sha256": "f3d130af0459a2e3c2b32d745ce8246771aa1ba4311e411623d93eff37b9ee5e"
+    },
+    {
+      "path": "assets/cards/card-25.webp",
+      "bytes": 67032,
+      "sha256": "d1bc1384bea242675da5ad283c5f7a5a61d75b2d6737616e0348b8ef9fda393b"
+    },
+    {
+      "path": "assets/cards/card-26.webp",
+      "bytes": 90782,
+      "sha256": "2bb4d9b28911aded89b54295c4516bf36af657a38f088170150a321d8257b48b"
+    },
+    {
+      "path": "assets/cards/card-27.webp",
+      "bytes": 76694,
+      "sha256": "28d1a5694616a999a64c69d9a01759070c11c6b8d85c7a646684476ebcebe6bb"
+    },
+    {
+      "path": "assets/cards/card-28.webp",
+      "bytes": 78358,
+      "sha256": "96fc73d227d9bb3e9d535ca68671d105f864b844386d2df53700e10efac9efd0"
+    },
+    {
+      "path": "assets/cards/card-29.webp",
+      "bytes": 81084,
+      "sha256": "a1b25ee7c2bea682b27b2272b802758ce7df2a5fbf4456df3f9ead6dbf00d00f"
+    },
+    {
+      "path": "assets/cards/card-30.webp",
+      "bytes": 80934,
+      "sha256": "dcce19e55822b2ab8b9d7c29e370a63a322d1caad503f38d16cbcf0b65426a99"
+    },
+    {
+      "path": "assets/cards/card-31.webp",
+      "bytes": 78848,
+      "sha256": "97c860f9cdc749cdb93e4c6540fbc88db39af12cc69ef8ce730870e9e1a95ee5"
+    },
+    {
+      "path": "assets/cards/card-32.webp",
+      "bytes": 77916,
+      "sha256": "2de71bce6da66771af9d5a2390bbb23c82390da792ebfbd296503a0184b4e483"
+    },
+    {
+      "path": "assets/cards/card-33.webp",
+      "bytes": 68272,
+      "sha256": "810d1190e06e344732e418cad26a71681e3a8955f1842a988c8a9b33403fbc4c"
+    },
+    {
+      "path": "assets/cards/card-34.webp",
+      "bytes": 86020,
+      "sha256": "27e6de9ee278f231e4b7480660aff71e3db768ab7dff70897b3a01cf47ff2b44"
+    },
+    {
+      "path": "assets/cards/card-35.webp",
+      "bytes": 90524,
+      "sha256": "931fd0975e6723ccd569da731fd94a51d572b0493799a2369e126c7beda827e6"
+    },
+    {
+      "path": "assets/cards/card-36.webp",
+      "bytes": 81942,
+      "sha256": "5cc992c079402f289640fcb9aec079369778909723005ec002d72eaff442c969"
+    },
+    {
+      "path": "assets/cards/card-37.webp",
+      "bytes": 62704,
+      "sha256": "0ab91893b706eee6989db72990583a0b739bac87ca2d9b9813ad30ce3ab3a0f5"
+    },
+    {
+      "path": "assets/cards/card-38.webp",
+      "bytes": 68668,
+      "sha256": "d2edba381ee44398191c74c06dd6c892e23f5a47f8e2cfbc280280057d9114d3"
+    },
+    {
+      "path": "assets/cards/card-39.webp",
+      "bytes": 78472,
+      "sha256": "7cfe6a94907ff9b999e83e29e814a9425d96a9dcb62d58944f318da26feef022"
+    },
+    {
+      "path": "assets/cards/card-40.webp",
+      "bytes": 64330,
+      "sha256": "d079a43684fb6339204eef41996bcd987970a2ec1ec1d35580ca215b37c8f0f3"
+    },
+    {
+      "path": "assets/cards/card-41.webp",
+      "bytes": 73614,
+      "sha256": "fa1d6c54b67246dc1b942ced36d2388508e6627c73f5e451922cc283b08cf810"
+    },
+    {
+      "path": "assets/cards/card-42.webp",
+      "bytes": 68784,
+      "sha256": "a023561d9bb64d9b9ea85e8a55f8b4aed683b4369ac18bc65d58593b0cc21f9c"
+    },
+    {
+      "path": "assets/cards/card-43.webp",
+      "bytes": 78356,
+      "sha256": "6e86f9ef74cb16475599f9c4f7ac1f2f2e9ac0d93b5fee0a5576da486f2765f3"
+    },
+    {
+      "path": "assets/cards/card-44.webp",
+      "bytes": 73164,
+      "sha256": "97da9bea67f2d6e42fb4a36f047c54aae3a1cc6f0cb44a02804dbe8a51f921df"
+    },
+    {
+      "path": "assets/cards/card-45.webp",
+      "bytes": 71806,
+      "sha256": "3a5c17b2c8794ab7776c3fddca86456fb6103a6f9b2def0a81898b8c29fa16fd"
+    },
+    {
+      "path": "assets/cards/card-46.webp",
+      "bytes": 74834,
+      "sha256": "09dc6b9ed56ac57e0f7a9393cac88288f58d774a3ab0c979f0c82875c4ad0b46"
+    },
+    {
+      "path": "assets/cards/card-47.webp",
+      "bytes": 73080,
+      "sha256": "94ee66061a3cf6fde1cacd44c3a0cb54e6a2995f865f8bf67b6f73c3e5c29340"
+    },
+    {
+      "path": "assets/cards/card-48.webp",
+      "bytes": 75846,
+      "sha256": "db86d2766e0a027f9ea284c9bd118756381338242d6a17e2db6c70c2fea06f21"
+    },
+    {
+      "path": "assets/cards/card-49.webp",
+      "bytes": 71542,
+      "sha256": "4a414f8f80bfeb4c2d6fc989a55db84f10cb453043d9b99faafdf9f7f2cada93"
+    },
+    {
+      "path": "assets/cards/card-50.webp",
+      "bytes": 41130,
+      "sha256": "9f7a1d13c8a0a25af141d70ef7a25d7f126a24bbd0d90aa34939dc5053317e2c"
+    },
+    {
+      "path": "assets/cards/card-51.webp",
+      "bytes": 51252,
+      "sha256": "aac08e79b325b17a3324bca7f8bb2409b92faa043fb1d59fe44bb9b424f40088"
+    },
+    {
+      "path": "assets/cards/card-52.webp",
+      "bytes": 52846,
+      "sha256": "6ef27428c0a3f7bef166c40a4fad50515f05e88057d78c1c713a5b5ab912c05c"
+    },
+    {
+      "path": "assets/cards/card-53.webp",
+      "bytes": 57196,
+      "sha256": "a2e4b28b67fe013d12cec543836147abd14636d63e37f0156714eca90844f7ff"
+    },
+    {
+      "path": "assets/cards/card-54.webp",
+      "bytes": 53894,
+      "sha256": "515f3a33e893b827cbf7fb08d2d760c0e64e8ba01d253a50af027afaee2d2634"
+    },
+    {
+      "path": "assets/cards/card-55.webp",
+      "bytes": 54664,
+      "sha256": "5205585cf2fc7eb2a9b28fc86483503c1fef4143925038de9e70364b16cb559a"
+    },
+    {
+      "path": "assets/cards/card-56.webp",
+      "bytes": 49756,
+      "sha256": "6448bc66940d98c19e5b6e7ac2c38be032c09632d77bdace8bf365159a8a0953"
+    },
+    {
+      "path": "assets/cards/card-57.webp",
+      "bytes": 48424,
+      "sha256": "493567c51c39673234c0a3fd8b9ac9e2a23a0bfeffc47462780c161da0e37c07"
+    },
+    {
+      "path": "assets/cards/card-58.webp",
+      "bytes": 44188,
+      "sha256": "5181772c2e79a21fe36421f4db8d98084a3fb961cfe846e93fb766b70946d00a"
+    },
+    {
+      "path": "assets/cards/card-59.webp",
+      "bytes": 47102,
+      "sha256": "55c437a857d3484eba3a7c05a7664bc4779bae9c59e743e0b2ea1f0cdd657e61"
+    },
+    {
+      "path": "assets/cards/card-60.webp",
+      "bytes": 56060,
+      "sha256": "aac0b3dc2f5c9e120357e3150938fe9b34d895c2e993e380a18d2a0b4cb1c14b"
+    },
+    {
+      "path": "assets/cards/card-61.webp",
+      "bytes": 63070,
+      "sha256": "633e8fe9955aefc3fc08ae49acb6325c67c148c72571580dadecc05eb23042ba"
+    },
+    {
+      "path": "assets/cards/card-62.webp",
+      "bytes": 72738,
+      "sha256": "e5f139c2c553a0f975c214ab568c77e997eaf50ee7886b6bc52f1df135ce7f1f"
+    },
+    {
+      "path": "assets/cards/card-63.webp",
+      "bytes": 67290,
+      "sha256": "d388a723151c4b704852c8a718531c607c3a0c747a4c75cc066667ccfc989064"
+    },
+    {
+      "path": "assets/cards/card-64.webp",
+      "bytes": 97164,
+      "sha256": "3df33d8a051478c24d5edf2f1902e5a5dc3075a1cf2b47ae1f3d9d9e90d2e118"
+    },
+    {
+      "path": "assets/cards/card-65.webp",
+      "bytes": 80060,
+      "sha256": "7bd5591e7fada748db20cf8cc8627c794b5c590abd7f0737461e41cf1d5336ac"
+    },
+    {
+      "path": "assets/cards/card-66.webp",
+      "bytes": 90730,
+      "sha256": "e01e8c0da05a6a872a8f5f5aae3447fdc7a0f58fae8ab9de172a0aa657bff246"
+    },
+    {
+      "path": "assets/cards/card-67.webp",
+      "bytes": 76870,
+      "sha256": "c86a48bd48bde64409e9f26accb8b8e443a98a3814020150c747d13946ee4de3"
+    },
+    {
+      "path": "assets/cards/card-68.webp",
+      "bytes": 65010,
+      "sha256": "5014724a4d0757ae71fe0609c5384182cd1d117cc96ddb1b6faad700dec61fa3"
+    },
+    {
+      "path": "assets/cards/card-69.webp",
+      "bytes": 79792,
+      "sha256": "f536e969ef3123186a0a1b43e40d52938d381094a7d94667b396c94a297a13ab"
+    },
+    {
+      "path": "assets/cards/card-70.webp",
+      "bytes": 73722,
+      "sha256": "49f3de38fe130db621386cf2ad99c92113bcdd442a3821e737c7599eebe07159"
+    },
+    {
+      "path": "assets/cards/card-71.webp",
+      "bytes": 72330,
+      "sha256": "4f0c3c950675ab1455f7baac766f672c94e0793439eec97633de8e0593e259ff"
+    },
+    {
+      "path": "assets/cards/card-72.webp",
+      "bytes": 79340,
+      "sha256": "3bf8cb3c347c026a46723f9fa00bb91869b81f93ecc0a62caa7e94d78e3689f6"
+    },
+    {
+      "path": "assets/cards/card-73.webp",
+      "bytes": 93040,
+      "sha256": "1f2f8f178210b9587061eed763fde533448eec260528beae81974aa12865ab2b"
+    },
+    {
+      "path": "assets/cards/card-74.webp",
+      "bytes": 82856,
+      "sha256": "711ae3a0dd8aecc8e9401185b20f99d03dd4f018c03761679bac89f542414a94"
+    },
+    {
+      "path": "assets/cards/card-75.webp",
+      "bytes": 79034,
+      "sha256": "4f1962c9f9395d0f6b255ded13f55b6eab5d8647cec3181ef38dfb38d71e8a24"
+    },
+    {
+      "path": "assets/cards/card-76.webp",
+      "bytes": 90870,
+      "sha256": "30860ea4b026bf6efa3c74b3498ef0615887beddb39a243a2615a3d9ecef672c"
+    },
+    {
+      "path": "assets/cards/card-77.webp",
+      "bytes": 93634,
+      "sha256": "4e3192944d4b4d41b0083878c19bc1e03b26c1ae23f1bdd4182c3387c67cb5d0"
+    },
+    {
+      "path": "assets/orbe.webp",
+      "bytes": 33042,
+      "sha256": "eb11d79613119756454ca90be3599849c10650e482968ed19c17ef11e301f873"
+    },
+    {
+      "path": "assets/skins/orbe.webp",
+      "bytes": 33042,
+      "sha256": "eb11d79613119756454ca90be3599849c10650e482968ed19c17ef11e301f873"
+    },
+    {
+      "path": "assets/skins/skin-ametista-real.webp",
+      "bytes": 49556,
+      "sha256": "6bdd797c621f8432a951686cdb01915a0dd22ab2c89dbd3e26057ea34e07cc90"
+    },
+    {
+      "path": "assets/skins/skin-aurora-boreal.webp",
+      "bytes": 43796,
+      "sha256": "718f55f622bc2d3aac29a59babc8521f86c31073a4861884bd78e024df0d1177"
+    },
+    {
+      "path": "assets/skins/skin-chama-gemea.webp",
+      "bytes": 28590,
+      "sha256": "d116c543c8d49ee18eb7f940af6333913b7cadbb9e8c8d0f175a90c8c55ea782"
+    },
+    {
+      "path": "assets/skins/skin-coroa-estrelas.webp",
+      "bytes": 50194,
+      "sha256": "c457bfff0c8550788aae968b930bcb7506e0e42960d3a43adb064ca3cf4017f5"
+    },
+    {
+      "path": "assets/skins/skin-cosmica-infinita.webp",
+      "bytes": 41780,
+      "sha256": "34f48981038ad1182c7f1ad5e9f9defaa9f6fd77443ad01e6094858ff8803f6d"
+    },
+    {
+      "path": "assets/skins/skin-cristal-saturno.webp",
+      "bytes": 43530,
+      "sha256": "f12388746cbb9c89f6233500962caa5074bcc92a9da47d907a5417c86880367b"
+    },
+    {
+      "path": "assets/skins/skin-divina-suprema.webp",
+      "bytes": 54988,
+      "sha256": "8068df90b676881ce52c5dbe8175e2d28bdfb44ee3bbe99ec0848e1c4ac48f95"
+    },
+    {
+      "path": "assets/skins/skin-dragao-cosmico.webp",
+      "bytes": 53746,
+      "sha256": "832c859284e90b6fe20c5d415dde1e947cec6d13fb3b83f25fe9295d0671fc46"
+    },
+    {
+      "path": "assets/skins/skin-eclipse-sombria.webp",
+      "bytes": 31826,
+      "sha256": "f0048a021eecb5e31eb650a7c07175d7fe3714ec520924f14a1b65540e6e4381"
+    },
+    {
+      "path": "assets/skins/skin-esmeralda-ancestral.webp",
+      "bytes": 39764,
+      "sha256": "83a15659554fe47db38cc65faf8b16a4c02cf56586e5c9aedc9a825012346c96"
+    },
+    {
+      "path": "assets/skins/skin-fenix-violeta.webp",
+      "bytes": 45876,
+      "sha256": "5df4c63f7e6e95bb345de258ecabbce31197789c397b92a6acee39a96c6c3bb6"
+    },
+    {
+      "path": "assets/skins/skin-floresta-encantada.webp",
+      "bytes": 49480,
+      "sha256": "4564b4f88b9093c0e0974ce501fc937f866c1b43d211259baa31a6a3bcd6ccea"
+    },
+    {
+      "path": "assets/skins/skin-fogo-sagrado.webp",
+      "bytes": 39670,
+      "sha256": "ce0e1b117a12a30aa6e649ced5c4ed16cc8eb490c97e57de8e8925371c006e83"
+    },
+    {
+      "path": "assets/skins/skin-jardim-fadas.webp",
+      "bytes": 51426,
+      "sha256": "f31b79aa1b73ee6dd55d4e4defd04f1d252bc1541c5479898067f226dccd9fe3"
+    },
+    {
+      "path": "assets/skins/skin-lua-prata.webp",
+      "bytes": 40096,
+      "sha256": "24e0ae079a06ff42d1ee9263f4d26522ccce4ee172c99f10f60cf28967b56c91"
+    },
+    {
+      "path": "assets/skins/skin-lunar-misterio.webp",
+      "bytes": 34588,
+      "sha256": "d4c31e915eebf95c7124fd7c45bfb2a61c86c26a43f11170380ad6194ff20847"
+    },
+    {
+      "path": "assets/skins/skin-mare-netuno.webp",
+      "bytes": 45174,
+      "sha256": "fd06060f04c96625cfd0ad5c5c39590f07df1f0424a5fefe296d1c89c7fa9488"
+    },
+    {
+      "path": "assets/skins/skin-oceanos-copas.webp",
+      "bytes": 46686,
+      "sha256": "86fcdcfc87fed25aaeb5557f8e2d81b985bbaaab58d3f3cedeb2a1f1b5b12b4a"
+    },
+    {
+      "path": "assets/skins/skin-oraculo-celestial.webp",
+      "bytes": 47400,
+      "sha256": "2712eff47df773e1fe115ab43fa39abb2b85b2128875aa1ea051f7a26d2e0dc4"
+    },
+    {
+      "path": "assets/skins/skin-portal-realidades.webp",
+      "bytes": 30838,
+      "sha256": "9882e3c2471f98d43e0b8352937fa1aa9f4a8fafae798d39f7a836118d40288b"
+    },
+    {
+      "path": "assets/skins/skin-rainha-universo.webp",
+      "bytes": 47750,
+      "sha256": "70f3955ebd5269c81376f40d47d12e2d30ef8dc02707edaba281a0d3b1cf3d16"
+    },
+    {
+      "path": "assets/skins/skin-rosa-lunar.webp",
+      "bytes": 41414,
+      "sha256": "b5642cf68dd92042d3a96082f8a69ff19a6143a8f06135bde708b180266e20f4"
+    },
+    {
+      "path": "assets/skins/skin-rosa-venus.webp",
+      "bytes": 47118,
+      "sha256": "1645483d1a444097385139d4266e1b10e9451594ecaf8b7988e631fc43032ab1"
+    },
+    {
+      "path": "assets/skins/skin-rubi-bruxa.webp",
+      "bytes": 41326,
+      "sha256": "1aa9a3e80d7c4bb917a7c037493ba6b38a64cf9e7ce67ae54110d036937bc8af"
+    },
+    {
+      "path": "assets/skins/skin-safira-celestial.webp",
+      "bytes": 49674,
+      "sha256": "7fbddc098f80dce6158a08f6b680da47bb101620bea24503a12296493e8edb25"
+    },
+    {
+      "path": "assets/skins/skin-solar-dourada.webp",
+      "bytes": 41234,
+      "sha256": "ebfd2d93abf2a4ee066217049d189c47f487fa0f1b4ecef7fa5de27d2f4c9d8e"
+    },
+    {
+      "path": "assets/skins/skin-solsticio-dourado.webp",
+      "bytes": 51822,
+      "sha256": "a2cb642d2679fd3ce96a832693e616f7f8b4a2ef0dc78aaa91d37aa5ee36536c"
+    },
+    {
+      "path": "assets/skins/skin-tempestade-astral.webp",
+      "bytes": 24412,
+      "sha256": "b005f8dc9d8486d3e4495da2b0e60f6150487e274a249743afa464ba1334e129"
+    },
+    {
+      "path": "assets/skins/skin-templo-isis.webp",
+      "bytes": 48040,
+      "sha256": "639ab4601478d4439bf2fe19db82705346137232fe138d776c193e6a70bcaf7c"
+    },
+    {
+      "path": "auth-client-v201.js",
+      "bytes": 16784,
+      "sha256": "e0e1620c9ba20cca6bf15dbc337924379c11fa69c76ee8ec43f429e0c480b86a"
+    },
+    {
+      "path": "auth-client-v6.js",
+      "bytes": 4161,
+      "sha256": "efc2bc1062c0fd5c7bdde92f92a1a3ae7bcd5256c1fe7db528f10218d1fc091b"
+    },
+    {
+      "path": "biblioteca-celestial-78-cartas-v1.webp",
+      "bytes": 134576,
+      "sha256": "2f3d45da63c334cd30f5c771a814db83c9e8aac568de2152fa01d8db042a1b89"
+    },
+    {
+      "path": "biblioteca-universal-v184.css",
+      "bytes": 8745,
+      "sha256": "a2da3ef6b7583661303808df69f11791b4b2c0b33bd39e491c1862bd80e36220"
+    },
+    {
+      "path": "biblioteca-universal-v184.js",
+      "bytes": 568,
+      "sha256": "d0a061a8ed4f429a1f50f9747bc3a0ca07004eb1007fcf2ab0346580a6d3c4d5"
+    },
+    {
+      "path": "busca-v165.css",
+      "bytes": 6859,
+      "sha256": "7af9c88c6ceb1e695c368d67c6789020df964986ec197fb693b95f6bb9af7f48"
+    },
+    {
+      "path": "busca-v165.js",
+      "bytes": 21270,
+      "sha256": "4f0cac5cfc91e259704755bdffc5ca9a4af6d34660f35e79fb8deb01f6467030"
+    },
+    {
+      "path": "buscar.html",
+      "bytes": 8406,
+      "sha256": "9f9ce5233dfe053aa3f701ec9a1162b39770bc5af084c77bc02c99bde4060b5d"
+    },
+    {
+      "path": "card-library-engine.js",
+      "bytes": 11956,
+      "sha256": "6dfd82b5ecc24216bb7795c056677bbc9c817b2d04a50adbbf166c26eba021f3"
+    },
+    {
+      "path": "card-library-policy.js",
+      "bytes": 2337,
+      "sha256": "6c58e671fe3c27ea7a7539912c95766fc4821dc79aa2d643cba217a24c17a706"
+    },
+    {
+      "path": "card-page.css",
+      "bytes": 21669,
+      "sha256": "7a257823342c3508a4d30dee93544d24bc94cbfe5b1f82f351e0f51ad6cafe6d"
+    },
+    {
+      "path": "carta-00-o-louco.html",
+      "bytes": 18958,
+      "sha256": "d6089b6e4ec14a8a37c008374cfe0be1ee4835229373a49f5339f07de1ab3c65"
+    },
+    {
+      "path": "carta-01-o-mago.html",
+      "bytes": 19316,
+      "sha256": "68502fc71c6d3a7a13f6b4298ec4566be5d92aabb17e38d35be45ec72f29d558"
+    },
+    {
+      "path": "carta-02-a-sacerdotisa.html",
+      "bytes": 19500,
+      "sha256": "6a922bb5e5fcd895a59824180aaf428ff018885c69b405f3647e887303a94a5c"
+    },
+    {
+      "path": "carta-03-a-imperatriz.html",
+      "bytes": 19528,
+      "sha256": "637fe390ddff1e4faa9a14f8323aa00ba154e865cca289124f0bc6e0e8ba5517"
+    },
+    {
+      "path": "carta-04-o-imperador.html",
+      "bytes": 19434,
+      "sha256": "4609238a2de8b3e9c55e92ac374f8555ffe603cd88fe34f1cfedcf7b4504bfd4"
+    },
+    {
+      "path": "carta-05-o-hierofante.html",
+      "bytes": 19522,
+      "sha256": "dc863cddc7fa4c7bd9e723d02c6ea52f4bad0c259974a81a04888313c377646a"
+    },
+    {
+      "path": "carta-06-os-enamorados.html",
+      "bytes": 19594,
+      "sha256": "d8f78780c20e839f3fbefd9c4e3ecc8c3de66d404efea30592e87901b66ce912"
+    },
+    {
+      "path": "carta-07-o-carro.html",
+      "bytes": 19341,
+      "sha256": "23616cb73dd18990c662a310506247518d0b63277b2bbf9fcdcaeab970c1d0bf"
+    },
+    {
+      "path": "carta-08-a-forca.html",
+      "bytes": 19311,
+      "sha256": "0f7fa28f9cde45a0ec9abf1a5407f35050cbb457f14888927fa0644c46beaca8"
+    },
+    {
+      "path": "carta-09-o-eremita.html",
+      "bytes": 19360,
+      "sha256": "bf2a53b4a4ad51544150de603a29a96684a2fb47a08e1daf7493b42b923ab2bd"
+    },
+    {
+      "path": "carta-10-a-roda-da-fortuna.html",
+      "bytes": 19897,
+      "sha256": "4fc4884d4f98d597ec43bdc2e75ab3c0132a836b58fcc61ebcae27d904a58f84"
+    },
+    {
+      "path": "carta-10-de-copas.html",
+      "bytes": 20935,
+      "sha256": "73f3ce2e6f7712b365b9b5baf9d34930e7fa48a91bd4791125280e8bdf6ea35d"
+    },
+    {
+      "path": "carta-10-de-espadas.html",
+      "bytes": 21950,
+      "sha256": "3c80dbc9343813e655bec68878b52b5022ffc690ae6dcd8f7b381dd813100fba"
+    },
+    {
+      "path": "carta-10-de-ouros.html",
+      "bytes": 21895,
+      "sha256": "0e59e7fe542c2c55ab22a226bd1a72812803635586d472a4c48db1743294d55c"
+    },
+    {
+      "path": "carta-10-de-paus.html",
+      "bytes": 17526,
+      "sha256": "fa78ddb65dc0884aed91497a70d21662d6d0cd8af09932b9850e59b0f14989de"
+    },
+    {
+      "path": "carta-11-a-justica.html",
+      "bytes": 19467,
+      "sha256": "213ef00a4169a1a24586e4d4bf5c422ac501ff8a1fc1b1d24db063dabaa61b76"
+    },
+    {
+      "path": "carta-12-o-pendurado.html",
+      "bytes": 19713,
+      "sha256": "f40a980b1c687e305e176b61cbdc9b89e4b6b761a90790e3a0dcc85293c42890"
+    },
+    {
+      "path": "carta-13-a-morte.html",
+      "bytes": 19422,
+      "sha256": "c953488a49b833cc6515f10652ecc1f78700453e506dfddaac99a4b14302ae87"
+    },
+    {
+      "path": "carta-14-a-temperanca.html",
+      "bytes": 19603,
+      "sha256": "7e0ac3e579199f10d013eb92e6e6c8584f5f855783347a958650d2c4c5860002"
+    },
+    {
+      "path": "carta-15-o-diabo.html",
+      "bytes": 19515,
+      "sha256": "2dc345bd23b922ef1b2c9088120b027562c26ed6a5c7e507dd14c501d2a015d9"
+    },
+    {
+      "path": "carta-16-a-torre.html",
+      "bytes": 19565,
+      "sha256": "de83b69ab81374bc77ae1bd4dbc608f296f5df59d4b4e3167bbf3a1663affa29"
+    },
+    {
+      "path": "carta-17-a-estrela.html",
+      "bytes": 19520,
+      "sha256": "47b975ff5aa6ed602f970e9acfedf1b5a9ca200e2258f4dd9f628fcd79cfa9dd"
+    },
+    {
+      "path": "carta-18-a-lua.html",
+      "bytes": 19410,
+      "sha256": "8b53f6762368cd07480187a885d6de674ea7bfe1b8802e64fdde45d44b8000ff"
+    },
+    {
+      "path": "carta-19-o-sol.html",
+      "bytes": 19310,
+      "sha256": "2fd5c8f1df7602d55b7a71dad9ee2fa07803edfedfcf6c5aa7836ab862dd3d3d"
+    },
+    {
+      "path": "carta-2-de-copas.html",
+      "bytes": 20377,
+      "sha256": "dfb88a6ea211e20e2e3a44235cf5a5e64aba7c9d533da3b0830ecb76e85d1a42"
+    },
+    {
+      "path": "carta-2-de-espadas.html",
+      "bytes": 21801,
+      "sha256": "ff21033c642ee570636459fe587758b5d42994a8ed6d2b1115d713146579af48"
+    },
+    {
+      "path": "carta-2-de-ouros.html",
+      "bytes": 21782,
+      "sha256": "082c45d15f2361945e99dedaacdfa85605002ee4ac3ab77fd9c5aba9a216737a"
+    },
+    {
+      "path": "carta-2-de-paus.html",
+      "bytes": 17841,
+      "sha256": "f8e6035bfbe43cfe9dbcf9085e4c8552852f6c4de6aba02a4604242b2b78ddd4"
+    },
+    {
+      "path": "carta-20-o-julgamento.html",
+      "bytes": 19679,
+      "sha256": "f6b133dd1219ae0d5b4ee685b3a7a181618e0b39eba8e88d06baa5bf81fcb9b9"
+    },
+    {
+      "path": "carta-21-o-mundo.html",
+      "bytes": 19491,
+      "sha256": "b95a339e2be7bc3beaa2a454c88532d1b8410f5f2fc46d4e5c8c01a846bb12ca"
+    },
+    {
+      "path": "carta-3-de-copas.html",
+      "bytes": 20433,
+      "sha256": "4cb63dc6de70aeb8f8c497858c5651db141050f9dca644bac4650a319b2d0ac5"
+    },
+    {
+      "path": "carta-3-de-espadas.html",
+      "bytes": 21888,
+      "sha256": "4e688244f97f430552f7f7a4c5142f92a6ecaf5914d702afe0bcfdafcfca5afe"
+    },
+    {
+      "path": "carta-3-de-ouros.html",
+      "bytes": 21837,
+      "sha256": "27a92b9ff6e5d954b2afc780ea3af37d8ba3cb02256aa4d433971a73bb71fc40"
+    },
+    {
+      "path": "carta-3-de-paus.html",
+      "bytes": 17730,
+      "sha256": "d6de6fd18258dea49152478b03ceb6074ebce7155ae3725bd48f38ad102846a3"
+    },
+    {
+      "path": "carta-4-de-copas.html",
+      "bytes": 20657,
+      "sha256": "3323b408e09a99cf0a1683a73b2d93d12a4955e691eb6156488aec41bab554c3"
+    },
+    {
+      "path": "carta-4-de-espadas.html",
+      "bytes": 21770,
+      "sha256": "1957e244562980f2d3b759653ef4a427e1e1b890369d8529764777168fa3b42e"
+    },
+    {
+      "path": "carta-4-de-ouros.html",
+      "bytes": 21871,
+      "sha256": "b33786ca197533516a6e3c020c34f094910c43fdff891b491240df4dfdea4724"
+    },
+    {
+      "path": "carta-4-de-paus.html",
+      "bytes": 17831,
+      "sha256": "fee7e15c58ab8d35edbd311d1a3a9f86da42d7ea6a8742136c831dd5835565d1"
+    },
+    {
+      "path": "carta-5-de-copas.html",
+      "bytes": 20541,
+      "sha256": "dda9daefd1314512809e912400c35b25d7a264bc9a9a36281255e89cf2fbd375"
+    },
+    {
+      "path": "carta-5-de-espadas.html",
+      "bytes": 21776,
+      "sha256": "f4eb03be3b4f4e994f4eee0d57383376f329f3a0e362a053bcbe41498a833de1"
+    },
+    {
+      "path": "carta-5-de-ouros.html",
+      "bytes": 21917,
+      "sha256": "9d3349c2b7d9d813e30199f8371ee1a1f3df6c5959f51170b96414ca6fbdf896"
+    },
+    {
+      "path": "carta-5-de-paus.html",
+      "bytes": 17699,
+      "sha256": "c7cbc5d32b5a710fdae6ab9b80b93616a0ae0199b6e4052a5bd0c92150f8d9c0"
+    },
+    {
+      "path": "carta-6-de-copas.html",
+      "bytes": 20577,
+      "sha256": "cac81457b4121eb40c60c1af2a29e5462995490f89a186078d7875bd2488c121"
+    },
+    {
+      "path": "carta-6-de-espadas.html",
+      "bytes": 21911,
+      "sha256": "6ec5b0d34bbb0aa056c98e57e892de49492163bdb194b5c0fea359cacff06fb2"
+    },
+    {
+      "path": "carta-6-de-ouros.html",
+      "bytes": 21807,
+      "sha256": "3f7e7023646f347425ebb8050e446d2b6436bd7f5ee6f91d11c30c639dca4f2e"
+    },
+    {
+      "path": "carta-6-de-paus.html",
+      "bytes": 17610,
+      "sha256": "4e3d0ea29067bf8cb5875cbbe2108f1210b08d7433fe3439ae776940a51c812c"
+    },
+    {
+      "path": "carta-7-de-copas.html",
+      "bytes": 20680,
+      "sha256": "157788b1ce8528a469469b80d090ab5120b72350a804bbcb2d9187d37360beed"
+    },
+    {
+      "path": "carta-7-de-espadas.html",
+      "bytes": 21875,
+      "sha256": "a12799ca6730586906691e2987c95e02afc4787d411a2cc6e7104cd07185d665"
+    },
+    {
+      "path": "carta-7-de-ouros.html",
+      "bytes": 21873,
+      "sha256": "723a4fa8d5a9efbe38be93351350bd98fc1019931bfaa5a4e5a0757cef6655b2"
+    },
+    {
+      "path": "carta-7-de-paus.html",
+      "bytes": 17492,
+      "sha256": "a05092e8456df93206aefa6da3e38cc3c24fbadd02296b58e56b31961f406125"
+    },
+    {
+      "path": "carta-8-de-copas.html",
+      "bytes": 20756,
+      "sha256": "a39045cc48a23309cf723e1f24c11922f11f353da9961224a24bf29c06df4e3a"
+    },
+    {
+      "path": "carta-8-de-espadas.html",
+      "bytes": 21965,
+      "sha256": "cdfb961fb300fcc0c155ba3d18869d0e4a889877c6488775ee8ed0007896d62d"
+    },
+    {
+      "path": "carta-8-de-ouros.html",
+      "bytes": 21766,
+      "sha256": "3e0aed1e6d013d58118b1342b03a35012f5d06e978d21dcf1440e93823d74a88"
+    },
+    {
+      "path": "carta-8-de-paus.html",
+      "bytes": 17399,
+      "sha256": "9d0190af07bcbe7e062b10a070f071e10826adc0517b8aac3b2ae1e66a9eee89"
+    },
+    {
+      "path": "carta-9-de-copas.html",
+      "bytes": 20605,
+      "sha256": "00142cd1f300b0767ea4afef9092879281854b7e41ec0954a27f49a33bea9523"
+    },
+    {
+      "path": "carta-9-de-espadas.html",
+      "bytes": 21915,
+      "sha256": "a188346e09d3e941f15fa1c5a0f173e91822d43aae133e99fad7c2f17f72e0c1"
+    },
+    {
+      "path": "carta-9-de-ouros.html",
+      "bytes": 21838,
+      "sha256": "c94693041c1994668f415ce1c4a401e0a7c771655ee2ccf09118068ff200b086"
+    },
+    {
+      "path": "carta-9-de-paus.html",
+      "bytes": 17528,
+      "sha256": "8603938637c7938664346bbad5e5bf86da340d0e9a2932a0fb3bd9dbb8363453"
+    },
+    {
+      "path": "carta-as-de-copas.html",
+      "bytes": 20555,
+      "sha256": "0298fbb8f0ca6170aa5c8e32d1e820cd2488b61ac2312cbba2166858d30fc86d"
+    },
+    {
+      "path": "carta-as-de-espadas.html",
+      "bytes": 21822,
+      "sha256": "c358c8b9e0f67fb4751e3506599680e9d202106b24bdda9ad0627ac54fa714d0"
+    },
+    {
+      "path": "carta-as-de-ouros.html",
+      "bytes": 22005,
+      "sha256": "e7b866a5ff5b72d18c1f42e1f4f2595689837c78ca5ee6064c35718774e35861"
+    },
+    {
+      "path": "carta-as-de-paus.html",
+      "bytes": 18367,
+      "sha256": "2335e59f00d173c2053dc01aa812b627d9233d55ceca2e2f74431488a458cc49"
+    },
+    {
+      "path": "carta-cavaleiro-de-copas.html",
+      "bytes": 20977,
+      "sha256": "2709ed34161fda14314caabec70b9de222466dfee467021293c2e97e5caf8d1b"
+    },
+    {
+      "path": "carta-cavaleiro-de-espadas.html",
+      "bytes": 22216,
+      "sha256": "501fb33a1a56ab96cdf87b0ef10deb8ce4930688d94f3014cc89595a5d6d9ff2"
+    },
+    {
+      "path": "carta-cavaleiro-de-ouros.html",
+      "bytes": 22255,
+      "sha256": "48e7d04b7c0a1921dac2a0f960e2210b59184f7b4e04fc089d49f73a15c78d04"
+    },
+    {
+      "path": "carta-cavaleiro-de-paus.html",
+      "bytes": 17838,
+      "sha256": "6d7eb7a751afa66c198e8934c3381abd1ecb195c72be07ff8b3814ae970e25da"
+    },
+    {
+      "path": "carta-dia-santuario-lunar-v1.webp",
+      "bytes": 117426,
+      "sha256": "3ee21e1cfd35c6bae9b659f8862c5f32553b701aee5871d7e77cc35b2e754ee1"
+    },
+    {
+      "path": "carta-do-dia.html",
+      "bytes": 13575,
+      "sha256": "5043e6f0f678b8f9524e92bbf929d40a72101f11d0f9aa75ac413d1d52e0eac4"
+    },
+    {
+      "path": "carta-pajem-de-copas.html",
+      "bytes": 20912,
+      "sha256": "b49217a716c74cf9f56a1c9696a94d9271dc3d6b3ed50f8595c906e65c37967f"
+    },
+    {
+      "path": "carta-pajem-de-espadas.html",
+      "bytes": 22113,
+      "sha256": "5f0d9e61bc6b25d51f704a1cffed26d2e9e073f47830c55d1311c44e81764273"
+    },
+    {
+      "path": "carta-pajem-de-ouros.html",
+      "bytes": 22101,
+      "sha256": "013f7416b6fc31692e293bcbded0e3e13f1c12e5a0e75b705e8bd412e746e343"
+    },
+    {
+      "path": "carta-pajem-de-paus.html",
+      "bytes": 17547,
+      "sha256": "1cbc616b378ad7b24e58b4fe72a374528f3db4b91719fd291f9d6789f78386ce"
+    },
+    {
+      "path": "carta-rainha-de-copas.html",
+      "bytes": 20933,
+      "sha256": "4656d1112c82829b4287a122a3ec673e715459449140ab37d00455f1ca43be30"
+    },
+    {
+      "path": "carta-rainha-de-espadas.html",
+      "bytes": 22200,
+      "sha256": "ecdf30d9e3b4f7132d170dc37edc9e37552bba9f2b36887b48daf49975a83d29"
+    },
+    {
+      "path": "carta-rainha-de-ouros.html",
+      "bytes": 22195,
+      "sha256": "c79628a1b5ba1b93cd895ccc491e493eafc51acba1d93ccd233b1ff620a8beff"
+    },
+    {
+      "path": "carta-rainha-de-paus.html",
+      "bytes": 17854,
+      "sha256": "e6d285676ad374a90f52f532863eb9a2ea4e7c7c051b1b119ac173251c226e33"
+    },
+    {
+      "path": "carta-rei-de-copas.html",
+      "bytes": 20851,
+      "sha256": "6b7d2c2b448a7c199c04368374c0e6ef51617a9a80a848dff95dbb123c111dd7"
+    },
+    {
+      "path": "carta-rei-de-espadas.html",
+      "bytes": 22008,
+      "sha256": "1598353449439372c8197a7a8b86b9b59a2d66d98d6d609a1434ff5affb6220b"
+    },
+    {
+      "path": "carta-rei-de-ouros.html",
+      "bytes": 22051,
+      "sha256": "7e3e1829f9d156d3788f080b6475f1e69e65b9e21308d33f062a144dd7402385"
+    },
+    {
+      "path": "carta-rei-de-paus.html",
+      "bytes": 17835,
+      "sha256": "1465be102b56ff14d02392b5e59d6842594c55b2f74b814d0c25b21192834ab6"
+    },
+    {
+      "path": "cartas-do-tarot.html",
+      "bytes": 58455,
+      "sha256": "0c7af1184e0b0897e23288b84ca115b2ad540fc8a78c92d4a6ed3541f9674985"
+    },
+    {
+      "path": "cartas-invertidas-no-tarot.html",
+      "bytes": 23996,
+      "sha256": "b57c5a51ee12206dc0a8ee17e44e11ebcc5bd545f13dce1f52ca350de7cbac15"
+    },
+    {
+      "path": "cartas-invertidas-v175.css",
+      "bytes": 9658,
+      "sha256": "a57aa87fe3a7ac895bac5536d903d4efd310fc7825f1a11167120d92c0d246ec"
+    },
+    {
+      "path": "cartas-invertidas-v175.js",
+      "bytes": 6020,
+      "sha256": "b2ae8707a146f9e88f5c5aea1e910b8e01fc579b8adf6e4a09261aecbd86d08e"
+    },
+    {
+      "path": "combinacoes-de-cartas-no-tarot.html",
+      "bytes": 18247,
+      "sha256": "a7d6abb446baddbe116a2ec4c0c91272f99c07e27fbeabd8272f4cb78c487053"
+    },
+    {
+      "path": "commercial-truth-v200.js",
+      "bytes": 5763,
+      "sha256": "273d0cb7cb152220ff73c09e2329cb4c9c9d018a04366ca79b0fbdff78b796fe"
+    },
+    {
+      "path": "como-embaralhar-cartas-de-tarot.html",
+      "bytes": 32093,
+      "sha256": "0cbcaddef30deff6e2e973e08fab631966ceef151faa100246205c2221278664"
+    },
+    {
+      "path": "como-escolher-um-baralho-de-tarot.html",
+      "bytes": 29191,
+      "sha256": "09b1ad208ba49189f231af24fb6b37511d933e63177c2dd1ceb9733554f92be7"
+    },
+    {
+      "path": "como-fazer-perguntas-ao-tarot.html",
+      "bytes": 16508,
+      "sha256": "e8477428a471611a68f90d3b0004c2e1b08534721d6f60a93eb8cc075f7ce718"
+    },
+    {
+      "path": "como-limpar-consagrar-baralho-de-tarot.html",
+      "bytes": 25727,
+      "sha256": "8227da3c8e1c6e94a1681b970aff94f04e0c4aeeb69a2e6de2d03a2dcdf94008"
+    },
+    {
+      "path": "como-memorizar-as-cartas-do-tarot.html",
+      "bytes": 21770,
+      "sha256": "53cc7f0c8e4a5f97beacb53075da53f3cc624a58a4ef17dc7e19a806b7e7f99c"
+    },
+    {
+      "path": "config-v200.js",
+      "bytes": 7655,
+      "sha256": "be2e5b370b410a73f0952f7439ee077acfba478707ee4ed89ca77273724081f5"
+    },
+    {
+      "path": "consultas-celestiais-santuario-v1.webp",
+      "bytes": 96574,
+      "sha256": "bfc71b00ba968c88b036bba846a868834289567735758d7f91d84794a6716c96"
+    },
+    {
+      "path": "consultas-de-tarot.html",
+      "bytes": 19709,
+      "sha256": "7718f5bea893a9aaa1c68c0892ea2964e54dacf2d2812979720be61c38061d6a"
+    },
+    {
+      "path": "consultas-tarot.html",
+      "bytes": 12027,
+      "sha256": "b318be60cb20ca79651e3b48df456b48cfc22cc1290b872f228719df3c5a4c32"
+    },
+    {
+      "path": "contact.html",
+      "bytes": 9113,
+      "sha256": "986f260e5459b992f211ec4f0e0ea189452b1c41e03557b9f5722350ee51f737"
+    },
+    {
+      "path": "contacto.html",
+      "bytes": 9276,
+      "sha256": "381a68aceccfc246effcd20676d77b16fb0e0d66d2515be5af2ca6e299c69e5c"
+    },
+    {
+      "path": "contato.html",
+      "bytes": 13734,
+      "sha256": "dda884a285a32f19e51dc4f7b6f2c6b84e1b049f8256cdd15b9c1f67ffd2616c"
+    },
+    {
+      "path": "convite.html",
+      "bytes": 7235,
+      "sha256": "bfc336bb89b2c92bc69eacb33760bc9c05b20263e89420a1d5bd28a661a7d04d"
+    },
+    {
+      "path": "cruz-celta-no-tarot.html",
+      "bytes": 18642,
+      "sha256": "cec1e9c50cef8d39059377309ed512f38610a2e5e5eb7ca850bbe20cc1842e1d"
+    },
+    {
+      "path": "cuidar-baralho-tarot-v174.css",
+      "bytes": 11248,
+      "sha256": "fb78f44d24484f5e59dd35eaafd37e9bb7561dd470d8858a81ff9dd79b44e638"
+    },
+    {
+      "path": "cuidar-baralho-tarot-v174.js",
+      "bytes": 4401,
+      "sha256": "60eab2eb4791615ad66b533b3f47a3a8af3138bf4102b20bf484ca7ec1c43aa7"
+    },
+    {
+      "path": "data/cards.js",
+      "bytes": 7459,
+      "sha256": "18e5a1a3bcecf27fdb9c14c44c964a61f6eacfadc2f52ccaa76f0cbf60ee7cc3"
+    },
+    {
+      "path": "data/config.js",
+      "bytes": 680,
+      "sha256": "4293458a67ce2892d42e8bc4311ef5aee5b348f4ab7a04d29df03dc729b786b6"
+    },
+    {
+      "path": "data/consultations.js",
+      "bytes": 1987,
+      "sha256": "1cb90618e73347454e247320e1af05e5ba5739b5df22dc607122e1887e430432"
+    },
+    {
+      "path": "data/library.js",
+      "bytes": 2453,
+      "sha256": "aafde6cfbba93242347bd114f7f9db34fa434abe265b674c341617712a0bbe22"
+    },
+    {
+      "path": "data/media.js",
+      "bytes": 590,
+      "sha256": "408a528762bb1a9009939a2d4c29872e69f0e9b4dd39a9accddcbea0afe6929a"
+    },
+    {
+      "path": "data/plans.js",
+      "bytes": 987,
+      "sha256": "91a1141d5640ef4036df7e8419138f87de6f2edb579afeb2c36ee8aa1a2b5f2d"
+    },
+    {
+      "path": "data/school.js",
+      "bytes": 5146,
+      "sha256": "1732e49a59e6b46b5a71ded570e608bb0901a73f5ac26f4d205d7a6dc9d24baa"
+    },
+    {
+      "path": "data/skins.js",
+      "bytes": 3273,
+      "sha256": "e02cfe35f48944eb1df48e6b1c9f97e89041f336bc7154a7f50c8ef1619385ff"
+    },
+    {
+      "path": "data/store.js",
+      "bytes": 4522,
+      "sha256": "a1a4b6c429ab90978694b3078b2d6fdef38accc2223b7fce33575d5c032b91fd"
+    },
+    {
+      "path": "data/stripe-catalog-draft.json",
+      "bytes": 2161,
+      "sha256": "3430f1fd48efab5dfe879e02ab923f09f2c63d383e2d4574546be285e1bb78d9"
+    },
+    {
+      "path": "data/worlds.js",
+      "bytes": 3673,
+      "sha256": "d9a337b51082b4e0a837874ef2225896df7eb512ae7980cd261077f5ea861767"
+    },
+    {
+      "path": "de-frente-com-o-tarot.html",
+      "bytes": 5103,
+      "sha256": "6c1ace6be3614d80f70e86eb0e761db3e5355e50284c4322cb0ab16a607ac504"
+    },
+    {
+      "path": "de-frente-con-el-tarot.html",
+      "bytes": 8733,
+      "sha256": "eee95912173d7ac29b13434184093eb7d6e476a366beb1614556b27884bc28aa"
+    },
+    {
+      "path": "diario-de-tarot.html",
+      "bytes": 28925,
+      "sha256": "2e6e3adb1bab05f98288744e2beb0b1d71210cbf6aab322de137ab44ec7334a2"
+    },
+    {
+      "path": "diario-espelho-celestial-v1.webp",
+      "bytes": 136646,
+      "sha256": "38836f806ce2ca2baac56b60c41b87a911502cc5705a5c2a79a97e9a29ce18ce"
+    },
+    {
+      "path": "diario-tarot-v173.css",
+      "bytes": 16925,
+      "sha256": "8e89a3235f7025ae747c60b4918b731c794dad2e81ef0584062084a78c77347f"
+    },
+    {
+      "path": "diario-tarot-v173.js",
+      "bytes": 8640,
+      "sha256": "01c063b7f2be2dadc4cd2e8d84e3596182542f99a8ac90b9b672ec0ec9a547e5"
+    },
+    {
+      "path": "divina-icon-fast-v1.png",
+      "bytes": 69845,
+      "sha256": "1d4518d36a311468e77f762918ca04929c0a4c944a10cc179a0251d6c4fc54e1"
+    },
+    {
+      "path": "divina-orb-fast-v1.webp",
+      "bytes": 157528,
+      "sha256": "66c6915571e9547d135d9456343706da77cc50ee5332d5d89f3adcceffb1b8de"
+    },
+    {
+      "path": "divina-orb-thumb-v1.webp",
+      "bytes": 33042,
+      "sha256": "eb11d79613119756454ca90be3599849c10650e482968ed19c17ef11e301f873"
+    },
+    {
+      "path": "divina-universe-retina-v523.webp",
+      "bytes": 280888,
+      "sha256": "c2ac82f073966e80af1e2602958e78ddd40026c4c167de91d0bb408d893b29f9"
+    },
+    {
+      "path": "editorial-journey-v192.js",
+      "bytes": 820,
+      "sha256": "fb99b2371ac711369cf29611f26edf944614a64a81cdaf62ee778e2268a691b1"
+    },
+    {
+      "path": "editorial-universe-v192.css",
+      "bytes": 3802,
+      "sha256": "0f65a0ba149a977a0c78f06f8ec8bbb79ed6c7753f5af382cbf96f94b307ac8d"
+    },
+    {
+      "path": "embaralhar-tarot-v171.css",
+      "bytes": 23440,
+      "sha256": "35c5328ec4e404704ea7c70d10ba99eb48f8e1ce52655471a3d45e6222707e64"
+    },
+    {
+      "path": "embaralhar-tarot-v171.js",
+      "bytes": 4590,
+      "sha256": "daedc0065a3e9c4a3031bc3caaa1e4f5a4d0d32f25b72150afca486427c2085d"
+    },
+    {
+      "path": "en-00-o-louco.html",
+      "bytes": 9980,
+      "sha256": "f78380660c7b9983bac25b7c9cb0a179d13cde64693164cf1532fbdd14936155"
+    },
+    {
+      "path": "en-01-o-mago.html",
+      "bytes": 10212,
+      "sha256": "8941bb1b115db5632369a01a05753f261360a7f812e18e771428115a9f7a5b78"
+    },
+    {
+      "path": "en-02-a-sacerdotisa.html",
+      "bytes": 10396,
+      "sha256": "20c98ebd5bdb5080844a1132395ae243b0dba32b75921599a6d9313515105f2f"
+    },
+    {
+      "path": "en-03-a-imperatriz.html",
+      "bytes": 10227,
+      "sha256": "bf10303b3b9fc7e439b390c23d526b11e55113865e33c9f6b1fd641a7f8bc3d3"
+    },
+    {
+      "path": "en-04-o-imperador.html",
+      "bytes": 10209,
+      "sha256": "b6c6c3502288631fa2d5d497e071091ed26ca542d37268e9077173d155c42ea6"
+    },
+    {
+      "path": "en-05-o-hierofante.html",
+      "bytes": 10327,
+      "sha256": "b5c7b8da6f1e78c7faad8e20cef87ae6e0611cf5d2e648c4944abfda4d29a4ea"
+    },
+    {
+      "path": "en-06-os-enamorados.html",
+      "bytes": 10235,
+      "sha256": "d5470d72a7fcc15301f9af9dc71bce0c7ff8197ae71562c9fecf539dd67d3ca4"
+    },
+    {
+      "path": "en-07-o-carro.html",
+      "bytes": 10159,
+      "sha256": "b33e59dfed3d11b1d6e52e8a5e0e87b543d29c5b2cc7acc51aa9b5eef68572dd"
+    },
+    {
+      "path": "en-08-a-forca.html",
+      "bytes": 10067,
+      "sha256": "a521c777cd61ecf2454708a3cc30aadb0f86e490d87fdda029d7232c49910ac2"
+    },
+    {
+      "path": "en-09-o-eremita.html",
+      "bytes": 10201,
+      "sha256": "4a643c49f3e495a714bdd531ba8acdcd32e4afd921d9a6b0da7bef6689037380"
+    },
+    {
+      "path": "en-10-a-roda-da-fortuna.html",
+      "bytes": 10430,
+      "sha256": "70d8b11ff74d2c6491220bb5f9a12d531318d4608a43bacf434611b5dfdb9536"
+    },
+    {
+      "path": "en-11-a-justica.html",
+      "bytes": 10078,
+      "sha256": "ad2fc142438e577ae4931c2d474fe7d397387b781dec098ce852d88c3b5e2e7a"
+    },
+    {
+      "path": "en-12-o-pendurado.html",
+      "bytes": 10310,
+      "sha256": "cec7204f2125f0511d7ec8f8c7e2ab4324f919cd52c9293aa9dd7f587b4682bd"
+    },
+    {
+      "path": "en-13-a-morte.html",
+      "bytes": 10055,
+      "sha256": "67470b43765d2e9e2fcc0c0724317b1c13535c61405057a9ff53faa926c19be7"
+    },
+    {
+      "path": "en-14-a-temperanca.html",
+      "bytes": 10178,
+      "sha256": "edc163683a83cafcf39dbc356645d90adb2aa571e2ca0d33215a46555dd27675"
+    },
+    {
+      "path": "en-15-o-diabo.html",
+      "bytes": 10100,
+      "sha256": "4a38fc2d59b0cdb87823e39c2254ed2e449aa90410478878ae93b85a8babbb39"
+    },
+    {
+      "path": "en-16-a-torre.html",
+      "bytes": 10136,
+      "sha256": "247b2ec99f77b2bc22185ad822ff82156a164d12ceed878ee2240cf4c28cfbc6"
+    },
+    {
+      "path": "en-17-a-estrela.html",
+      "bytes": 10139,
+      "sha256": "7e34d6b45f96459655659b216b3bd6aff934ac9b26b6ec08ea268257ed4242ee"
+    },
+    {
+      "path": "en-18-a-lua.html",
+      "bytes": 10005,
+      "sha256": "2d3adcc1d47d30c91b284eabdb3877e84d544df078320a28c065dd43a6b2147d"
+    },
+    {
+      "path": "en-19-o-sol.html",
+      "bytes": 9973,
+      "sha256": "ea6920b78abc66b0e2822693571c43579d99555e94d7cef55d4c05edbd06bd1e"
+    },
+    {
+      "path": "en-20-o-julgamento.html",
+      "bytes": 10196,
+      "sha256": "6f25217b890b9ccee91ae10e4c68b6c97bc4a6d213f7f7ea1388ad98defb7a17"
+    },
+    {
+      "path": "en-21-o-mundo.html",
+      "bytes": 10087,
+      "sha256": "6debb46165582a1d6f8fe5c88c3cce59893f2e0eeff7eea9f8c21f476641e6ba"
+    },
+    {
+      "path": "en-22-as-de-copas.html",
+      "bytes": 10650,
+      "sha256": "3f2cf7f5c7f6c640809d7af6941110251dd0570b60f251c0200f8e1e4520bfab"
+    },
+    {
+      "path": "en-23-2-de-copas.html",
+      "bytes": 10658,
+      "sha256": "5b5298e838c2a5f97e9bfb4ed58e4c167cb1c43d636dfb6caf78b7ff49120278"
+    },
+    {
+      "path": "en-24-3-de-copas.html",
+      "bytes": 10716,
+      "sha256": "33a49e535e438778a190ddaf01075d466860d38ff72ae9a668adf07e97e08f7d"
+    },
+    {
+      "path": "en-25-4-de-copas.html",
+      "bytes": 10727,
+      "sha256": "0bb326a70d5b573de8aaba6b18f781bbe01ea2650530db507976c398799c32ea"
+    },
+    {
+      "path": "en-26-5-de-copas.html",
+      "bytes": 10660,
+      "sha256": "1d1e438ddfbd34994bb7c59b9fbca104645653606ab050fd7f0b699a8e08d79f"
+    },
+    {
+      "path": "en-27-6-de-copas.html",
+      "bytes": 10658,
+      "sha256": "7b2c9054fd1ca4b2b649bbecff57703bd99cfe02727efe9663f9dc2ad3920b17"
+    },
+    {
+      "path": "en-28-7-de-copas.html",
+      "bytes": 10704,
+      "sha256": "0c6ac33c5d869668d0a1577bb513953eb1677a77f6c9a09a3075db151f848f66"
+    },
+    {
+      "path": "en-29-8-de-copas.html",
+      "bytes": 10705,
+      "sha256": "871ad43bfc5f04a12202b882ca66b3c9b74753e6d45aa78805b3d8df0be4b439"
+    },
+    {
+      "path": "en-30-9-de-copas.html",
+      "bytes": 10740,
+      "sha256": "4b8e64ed4eeac6a2fa81248c503571ce55c64dab9ede64ed0f837d5fcec6bf9c"
+    },
+    {
+      "path": "en-31-10-de-copas.html",
+      "bytes": 10766,
+      "sha256": "5966c2e22f058ad7521c2b115c04d903851519bef2b6db808cab6f1fcbdf089b"
+    },
+    {
+      "path": "en-32-pajem-de-copas.html",
+      "bytes": 10751,
+      "sha256": "5220d7a625a9f089b5acd6fa87a85271d135d79c459516269e12f350f2821580"
+    },
+    {
+      "path": "en-33-cavaleiro-de-copas.html",
+      "bytes": 10837,
+      "sha256": "c69a6930cc4f7c6c78a7357aff7a8f0bf4cd61ca5803e6f0c0ccdb5ed068554d"
+    },
+    {
+      "path": "en-34-rainha-de-copas.html",
+      "bytes": 10835,
+      "sha256": "695d3db56bd32a9af1b222067d7363a9999cc37beafb79578622a240dd1095b7"
+    },
+    {
+      "path": "en-35-rei-de-copas.html",
+      "bytes": 10842,
+      "sha256": "5d9c7d1cf9d4079b85ff4874293af1f5c8286c151f9cfa88af40442be27de49b"
+    },
+    {
+      "path": "en-36-as-de-espadas.html",
+      "bytes": 10804,
+      "sha256": "3767933343165290f75b70542c62a4736f2ca75286b474af06abe1bcabdc8aab"
+    },
+    {
+      "path": "en-37-2-de-espadas.html",
+      "bytes": 10808,
+      "sha256": "1b0b457c0f0e50c26723eadd1968671db5319250c9b905ab861981184c630c6c"
+    },
+    {
+      "path": "en-38-3-de-espadas.html",
+      "bytes": 10866,
+      "sha256": "28bc49cbd49ad9bfb5ed4a3cc387a44c0e217c2cd159011f4f240b19d301819a"
+    },
+    {
+      "path": "en-39-4-de-espadas.html",
+      "bytes": 10877,
+      "sha256": "538ca5543800f40f2b7c651f071ec0ecb54c77c476eeb4864dbfc7c50d1e36b3"
+    },
+    {
+      "path": "en-40-5-de-espadas.html",
+      "bytes": 10810,
+      "sha256": "42014315a1f348ddd3177ef9ca0d641e9f392b8127a19d42753dd151928c8b2d"
+    },
+    {
+      "path": "en-41-6-de-espadas.html",
+      "bytes": 10808,
+      "sha256": "06980d173140605ab7f6a2707f64d28df314fd66739cef69900e77218091d8bf"
+    },
+    {
+      "path": "en-42-7-de-espadas.html",
+      "bytes": 10854,
+      "sha256": "106e09c382f4db4c1e97bfa4d5ef9efce487c23747ca125ec0fcd9ebbe8c4fa6"
+    },
+    {
+      "path": "en-43-8-de-espadas.html",
+      "bytes": 10855,
+      "sha256": "3c1faf390a786e0bf2ff40926bea0ae5949210c72a2d3166a2bd058fd9398f8d"
+    },
+    {
+      "path": "en-44-9-de-espadas.html",
+      "bytes": 10890,
+      "sha256": "35da803998b86ec87eb98862c6b55d7115ffa075ae49a3e1ce2e27a418ba40f5"
+    },
+    {
+      "path": "en-45-10-de-espadas.html",
+      "bytes": 10916,
+      "sha256": "b74108c64658ffb98b17896f3470ca4396ae670a3844779b0abcb66c803ce5b9"
+    },
+    {
+      "path": "en-46-pajem-de-espadas.html",
+      "bytes": 10901,
+      "sha256": "993c63fccaa3520bec6c43cdf8362ec930ed890553cdc9b437ed7872b3a3e5cb"
+    },
+    {
+      "path": "en-47-cavaleiro-de-espadas.html",
+      "bytes": 10987,
+      "sha256": "6faade6ef446d9f055ecd34cffb4091ccd71ca426e1372a8a7183aeef0dfcbb0"
+    },
+    {
+      "path": "en-48-rainha-de-espadas.html",
+      "bytes": 10985,
+      "sha256": "e576a88cd8f832f6382e46b7b82a40c3b139f04fd50a8a1e728e333fb0a86ab9"
+    },
+    {
+      "path": "en-49-rei-de-espadas.html",
+      "bytes": 10984,
+      "sha256": "a703c698e955b5415d4fe7a907a85285b73633e356d67c4e11b620ccc17a754a"
+    },
+    {
+      "path": "en-50-as-de-paus.html",
+      "bytes": 10822,
+      "sha256": "d46d2d175201cad4846b2626f1670ccec4ae97a78206bbfe8b46ee1a435de6b3"
+    },
+    {
+      "path": "en-51-2-de-paus.html",
+      "bytes": 10818,
+      "sha256": "0fd8525c86b4ae878a1f7827f51eb538e2ed1321a926eaae0f3981e6ace628cc"
+    },
+    {
+      "path": "en-52-3-de-paus.html",
+      "bytes": 10876,
+      "sha256": "3fd8b7cb5d64102ad9ed35e90678c7c8bee9c56d80b784ac5da6d05ba7f3af05"
+    },
+    {
+      "path": "en-53-4-de-paus.html",
+      "bytes": 10887,
+      "sha256": "e81202d7e7cf70ee20922db17ae03c22e442c89d2b25bb06702bb2f30340724d"
+    },
+    {
+      "path": "en-54-5-de-paus.html",
+      "bytes": 10820,
+      "sha256": "d9c823b0a9b0528c7a2809cb5b2058c4191571c05741ec3eeb620b4dae92daea"
+    },
+    {
+      "path": "en-55-6-de-paus.html",
+      "bytes": 10818,
+      "sha256": "c54cc5d6ac01b12a38d580b7de94a102174d098106d020d563723870bccb84b8"
+    },
+    {
+      "path": "en-56-7-de-paus.html",
+      "bytes": 10864,
+      "sha256": "896f068216f115ffb0e164fba076b1338388be31485f00929b8771bf45ae6d61"
+    },
+    {
+      "path": "en-57-8-de-paus.html",
+      "bytes": 10865,
+      "sha256": "c7cb49fb5334253f367a852baaac52a18ddd54ea6601f8b7a67131d3abdd0f06"
+    },
+    {
+      "path": "en-58-9-de-paus.html",
+      "bytes": 10900,
+      "sha256": "8a40ead6c6ccc5474e7470daf1ed177d4d96bd41abd1c33e3c62cd32ffcfad6f"
+    },
+    {
+      "path": "en-59-10-de-paus.html",
+      "bytes": 10926,
+      "sha256": "d504b4b3d22b808a4618494c1a803a7b6a6a6433731ab82758b609e9fdf3c99e"
+    },
+    {
+      "path": "en-60-pajem-de-paus.html",
+      "bytes": 10911,
+      "sha256": "b1df10889bed39d9177f95c91ac0931b0220447f90e822d85eb0526070c32c6a"
+    },
+    {
+      "path": "en-61-cavaleiro-de-paus.html",
+      "bytes": 10997,
+      "sha256": "f3f4b2ef5973fb5df3a3a4d53b9eba23106f5367e1d0fcb5ffc523a61bdc60f0"
+    },
+    {
+      "path": "en-62-rainha-de-paus.html",
+      "bytes": 10995,
+      "sha256": "eb2b6fc05ba0d0916b3dca51b82307d03c78d037fc68a23531c0725dba93f1d1"
+    },
+    {
+      "path": "en-63-rei-de-paus.html",
+      "bytes": 11003,
+      "sha256": "492f3ec18e69db1f9f62954eae661654d2bea05479ad0fef43aa81ab1533b9a4"
+    },
+    {
+      "path": "en-64-as-de-ouros.html",
+      "bytes": 10738,
+      "sha256": "19d2b4c8b2763c9e482bdb71573ba4ecc0cc281f0a8bc2a2e91a34d6d377a5ba"
+    },
+    {
+      "path": "en-65-2-de-ouros.html",
+      "bytes": 10743,
+      "sha256": "c0d803087ac632aec234aa9ffe8ccee2ca8cdb31db89c8d166df11c1961fcdbf"
+    },
+    {
+      "path": "en-66-3-de-ouros.html",
+      "bytes": 10801,
+      "sha256": "733684001f938f708feb73d9b9828cbf2d26e38bb16c7439872159fe17b7e953"
+    },
+    {
+      "path": "en-67-4-de-ouros.html",
+      "bytes": 10812,
+      "sha256": "c25e2642ad3109a84900231bec36b601ee93eedc341a90c12cc3fdc107bba5b1"
+    },
+    {
+      "path": "en-68-5-de-ouros.html",
+      "bytes": 10745,
+      "sha256": "936f233b357f7463c92f3f1b15bca4af2314dbe6bb8e40ab1343a3b3687c2d04"
+    },
+    {
+      "path": "en-69-6-de-ouros.html",
+      "bytes": 10743,
+      "sha256": "80c8ee2c962877347abe3be9266ed701a770a406588110a9c8bdb7f8d9bf9c98"
+    },
+    {
+      "path": "en-70-7-de-ouros.html",
+      "bytes": 10789,
+      "sha256": "8350c55621c2e87d714aef29a21a4abc2d837281c6b037afb46f07f318b600df"
+    },
+    {
+      "path": "en-71-8-de-ouros.html",
+      "bytes": 10790,
+      "sha256": "5a19d193cb40c3a37456e63eb83fe3485bd03d8b61b141136cd7ccb0096190ad"
+    },
+    {
+      "path": "en-72-9-de-ouros.html",
+      "bytes": 10825,
+      "sha256": "8feb16834289535db07e70cb0217545523a763ca8215f38d3de4678d2111676d"
+    },
+    {
+      "path": "en-73-10-de-ouros.html",
+      "bytes": 10851,
+      "sha256": "aaf79fb6273187e32f2bd192d80c41d946aeb08329460a70e1dd8648466fe39f"
+    },
+    {
+      "path": "en-74-pajem-de-ouros.html",
+      "bytes": 10836,
+      "sha256": "b4d9039f208a90334c091526f5271481c01557daae88fe490f0217a967144c02"
+    },
+    {
+      "path": "en-75-cavaleiro-de-ouros.html",
+      "bytes": 10922,
+      "sha256": "c7b0d71649c3b9caa59a48b3feadccfd6b987b17ad4b65ada87a6c05a169a9ed"
+    },
+    {
+      "path": "en-76-rainha-de-ouros.html",
+      "bytes": 10920,
+      "sha256": "316fef0f25d0ac6d7d9a27c1cf79526d7dba90f1b12b1bda475e976a342e6290"
+    },
+    {
+      "path": "en-77-rei-de-ouros.html",
+      "bytes": 10814,
+      "sha256": "09f49bb22d35a66ad77e49ab18f22964bb590e05202c6640b8e95589d19436a1"
+    },
+    {
+      "path": "english.html",
+      "bytes": 5558,
+      "sha256": "028b546a0d5ece439f5f79cbef29eaf11af975b81616e2fc68796be7766a09a4"
+    },
+    {
+      "path": "es-00-o-louco.html",
+      "bytes": 10296,
+      "sha256": "cc77d4abbbcd11c389f11b588226b7651453c174737f9e2c8c901a1756811958"
+    },
+    {
+      "path": "es-01-o-mago.html",
+      "bytes": 10421,
+      "sha256": "ad0927ba025b43013958d4034980d2a3332475d7b3a49434d93dab91cacee3b5"
+    },
+    {
+      "path": "es-02-a-sacerdotisa.html",
+      "bytes": 10629,
+      "sha256": "553d9c45948b103cdb5526318fd89e2a2b90fc61ddbb63a5a4b37361bbea13a4"
+    },
+    {
+      "path": "es-03-a-imperatriz.html",
+      "bytes": 10582,
+      "sha256": "c01edd3ef8b730c8fb8564a8301845ac6fb8bb7444d4e503f50f5552c9bc7c79"
+    },
+    {
+      "path": "es-04-o-imperador.html",
+      "bytes": 10538,
+      "sha256": "bb1a3439035e6bc6c8eaba5edf5c437c3f3ab4a93c01ea34971d1257c025c6e5"
+    },
+    {
+      "path": "es-05-o-hierofante.html",
+      "bytes": 10642,
+      "sha256": "4f59f83088cbcb37ef661745f182e5a3acb27dfb1668971b68ffacf82b7809b8"
+    },
+    {
+      "path": "es-06-os-enamorados.html",
+      "bytes": 10691,
+      "sha256": "2051ab55fcd433b6c5839c5ba5b4c42e791b101c70f163ad9d3dba86c3965b5d"
+    },
+    {
+      "path": "es-07-o-carro.html",
+      "bytes": 10400,
+      "sha256": "9d25d7bc50b2ddf022e834152419dfe027bffcd3a08d74af88c127d18d7ac2bf"
+    },
+    {
+      "path": "es-08-a-forca.html",
+      "bytes": 10400,
+      "sha256": "a858c1be22c8df072cb347c44f4b279541895441b8fe99b78a11f427b119283e"
+    },
+    {
+      "path": "es-09-o-eremita.html",
+      "bytes": 10614,
+      "sha256": "6a7faa77ef95267da93dc6d71ab596586f875f75d6e7d3e214d1d9390a355299"
+    },
+    {
+      "path": "es-10-a-roda-da-fortuna.html",
+      "bytes": 10812,
+      "sha256": "c15cc827e738ba0e5994edc436070a839378dd2e08d8194831f305df443136a3"
+    },
+    {
+      "path": "es-11-a-justica.html",
+      "bytes": 10504,
+      "sha256": "416f25d7a3c363a951d4dd4d1bffc1d6f7bcd00c91e11dd5bf30acf9d071f3e9"
+    },
+    {
+      "path": "es-12-o-pendurado.html",
+      "bytes": 10518,
+      "sha256": "ff3e22a53f79303db4bbfbc853ed01a1803374854badaaff7668787dd04b4aea"
+    },
+    {
+      "path": "es-13-a-morte.html",
+      "bytes": 10481,
+      "sha256": "f9dc76920ef8d0c9b6bb005005adaca1b42f0e35085c72303e468fa5da19e783"
+    },
+    {
+      "path": "es-14-a-temperanca.html",
+      "bytes": 10588,
+      "sha256": "eabe165418995e0459c6b659f09b6242386246844878cb27b1daf7fa4e5e957a"
+    },
+    {
+      "path": "es-15-o-diabo.html",
+      "bytes": 10345,
+      "sha256": "10b5f2a4c952305fbfb88c836222d6f6f9338bfc7b097f347fa1765067a679a6"
+    },
+    {
+      "path": "es-16-a-torre.html",
+      "bytes": 10431,
+      "sha256": "0685c9d87e817d26d711edfa5ae65a4d380dca649f76d9e81d34e6ce38c51f95"
+    },
+    {
+      "path": "es-17-a-estrela.html",
+      "bytes": 10507,
+      "sha256": "b66fe3cda3b31ad51f2937a8fc6c2c1c01910673ccb6060d6c9a11c2e103cc56"
+    },
+    {
+      "path": "es-18-a-lua.html",
+      "bytes": 10345,
+      "sha256": "2d2bbde7a30c70dddf0393afa4befa02c1f62426a67b72b184e9a9b9d26727dc"
+    },
+    {
+      "path": "es-19-o-sol.html",
+      "bytes": 10318,
+      "sha256": "642554c6b17c45065eccc018c4a260f97ba0f5ef0a3c5749381354ad651ea332"
+    },
+    {
+      "path": "es-20-o-julgamento.html",
+      "bytes": 10492,
+      "sha256": "072b2efaabfb7ca6dd27730fad888d517b65fdac5b65c491307c3dab237cc8eb"
+    },
+    {
+      "path": "es-21-o-mundo.html",
+      "bytes": 10373,
+      "sha256": "b497bf3e81b01bf6465034ab48e5149e4368bfc4f1ae708ace857ae744fb63f5"
+    },
+    {
+      "path": "es-22-as-de-copas.html",
+      "bytes": 11033,
+      "sha256": "f8edf7e149f696782e68469237c9f58b4425d21789468680d1e382d5867f80be"
+    },
+    {
+      "path": "es-23-2-de-copas.html",
+      "bytes": 11071,
+      "sha256": "63f0cec2c1ca377f557e707433fa4b44fbcf09b7a60cff1481121fe184b7fa9a"
+    },
+    {
+      "path": "es-24-3-de-copas.html",
+      "bytes": 11129,
+      "sha256": "933e7b30bc80ca39d2161f9ae3bd2ab8a3a56f0dd8ffe286910b5b615cd12bd6"
+    },
+    {
+      "path": "es-25-4-de-copas.html",
+      "bytes": 11163,
+      "sha256": "02128f5677dd0a703fa73dd060ff248b743fdb8dac2065489cd2397f2776d2f6"
+    },
+    {
+      "path": "es-26-5-de-copas.html",
+      "bytes": 11056,
+      "sha256": "0e8009d891a0dae6f3a9c57ee019771fd88b666011a6e3e5c3696345a04c3d70"
+    },
+    {
+      "path": "es-27-6-de-copas.html",
+      "bytes": 11078,
+      "sha256": "733fcaa3bc4decea384d1b1edf6ca09d8cfe675311d4239f4159b8e65cbcd982"
+    },
+    {
+      "path": "es-28-7-de-copas.html",
+      "bytes": 11158,
+      "sha256": "f104cf687cd892e53a9fda22b4ecae49bb7729ea39920a07e16f3509dd9c4c0a"
+    },
+    {
+      "path": "es-29-8-de-copas.html",
+      "bytes": 11078,
+      "sha256": "5e9b625219e92c520603a9fe3aa864ba8cc977a64513dfefb3f65125313fedac"
+    },
+    {
+      "path": "es-30-9-de-copas.html",
+      "bytes": 11120,
+      "sha256": "ece1203584b99da7c26dcc7980b261849e493da51adefa3abce3e05c02a0e513"
+    },
+    {
+      "path": "es-31-10-de-copas.html",
+      "bytes": 11186,
+      "sha256": "ba3491a8b235b345a52af45a94563313ca774e3606782478a612cc65b8c12099"
+    },
+    {
+      "path": "es-32-pajem-de-copas.html",
+      "bytes": 11157,
+      "sha256": "a241babc6ecb434f4ad3ce9078d6f6d07287d6b80088cbaf19773cd51f57982a"
+    },
+    {
+      "path": "es-33-cavaleiro-de-copas.html",
+      "bytes": 11303,
+      "sha256": "74943a1b85f3cbed43b3923e85c3e92ac0e82463df2376d2aac9375996b04e0c"
+    },
+    {
+      "path": "es-34-rainha-de-copas.html",
+      "bytes": 11278,
+      "sha256": "33939b580e6973b62a70aedf2950bf7bf00c10e6aa5d4b53ec1c4ef342470521"
+    },
+    {
+      "path": "es-35-rei-de-copas.html",
+      "bytes": 11187,
+      "sha256": "0a58efb4199b112432332672c97fcbab601e7394c7d06faf7762cf1d1507e1ef"
+    },
+    {
+      "path": "es-36-as-de-espadas.html",
+      "bytes": 11154,
+      "sha256": "4836fce439dd22f8e26eba94d225bc13780586eb1d071adc9a1d47af69f11982"
+    },
+    {
+      "path": "es-37-2-de-espadas.html",
+      "bytes": 11187,
+      "sha256": "e1d844fb2d6a7849d986bc74705033cd608b1a6773a1b4de765fbd4f0e74310d"
+    },
+    {
+      "path": "es-38-3-de-espadas.html",
+      "bytes": 11245,
+      "sha256": "a37b3b3eb4077f3fd333c3d990cbf3a999056f8f69711ad32bd4ca9757013ae4"
+    },
+    {
+      "path": "es-39-4-de-espadas.html",
+      "bytes": 11279,
+      "sha256": "da67d852f30d4c6af781a8c5caf2401a8e9694521568c90cae0bfff7ba9aa97b"
+    },
+    {
+      "path": "es-40-5-de-espadas.html",
+      "bytes": 11172,
+      "sha256": "d260d1bf326e09a185dcffde76383933619366b7ac235ff64149651a5ec5243a"
+    },
+    {
+      "path": "es-41-6-de-espadas.html",
+      "bytes": 11194,
+      "sha256": "ff92f2cce51bb5662502a44ddb4fbe8ea896c3f6e56f2c99cb71b607240d3dc9"
+    },
+    {
+      "path": "es-42-7-de-espadas.html",
+      "bytes": 11274,
+      "sha256": "532c61da59d3fabd684366ac64e9870e893f54b3104bf33547f542b4894448d9"
+    },
+    {
+      "path": "es-43-8-de-espadas.html",
+      "bytes": 11194,
+      "sha256": "7e7f33d35d2598b9389f40d6a4a89fed52b7b6bed11031186be237c774cf7a47"
+    },
+    {
+      "path": "es-44-9-de-espadas.html",
+      "bytes": 11236,
+      "sha256": "4417bd04120555d00aad4e78ae7b14bd9dc54f2c42a854a1a7c909269a3d95ef"
+    },
+    {
+      "path": "es-45-10-de-espadas.html",
+      "bytes": 11302,
+      "sha256": "ca9d9abc59ad907938a2f710d006046f88afd881e2fcd62ebc3962c67c7f88db"
+    },
+    {
+      "path": "es-46-pajem-de-espadas.html",
+      "bytes": 11273,
+      "sha256": "8281c7db4e54fa599f5c7f5ea2d8d9308aba2ff59f0f9843c10dabeafa21a3d8"
+    },
+    {
+      "path": "es-47-cavaleiro-de-espadas.html",
+      "bytes": 11419,
+      "sha256": "2f49290b1783b536c52d2507a84c76d5272bee893ec85260cf195db12bcfba6a"
+    },
+    {
+      "path": "es-48-rainha-de-espadas.html",
+      "bytes": 11394,
+      "sha256": "dca238ec2b26383e6e068c2a39ac0542333d4ff2dde442d09c9b0b23320fa602"
+    },
+    {
+      "path": "es-49-rei-de-espadas.html",
+      "bytes": 11295,
+      "sha256": "0c1eeb8096384aee5681c18d1a275e17fd48f76337fb2e913083be681a84e53c"
+    },
+    {
+      "path": "es-50-as-de-paus.html",
+      "bytes": 11149,
+      "sha256": "29e0aa5d89f3d924584a7a31cbeff43a6adec3b1e8474bbcd3f1434cd7c8c958"
+    },
+    {
+      "path": "es-51-2-de-paus.html",
+      "bytes": 11174,
+      "sha256": "1885b307a24a60e41eeab4a8d44853699134ac99c4b1afb4fd6138c3c286b439"
+    },
+    {
+      "path": "es-52-3-de-paus.html",
+      "bytes": 11232,
+      "sha256": "de923d976c7a60b9e5172a4ad55f2631a5d831b496bf15497e64ae7cc211634a"
+    },
+    {
+      "path": "es-53-4-de-paus.html",
+      "bytes": 11266,
+      "sha256": "e9823dc558654d2b64ee58458fa25eae2f8a4613cb04efdbfda18ab961dce8d0"
+    },
+    {
+      "path": "es-54-5-de-paus.html",
+      "bytes": 11159,
+      "sha256": "ebca803cd61e296d7b57387502e2633a3554641a31853b8fba77a4322a473e57"
+    },
+    {
+      "path": "es-55-6-de-paus.html",
+      "bytes": 11181,
+      "sha256": "57f908c193a7ac9b10c0d08c54cb4e075dc0714b08a97b45a62cfd94d6d85c10"
+    },
+    {
+      "path": "es-56-7-de-paus.html",
+      "bytes": 11261,
+      "sha256": "5e3fb9688917a094e6f1064ee300b0d13cd7903ca580bb3603af232fa826d91a"
+    },
+    {
+      "path": "es-57-8-de-paus.html",
+      "bytes": 11181,
+      "sha256": "57959f98f29ce514b8fe149c8af2be8b57bc714910b9429cc86b91152065e6f9"
+    },
+    {
+      "path": "es-58-9-de-paus.html",
+      "bytes": 11223,
+      "sha256": "ffcba87edd80a83016a145b0503247d94866a98dac691489fd1c6ddf36cb7cb9"
+    },
+    {
+      "path": "es-59-10-de-paus.html",
+      "bytes": 11289,
+      "sha256": "8789cca3f59baa266915246e7e4649f94393628f909f734366977cc4a6108b32"
+    },
+    {
+      "path": "es-60-pajem-de-paus.html",
+      "bytes": 11260,
+      "sha256": "d3e6f0b4e69643b2182e1573f0ebceeff86fb3a12b3470bf2d75c48b7976a280"
+    },
+    {
+      "path": "es-61-cavaleiro-de-paus.html",
+      "bytes": 11406,
+      "sha256": "5d3e41bc58c45f1f508e72f752afc88416cdbb7589a083be2aaa40185935b17d"
+    },
+    {
+      "path": "es-62-rainha-de-paus.html",
+      "bytes": 11381,
+      "sha256": "835738bfd81e1716df3ac2ee8cac22e36730bb5940bb37b7ab5bbebe97835cfc"
+    },
+    {
+      "path": "es-63-rei-de-paus.html",
+      "bytes": 11285,
+      "sha256": "5d69bc753b9745f14016dc2db790cd714e5520c3686282ea5b7db893496996e7"
+    },
+    {
+      "path": "es-64-as-de-ouros.html",
+      "bytes": 10918,
+      "sha256": "8e5e90c1ae13ad57938acb21f670cca7351c3ac2e2bfbf734f0da469cccbe3bc"
+    },
+    {
+      "path": "es-65-2-de-ouros.html",
+      "bytes": 10946,
+      "sha256": "71978a2389258dbceb61cd18d72ab162be8f5c596628acea2a76fadf91f1f69b"
+    },
+    {
+      "path": "es-66-3-de-ouros.html",
+      "bytes": 11004,
+      "sha256": "44f803f43c2016272340440f24c246be65a49cd614de8ead99221bc4b2823b6c"
+    },
+    {
+      "path": "es-67-4-de-ouros.html",
+      "bytes": 11038,
+      "sha256": "62e909fff1550abac6ce37e24c7739a57376f599d2f23d0b378d2074bcce9460"
+    },
+    {
+      "path": "es-68-5-de-ouros.html",
+      "bytes": 10931,
+      "sha256": "0be47cb649aa7398b4efb7be750b19c9b2edb7984d410fe4fdcf548f6b6c1364"
+    },
+    {
+      "path": "es-69-6-de-ouros.html",
+      "bytes": 10953,
+      "sha256": "4fbfb0bd617f17993abcd51d85a0ca773ccf27c3e31bf94c4eb7560c5af19f47"
+    },
+    {
+      "path": "es-70-7-de-ouros.html",
+      "bytes": 11033,
+      "sha256": "43d7c85df1cbebd91776eb3c725ceddce5793ebf3e1a6ea8e3bdd326774d4c08"
+    },
+    {
+      "path": "es-71-8-de-ouros.html",
+      "bytes": 10953,
+      "sha256": "966b24417fd023305ea05263e1cffbae63caa60767709b2b03a60a5c9d282d88"
+    },
+    {
+      "path": "es-72-9-de-ouros.html",
+      "bytes": 10995,
+      "sha256": "d2fcd39658670af0391ebb56d865253c6793023e7c5454f56fa0f0dba454358f"
+    },
+    {
+      "path": "es-73-10-de-ouros.html",
+      "bytes": 11061,
+      "sha256": "870097d2341d47146089dad57c5e125aa71eb6714d184289a671479aa4803cc3"
+    },
+    {
+      "path": "es-74-pajem-de-ouros.html",
+      "bytes": 11032,
+      "sha256": "c8ef456070da4c01a8412ea28c58b605d23270c4c49e01bfdf218979496454e1"
+    },
+    {
+      "path": "es-75-cavaleiro-de-ouros.html",
+      "bytes": 11178,
+      "sha256": "1965b4d0e6d7ca1f6b7d28c952c51f75c3579971c5e37228bd0439dffcc1fe29"
+    },
+    {
+      "path": "es-76-rainha-de-ouros.html",
+      "bytes": 11153,
+      "sha256": "ad8097bc7b80b0f8a4ba0bb495eb46cae23af73e45e61baa5cd8b98379ef1760"
+    },
+    {
+      "path": "es-77-rei-de-ouros.html",
+      "bytes": 10949,
+      "sha256": "49ab75e3ca62339f996549b9ae2e03d98f140d8782c382ca1a39b7c49dcb342b"
+    },
+    {
+      "path": "escola-do-tarot.html",
+      "bytes": 23577,
+      "sha256": "dafac91577dd94b6aee44bd83d3b85726592f3fe40e1c975c91950845fed4453"
+    },
+    {
+      "path": "escola-tarot-observatorio-v1.webp",
+      "bytes": 144568,
+      "sha256": "04be99d876bb344156057264a972d44f2b82ff36726c79be9132d567b0e3463c"
+    },
+    {
+      "path": "escolher-baralho-v170.css",
+      "bytes": 18786,
+      "sha256": "2c889c4fc2bb29d758bac7fcb2f3c32f72578d46cd6e9235278b992695cab6de"
+    },
+    {
+      "path": "escolher-baralho-v170.js",
+      "bytes": 4777,
+      "sha256": "eeb74aeb3d009a3c201e0787912725683135588710750185924bd8e22470ddf2"
+    },
+    {
+      "path": "escuela-tarot.html",
+      "bytes": 11454,
+      "sha256": "2817767008d96dfa4dd5b3dd7bbaebc18cc42816a7009f3d12fa1f1e6e3cbf76"
+    },
+    {
+      "path": "espanol.html",
+      "bytes": 5647,
+      "sha256": "0cbf42c066b49caadf928a968c56ba63d5c3e5f7c6ce4f884d65c0ffd738e45f"
+    },
+    {
+      "path": "etica-e-responsabilidade.html",
+      "bytes": 14056,
+      "sha256": "faeba897e2daf35004b750b94abcb012342258ef673656b866987589209755d6"
+    },
+    {
+      "path": "etica-tarot.html",
+      "bytes": 9766,
+      "sha256": "284326f1cb2e86b9ffe9f3abfc90c54e2d49484fdf60173360cbd9fb308cd592"
+    },
+    {
+      "path": "experience-depth-core-v541.css",
+      "bytes": 8475,
+      "sha256": "88f754ef9a887da7bf69176ad085f8287dfaee98527880f2bdf482405cd4c75b"
+    },
+    {
+      "path": "experience-depth-core-v541.js",
+      "bytes": 14660,
+      "sha256": "62260db5acb473c46aaad2b462a27d3cb616dd3bfc2d18d9ac1dcfa8220a5a07"
+    },
+    {
+      "path": "face-to-face-with-tarot.html",
+      "bytes": 8648,
+      "sha256": "55cf3781461e2eff3d14c4b3d0e5d675ca18c57fd4d89633ed93335763dd9a34"
+    },
+    {
+      "path": "fallback-shell-v1.css",
+      "bytes": 1860,
+      "sha256": "df18e5c7df2e77602da325c76503949edcb9592c2251654dee10f84ce68a9bb0"
+    },
+    {
+      "path": "favicon.ico",
+      "bytes": 9300,
+      "sha256": "1857e436b84c53a7a014a4b242d4db09c026e128ec756765fdaa2a10282e2484"
+    },
+    {
+      "path": "figuras-da-corte-no-tarot.html",
+      "bytes": 18448,
+      "sha256": "894e64b1fd73f4c27b3cc01e1480b9db0927aaa1f0f0b47f5c0b8d8754234c28"
+    },
+    {
+      "path": "fontes-e-referencias.html",
+      "bytes": 15357,
+      "sha256": "236e85f3422b4670a2bc86afa456f219f0e7054875b163cc418ea884bfe13afe"
+    },
+    {
+      "path": "free-tarot-reading.html",
+      "bytes": 9111,
+      "sha256": "d446461bcbf578b463f9ddeb2e6ede160c57361ed5715e26b76631f7c0e4ab6f"
+    },
+    {
+      "path": "glossario-do-tarot.html",
+      "bytes": 32966,
+      "sha256": "e7ad1a4f6ad831c7bbc56f713cff438a6da1f3eb5823a3382648bf98c9196368"
+    },
+    {
+      "path": "glossario-v166.css",
+      "bytes": 4976,
+      "sha256": "eade19b83031c1e27f88a9fc1f1a14165ce497b41b60eb06a04b575415d4ee06"
+    },
+    {
+      "path": "glossario-v166.js",
+      "bytes": 2038,
+      "sha256": "33e5e1512f265d5ef7b23c62a9122edfe3d4ab0c0d4fa1826c45843e61fb634b"
+    },
+    {
+      "path": "guias-para-comecar.html",
+      "bytes": 15159,
+      "sha256": "1b3be9cd1a9f6b7107a51f65e6c183a7ac83b0ede38676c28f259b48a36ad71d"
+    },
+    {
+      "path": "historia-do-tarot.html",
+      "bytes": 21458,
+      "sha256": "1d3a1f18db23f64886866329fc17c53aceeafc0e39d9bed5f7fb4edbbe7e70d5"
+    },
+    {
+      "path": "historia-tarot-v167.css",
+      "bytes": 9240,
+      "sha256": "fbe141aa683fdce8776111aa3bd9f3a362a799ed185ffa5d0bcc6cac44053d73"
+    },
+    {
+      "path": "icon-180.png",
+      "bytes": 20981,
+      "sha256": "ab30914b9889594aa578060329427f1a4053a9f94c59de9649f8cff872ed2d82"
+    },
+    {
+      "path": "icon-192.png",
+      "bytes": 23370,
+      "sha256": "8fa1054fdf5e7a4cd573a696788cffbbb599f37e34f42cdad06636d72f82ef3e"
+    },
+    {
+      "path": "icon-32.png",
+      "bytes": 1205,
+      "sha256": "133e0f244a196422f18449393dfb50f856eca6e2b2a2405a9c3ed624b5a0f693"
+    },
+    {
+      "path": "icon-512.png",
+      "bytes": 134254,
+      "sha256": "e40646841be3b910353cab9a2bef9704cd2c0ab8d97de474a098d221d9df4f06"
+    },
+    {
+      "path": "icon-maskable-192.png",
+      "bytes": 15155,
+      "sha256": "e11718db7256ba4725068790bd9dd259760a0f0f7bb951a533d8f9f5e3749a02"
+    },
+    {
+      "path": "icon-maskable-512.png",
+      "bytes": 88638,
+      "sha256": "7ee320ebba27ef999e4413f6f94d8e3cea6fe8553978aa8b1d3f922b7bfc8b35"
+    },
+    {
+      "path": "index.html",
+      "bytes": 35222,
+      "sha256": "dbfb3d6a175eedf571e5f0bf40743cc7b5aab4e99645e6781bdb16de4fb69dcd"
+    },
+    {
+      "path": "instalar-aplicacion.html",
+      "bytes": 4414,
+      "sha256": "ecdd444747bcb76b878d69909fc8d094f67bef301b4dac66a00a783fe3b50459"
+    },
+    {
+      "path": "instalar-app.html",
+      "bytes": 4400,
+      "sha256": "b165862b05f6cbea8148d291f7fa49f1e9d9a94b922d6a5e918fa2e0b656b1ee"
+    },
+    {
+      "path": "install-app.html",
+      "bytes": 4292,
+      "sha256": "2bdca4808dad5d83909d8f83ce7102c027b6ff0382af615eed8fa5bff95637bc"
+    },
+    {
+      "path": "international-card-content-v545.js",
+      "bytes": 6925,
+      "sha256": "be59e91b36eb00ad666eb9028739d9351e140a9c2ff63a03ac888c811f4db86b"
+    },
+    {
+      "path": "international-card-image-v196.js",
+      "bytes": 1331,
+      "sha256": "c4c84a81571cf015948c5f54e77ee389078411aa37d307dadbddcb9aa624f6dc"
+    },
+    {
+      "path": "international-consultations-v195.js",
+      "bytes": 2408,
+      "sha256": "d17f1823f7378129f4a96de5f79d16bcd7227389e37a1bd2a6a55c8fb2f708fd"
+    },
+    {
+      "path": "international-home-v195.js",
+      "bytes": 582,
+      "sha256": "6766d20b83ca08ba327376867861fee4950228f247cb0bc1a74423b1a4ed6fc8"
+    },
+    {
+      "path": "international-library-v195.js",
+      "bytes": 10266,
+      "sha256": "e11341f07abb64e2102e4fd8de3f8e7d0f717c4f260074fc69851feffe1a4ab0"
+    },
+    {
+      "path": "international-parity-v545.css",
+      "bytes": 3267,
+      "sha256": "68b7088ff1464205996a8599b5662569b485f311a4fabdaf2004ce67d2d74fd3"
+    },
+    {
+      "path": "international-tarot-v195.js",
+      "bytes": 5497,
+      "sha256": "7e10cf9e15d67c2106f9ec26e41fa4e9e4b7b39adf03f056961639a9984374ca"
+    },
+    {
+      "path": "international-v195.css",
+      "bytes": 21398,
+      "sha256": "4f099adf1ea30cf3a84b8b92feefe95fab48332b5e685d79ac25ac3550bb007a"
+    },
+    {
+      "path": "lib/daily-card.js",
+      "bytes": 1037,
+      "sha256": "7df0232afc2c0553bb109482f43795ee9f4434dde28aeeb3d6c1513b2cc48256"
+    },
+    {
+      "path": "lib/spread-state.js",
+      "bytes": 2912,
+      "sha256": "7a0b0678ac5e4410448e0117ea1817a7a1fe19437266dd984a58071613c845c5"
+    },
+    {
+      "path": "lib/tarot-state.js",
+      "bytes": 2071,
+      "sha256": "7082db146e8bb73e50d086949c1e81fe4c4994c993407fbe02cc5217d39cb6e5"
+    },
+    {
+      "path": "living-universe-core-v524.css",
+      "bytes": 7909,
+      "sha256": "89a1008144a677cbf93129068849de34c76bae175fa4068c8ad17de12562e3a4"
+    },
+    {
+      "path": "living-universe-core-v524.js",
+      "bytes": 87083,
+      "sha256": "ac575bcfacca3bb3b2ef15c449f6a07ffc8e547481ef1e55f2c41ad73f93136c"
+    },
+    {
+      "path": "loja-mistica-celestial-v1.webp",
+      "bytes": 101344,
+      "sha256": "58cf02c3a2d11fb118a6ae7410394a2370f9e7c34303725183702ce70e0b97c4"
+    },
+    {
+      "path": "loja-mistica.html",
+      "bytes": 3887,
+      "sha256": "c0055eb71f9fae5513484e2fa9945cd24efc9298031909e6d86a03bf22d24cb8"
+    },
+    {
+      "path": "love-engine-v370.js",
+      "bytes": 40703,
+      "sha256": "7c061c4b4af0b385acc92dbe8b8ea7e45de1f49e1d66d2fa4dfb2c7db9fdfc9d"
+    },
+    {
+      "path": "macro5-security-v350.sql",
+      "bytes": 2310,
+      "sha256": "627ac0cf21bc0a3181e58a08343b0496c9ad57167446492b91f90b965b7eda3a"
+    },
+    {
+      "path": "mandala-astrologica-no-tarot.html",
+      "bytes": 11130,
+      "sha256": "e42e4d16edf9e39e0a803849b3207144d0616eff66c6089b5555563b4cb8d0d0"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 1627,
+      "sha256": "9c5aea7b2becddc1f255c3ad11352f12686f5e259c0ad061155a9f27508f3a84"
+    },
+    {
+      "path": "mapa-do-tarot.html",
+      "bytes": 14475,
+      "sha256": "3ddf170d0528f790e3210c06b34b11ae600df081212d680dc35321eed1328453"
+    },
+    {
+      "path": "matter-engine-v400.js",
+      "bytes": 13972,
+      "sha256": "a0dbcc4c104c9fe7b4b7bf721aece8bc62d5b87f9bc5127c61872e4d953a5713"
+    },
+    {
+      "path": "media-celestial-v149.css",
+      "bytes": 18487,
+      "sha256": "813ebbd2993f4f40d646629fd8b1aab219e790018fb54e76893402bf80aa23ac"
+    },
+    {
+      "path": "memorizar-tarot-v176.css",
+      "bytes": 7688,
+      "sha256": "6dd3834ceb5e28e3395a63732529ae49b8346f31c36103d06d6f48edab4f03e0"
+    },
+    {
+      "path": "memorizar-tarot-v176.js",
+      "bytes": 2706,
+      "sha256": "a6bf1167869482e5df015ae6305436958613bb1c36d8677274a3363938577487"
+    },
+    {
+      "path": "mesa-personalizada-no-tarot.html",
+      "bytes": 12632,
+      "sha256": "0ee9b70f9ce4d8b73bef00eefe55a3e76c06c49b94ae7e45b72fb9c3d7d6a383"
+    },
+    {
+      "path": "mesa-real-no-tarot.html",
+      "bytes": 17492,
+      "sha256": "1ce9f9fa087bcba068dd43f6c42c5cd26efd7547f92ca766b2547682d5aaa2de"
+    },
+    {
+      "path": "metodologia-do-tarot.html",
+      "bytes": 13300,
+      "sha256": "df1cf54fe84fe15dd406df67e1789187e15cabb07e7e6e0727dc4c558e26cf30"
+    },
+    {
+      "path": "mind-engine-v380.js",
+      "bytes": 22548,
+      "sha256": "63957984bbd295dc3c15d7bc8add533d335abf53063fd34b3ed7f7fb1a6b3f2f"
+    },
+    {
+      "path": "music-video-supreme-v559.css",
+      "bytes": 16555,
+      "sha256": "c3f83034d6ecb9f0974c076520d422e3c5fcb56be56943c31790c8857d6c88f4"
+    },
+    {
+      "path": "music-video-supreme-v559.js",
+      "bytes": 33358,
+      "sha256": "b6a0d40b9e048ae0507e8010dfc4040845d41dd68323bfcb08c1f57813f6b89f"
+    },
+    {
+      "path": "music.html",
+      "bytes": 8457,
+      "sha256": "19fde92e23b9f700476b3b2352e5dec0acb794ac5dc12ecb81e2267d245ced58"
+    },
+    {
+      "path": "musica-tarot.html",
+      "bytes": 8571,
+      "sha256": "e59ec038f244a1eb07c131a755f6266827eb48fef9aee112117315e24ab5908a"
+    },
+    {
+      "path": "musica.html",
+      "bytes": 5450,
+      "sha256": "5c489ca95067172d5af52c166b50cae1fada858601a0c99769db26739a215b48"
+    },
+    {
+      "path": "mystic-store.html",
+      "bytes": 6409,
+      "sha256": "6bd51cb91855c7542da60613e6634fd86fa5248385c7b2800b5912d0d022960a"
+    },
+    {
+      "path": "naipe-de-copas.html",
+      "bytes": 20424,
+      "sha256": "d1d7800ec28cd9c1043277ffeff9fa61a7fc4e6ecff570c9dc957df33839204c"
+    },
+    {
+      "path": "naipe-de-espadas.html",
+      "bytes": 20631,
+      "sha256": "787b8493599761ed89779a3c04967c1cde261ecfb7cad450fc3902421924a41d"
+    },
+    {
+      "path": "naipe-de-ouros.html",
+      "bytes": 20435,
+      "sha256": "2676eefd17255d9a5390695b5a9c58d91c219045ac4a9fb02f3112164f547cb7"
+    },
+    {
+      "path": "naipe-de-paus.html",
+      "bytes": 20369,
+      "sha256": "edf5278ad36b3f2ec959104ca0c2271d09a6a5d60ff90f78a26ba581859014ed"
+    },
+    {
+      "path": "numerologia-no-tarot.html",
+      "bytes": 21475,
+      "sha256": "1ffb42cfe8e06a3c7706646750655fa27bccd04fd2e3e44cced2a8acc429c728"
+    },
+    {
+      "path": "offline-en.html",
+      "bytes": 2339,
+      "sha256": "0a3c2a189751d502bf8f39ca50d60f9ab79593dc5c8a9b2235bda88909216dc2"
+    },
+    {
+      "path": "offline-es.html",
+      "bytes": 2377,
+      "sha256": "957227b032c24269e4f323f30f227e2ffcbeb27e1a0cabf0a6919428764da264"
+    },
+    {
+      "path": "offline.html",
+      "bytes": 2451,
+      "sha256": "02f208a3ae639d2aed7f605e96f60c61ec0e94962a804713d695160f7c958537"
+    },
+    {
+      "path": "oracle-moment-v323.js",
+      "bytes": 10938,
+      "sha256": "4d284c09ff8780c05918e7bb5b506beb706a91d22e85a83c9f56734cd714e66e"
+    },
+    {
+      "path": "oracle-voice-v321.js",
+      "bytes": 11767,
+      "sha256": "dab28a02646015773154c8427aa69fbda3055214780b9d4964ba119a297c0799"
+    },
+    {
+      "path": "orb-engine-v68.js",
+      "bytes": 28938,
+      "sha256": "c9b521fd86a846ed6a3429e0902c32676cf9048f2be03fb985f27513af95a15b"
+    },
+    {
+      "path": "orbe-ia-celestial-v1.webp",
+      "bytes": 101094,
+      "sha256": "f5c6f2b1f294053ebfb67352868d68771c08be5d59eaee0eb3038e93b37c705b"
+    },
+    {
+      "path": "package.json",
+      "bytes": 191,
+      "sha256": "1d1dbff0ecf98141709f00c98818efb3e0abe84a177bab65a145ce75aec54083"
+    },
+    {
+      "path": "page-design-supreme-v560.css",
+      "bytes": 22940,
+      "sha256": "5f6e9c4c3696fdb706ee207234cc75c13162d8caec4ccd53b468473889c3adbf"
+    },
+    {
+      "path": "parcerias.html",
+      "bytes": 11219,
+      "sha256": "871c45ae0f48a38147e5c1b537d2b5151cc4e7992e3985d47e57131b106da5e6"
+    },
+    {
+      "path": "plano-de-estudo-do-tarot-em-30-dias.html",
+      "bytes": 37139,
+      "sha256": "aa7bec5519a28439891edd1cf55e871e1f58e41c0a9cd7084f328b7436424a09"
+    },
+    {
+      "path": "plano-estudo-tarot-v172.css",
+      "bytes": 17024,
+      "sha256": "a806ea3226ae1262eec6dbaee587c737787a48b21a37408fba382bbfa9768016"
+    },
+    {
+      "path": "plano-estudo-tarot-v172.js",
+      "bytes": 20847,
+      "sha256": "b1c0bc9aee0b931ad1db12e7148ecc0ea14336486609feb31e774c79ad65e908"
+    },
+    {
+      "path": "politica-editorial.html",
+      "bytes": 15924,
+      "sha256": "a8fb1da921ecfce384ba81ea6e213c958ea76f221895b395b7fcec09d45020cb"
+    },
+    {
+      "path": "premium-constelacao-30-skins-v1.webp",
+      "bytes": 117246,
+      "sha256": "3a936950488e2d5ebae622a730192512bb236d09eb3514faa86aa0e7996f9157"
+    },
+    {
+      "path": "premium-entitlement-v310.js",
+      "bytes": 1886,
+      "sha256": "bbc2f493b574c40ec60c0245e555cad28358ef73f24ed9b8bcea9aedf9d7c513"
+    },
+    {
+      "path": "premium-world-v310.js",
+      "bytes": 9862,
+      "sha256": "a63a45a36f83dc551a54bc9aba681748368f4a48565639c35a1ed212313a32dd"
+    },
+    {
+      "path": "privacidade-e-dados.html",
+      "bytes": 16281,
+      "sha256": "db4235aec8da5e0436c2895af79fb420cd23c826db541a0c1764fae9499fb4ad"
+    },
+    {
+      "path": "privacy-center-v323.css",
+      "bytes": 5839,
+      "sha256": "1ccb87e8a3b6b5ac4c9f7a93da4510670e79cc5ec354903eceb60f9c0857d1da"
+    },
+    {
+      "path": "privacy-center-v9.js",
+      "bytes": 8621,
+      "sha256": "9ed71416ddb3a304733d7870da64f786c918f784443b86a00cc4994f885fa724"
+    },
+    {
+      "path": "public-library-core-v544.css",
+      "bytes": 3862,
+      "sha256": "aa9ea112ce03ff5668f23491fdd1e536dad76f5aab0dd4b4ac5666c204b7e65e"
+    },
+    {
+      "path": "public-library-core-v544.js",
+      "bytes": 6005,
+      "sha256": "c2e9dd11c7bced6014c24697b2c0baee36d6e985626b9da277dda6c3a862a6dd"
+    },
+    {
+      "path": "pwa-resilience-v324.css",
+      "bytes": 2083,
+      "sha256": "6295ea0fa7c43878eed6a720b12b34f8aa27c969600784eba6aa5ab8d3a0fbea"
+    },
+    {
+      "path": "pwa-world-v196.css",
+      "bytes": 7944,
+      "sha256": "af423fe074aa5bd4c02ed303e3f5fa4b92c58e7d10140c3c25fb2bf4fc0a399f"
+    },
+    {
+      "path": "pwa-world-v196.js",
+      "bytes": 409,
+      "sha256": "09557c3eba2ccd0fb4b293a686ea726294457c2b460587194af260a64ad89405"
+    },
+    {
+      "path": "pwa-world-v324.js",
+      "bytes": 3992,
+      "sha256": "992d3690f5b825976925d3a78c21e892cc3188508592b6e7a53285e931bbfe1d"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 237,
+      "sha256": "9fe4baa01046f91346f69b7e5bef5cd1790e89ea51e91ec6a81cb0a27713da99"
+    },
+    {
+      "path": "routes.js",
+      "bytes": 550,
+      "sha256": "ba22adb09e5db952d5763c58e8a70c500f11c4e0c8297b93cca3dae5b572c99b"
+    },
+    {
+      "path": "school-data-v322.js",
+      "bytes": 13372,
+      "sha256": "9b5ed69078fbe9a8aab96fbd207f5437622ecd5343abbaa6b5fdf448ad321252"
+    },
+    {
+      "path": "school-world-v322.js",
+      "bytes": 7512,
+      "sha256": "85475f172d01d6de7c262fac1e9d2d8b9a7623cf273df53ede15b0e5787648b8"
+    },
+    {
+      "path": "seo-authority-v193.css",
+      "bytes": 5305,
+      "sha256": "49daa177ac66d843a8e01d78605d932242b3b1bf2ed0e342c670fb2a1e811aea"
+    },
+    {
+      "path": "seo-portal-v154.css",
+      "bytes": 25732,
+      "sha256": "242db2fd8fafa81f4fc8d1d5835e8326f84135ebf9112d7aa899bb67d42f21a6"
+    },
+    {
+      "path": "significados-cartas-tarot.html",
+      "bytes": 9493,
+      "sha256": "b2d1ddbd06af8547b9da5eabc4ca2b4216388d8f5b3736d5f8e2598ee5626315"
+    },
+    {
+      "path": "simbolos-do-tarot.html",
+      "bytes": 33531,
+      "sha256": "90ecd87a8b08107e555a926e79740d52e409db1c9020e4599c40c425a495c45c"
+    },
+    {
+      "path": "simbolos-tarot-v168.css",
+      "bytes": 8903,
+      "sha256": "df957a3c75a410f69745cd4070c37e707b02e17ddc6af2363ccf196b784b9ac2"
+    },
+    {
+      "path": "simbolos-tarot-v168.js",
+      "bytes": 2628,
+      "sha256": "07dd2277c6b1e0a96055cc2f7448c46eb8928d5abc0490422cf83de53b158ef5"
+    },
+    {
+      "path": "sitemap-aprendizado.xml",
+      "bytes": 2021,
+      "sha256": "0c8207a32e4171e01dc62f9201e65c4cb1671a4723a1820c87b605b2606fe4c7"
+    },
+    {
+      "path": "sitemap-cartas.xml",
+      "bytes": 18915,
+      "sha256": "3ffd564786838912f751b3b1094cd078a6d6200476ed37ddb5e066ab06a26355"
+    },
+    {
+      "path": "sitemap-consultas.xml",
+      "bytes": 518,
+      "sha256": "94e21a60704655c2f1c3fd14f4f6939d050a2e663d987010ffc8876630054219"
+    },
+    {
+      "path": "sitemap-en.xml",
+      "bytes": 9339,
+      "sha256": "ef8d72626bc2ec86ce7389f1daace724d3af1d66227d0150822131cabc3d9b57"
+    },
+    {
+      "path": "sitemap-es.xml",
+      "bytes": 9351,
+      "sha256": "1d69ec122567be3f7ddd5d570de22a06461576674d6409c570772c28eb998877"
+    },
+    {
+      "path": "sitemap-naipes-simbolos.xml",
+      "bytes": 1342,
+      "sha256": "f135ec3a8a1cbd7e1b19579adf9af8db9c8b931cde53ab4d659116f308ff8e83"
+    },
+    {
+      "path": "sitemap-principal.xml",
+      "bytes": 1479,
+      "sha256": "752564e44cdf19a7abe31d28979643594f90bb2283f7c6adf2286aee1cff158a"
+    },
+    {
+      "path": "sitemap-tiragens.xml",
+      "bytes": 1954,
+      "sha256": "74b3cf1f6450160a97397f026eb626903d129d06ffaf08a7f728a2f78d327afd"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 992,
+      "sha256": "32ef5271a6d708563360e64222e313c68357191ba799e9a29bf21e91b78be4c6"
+    },
+    {
+      "path": "skins-world-v301.js",
+      "bytes": 5699,
+      "sha256": "a3d13940a18f9a705d2caba741b1cc62a752c1d0c2f22c8952e6b773a1280216"
+    },
+    {
+      "path": "sobre-a-divina-bruxa.html",
+      "bytes": 15390,
+      "sha256": "69bfc98ff5ba4e86da581d4e5381f32f6c1283099c7bf58b52b0a880d3ceb4b1"
+    },
+    {
+      "path": "spirit-engine-v390.js",
+      "bytes": 20193,
+      "sha256": "9851e9344e1796f678cb4b3e88fd0c99f83d45ffdaf1175c0e8aa8f5d3aedd9e"
+    },
+    {
+      "path": "spread-state-v310.js",
+      "bytes": 9920,
+      "sha256": "66ee2bd54059be69584626f3115a720eac2d9a79b0474a566d01e013c49669b4"
+    },
+    {
+      "path": "storage.js",
+      "bytes": 746,
+      "sha256": "70f703b18ea530a9ced8b438e967182dd9cd481130927706dcf67f1d3c157611"
+    },
+    {
+      "path": "store-celestial-v1.css",
+      "bytes": 21029,
+      "sha256": "d0d5188ab50c782ba62b7ef99e1340094743ac34b1bcb4d8fee3ca8ae088a624"
+    },
+    {
+      "path": "store-engine.js",
+      "bytes": 17221,
+      "sha256": "5734261d7f69ede6e6fc828c78f51a9dcf6e92b3fa8e92bb22e9f25a5350fed0"
+    },
+    {
+      "path": "store-policy.js",
+      "bytes": 2982,
+      "sha256": "fcd6cfec72624c926db02eabeb2ce9e656c5989699b012502a8464026e52cabb"
+    },
+    {
+      "path": "story-engine-v401.js",
+      "bytes": 44524,
+      "sha256": "114989acab177b48cfbd1447e96848205a9cce14c7fba4ba1109c817a8d92c25"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 128290,
+      "sha256": "1b8062722cf8807dda1357e39a35b65121afa1741f8b0634feafc0791104b217"
+    },
+    {
+      "path": "supabase-premium-entitlement-v310.ts",
+      "bytes": 4212,
+      "sha256": "74721935b77ba08dac5fe7c4db0a6f72c885d12f55b12e1c2d4aa5f0f460a67d"
+    },
+    {
+      "path": "supabase/functions/admin-api/index.ts",
+      "bytes": 56904,
+      "sha256": "44c97c03afb6b561bfcebdd3da897dd8bbce56be3fcbaa8c009470e8865a1d0d"
+    },
+    {
+      "path": "supabase/functions/consultations-booking/index.ts",
+      "bytes": 21987,
+      "sha256": "070f1229bc982f42752a60ff4e2c33084869bafc2857b325b18a444c1034c44f"
+    },
+    {
+      "path": "supabase/functions/consultations-email-webhook-v188/index.ts",
+      "bytes": 4275,
+      "sha256": "88adc9c0e8fd37eb7e974df47178f21aaf84bc260e7e51d42b24d31272bc27d8"
+    },
+    {
+      "path": "supabase/functions/memoji-videos-v626/index.ts",
+      "bytes": 20992,
+      "sha256": "802bd0ffc05f6b855355869bd7b6050f537aec8ea027e48e4c8e846780d23bf7"
+    },
+    {
+      "path": "supabase/migrations/20260924_create_memoji_cinema.sql",
+      "bytes": 2743,
+      "sha256": "6e4fc57381b8712584120dfe0b18fa0cf8e76c767cd7473a338f28db48750d7e"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 3291,
+      "sha256": "6910601f53b8b76f9017a8ba05a7c7657cf09d4c228a8fff638b4e5b001569c8"
+    },
+    {
+      "path": "tarot-atlas.webp",
+      "bytes": 387814,
+      "sha256": "ee09b0c1c29f4f1dff8533e6e2680a257513e843938fb44600a92266fcfe54b9"
+    },
+    {
+      "path": "tarot-card-meanings.html",
+      "bytes": 9268,
+      "sha256": "fbd960abc0c3cc527b6eb575c9bc51cd3c6235e062784199daf088dfc355300b"
+    },
+    {
+      "path": "tarot-consultations.html",
+      "bytes": 11709,
+      "sha256": "4e6eba9c67632cf10f806c92aff25bcf265a6034becef1b3b17c066b19dc9479"
+    },
+    {
+      "path": "tarot-data.js",
+      "bytes": 7472,
+      "sha256": "616c5c2cbe0aefbe560fece270c2819bf14274a9f5dfe11c82840c48419e3427"
+    },
+    {
+      "path": "tarot-do-amor.html",
+      "bytes": 14754,
+      "sha256": "aa1a2bd9e73c48ae14c7f7841017e4d363f221a42dd418a5af693a2550ce93c2"
+    },
+    {
+      "path": "tarot-espiritual.html",
+      "bytes": 14510,
+      "sha256": "a59272dcc0a17dc3e4ea975f851272a081bad09b4859c407fb7575fcfd2099ed"
+    },
+    {
+      "path": "tarot-ethics.html",
+      "bytes": 9359,
+      "sha256": "cbf57571a52cc2a22127b28fa8d16383f602af188f0aa9b774fa9dedde7313d3"
+    },
+    {
+      "path": "tarot-image-runtime.js",
+      "bytes": 4583,
+      "sha256": "404236dd2d00b9c7857818ad9e24341e8c81f5a8bb68c0997f089ec32102b172"
+    },
+    {
+      "path": "tarot-libre.html",
+      "bytes": 9416,
+      "sha256": "bc1ec6822840d8b9b1eef40c1119d7196408800dff22681ae928025d8d55a56c"
+    },
+    {
+      "path": "tarot-life-engine-v404.js",
+      "bytes": 20215,
+      "sha256": "c39a022851c069d16f3c94a018db85e2822a1a0a9888f391553508fe5dda5009"
+    },
+    {
+      "path": "tarot-livre.html",
+      "bytes": 14549,
+      "sha256": "cebd690c1b6ebc2542771e3b620c2f2e1ec10983bcfe419ac24d6676101cd197"
+    },
+    {
+      "path": "tarot-meanings.js",
+      "bytes": 542043,
+      "sha256": "479a62a2dc61d0a087cfa0c88ebced4221963d1a830a86d77fdf2485b428c0ba"
+    },
+    {
+      "path": "tarot-orbe-realities-engine-v405.js",
+      "bytes": 23690,
+      "sha256": "5be887b2af9b7447fe9b90c2c290469fe179390658e7a5972cdbf2aa99af4847"
+    },
+    {
+      "path": "tarot-para-dinheiro.html",
+      "bytes": 14473,
+      "sha256": "be9fb877f1066380a625d2014f1b8ad220741855069c87d8b95a2d0de107910d"
+    },
+    {
+      "path": "tarot-para-iniciantes.html",
+      "bytes": 18267,
+      "sha256": "53c286194e87379ffe446c0e14056eb8cf6703eb49758ace30fbc3d5aa3b3600"
+    },
+    {
+      "path": "tarot-para-trabalho.html",
+      "bytes": 14440,
+      "sha256": "bdb559168b91bddf33d7f44a3e6e1683318fbdb377e891fe0bcc0d102c1e0994"
+    },
+    {
+      "path": "tarot-school.html",
+      "bytes": 11078,
+      "sha256": "bc072c2a72090cfac6ce8a7e48c94171a9568134ac7bc76a4aa12f2a0d2af46e"
+    },
+    {
+      "path": "tarot-soul-engine-v403.js",
+      "bytes": 20161,
+      "sha256": "9f714824d3293cc8817d8f4e73dc11d25b1cd5a9e0e10fee93a746d18f0c5706"
+    },
+    {
+      "path": "tarot-spreads.html",
+      "bytes": 6710,
+      "sha256": "b383c02db92adcb8a65b940cd097242653b72c1890a6ee22d2b400e9c97b6434"
+    },
+    {
+      "path": "tarot-story-engine-v402.js",
+      "bytes": 86405,
+      "sha256": "403efb6d75e2004f5288194e0f041f7d8d8b97f7657e298739af024efb544ceb"
+    },
+    {
+      "path": "tarot-temple-background-v1.webp",
+      "bytes": 89776,
+      "sha256": "1d0cfb58c5af9ce1e528378c934af090cd02ccfc7fbed8a2aa282dae228ff38f"
+    },
+    {
+      "path": "templo-tiragens-celestial-v1.webp",
+      "bytes": 135372,
+      "sha256": "0eb2b89f1f5b47c97f9bd24526fd81b7a807c76626bb1071990aa285eedbe067"
+    },
+    {
+      "path": "termos-de-uso.html",
+      "bytes": 19656,
+      "sha256": "0aea97191df2ce0e6c651aae4bfeb4802ad614da7bbcd38f542b73342dcc657b"
+    },
+    {
+      "path": "tests/consultation-contact.test.mjs",
+      "bytes": 1168,
+      "sha256": "0d19723053fd593e785c1ec6fffaef988f3b4fc15a30e21c2434e4769c6a1b4e"
+    },
+    {
+      "path": "tests/daily-card.test.mjs",
+      "bytes": 1001,
+      "sha256": "9ee648cdaba4927877fe8d6674ecb5cdc51caefa0251a2bd6a94dd84a99e5c37"
+    },
+    {
+      "path": "tests/encounter-creations.test.mjs",
+      "bytes": 5180,
+      "sha256": "f6ba2ba574924ff766cf5ad0688212e4c7afa2e31099dbc92ff439922d2cc1dc"
+    },
+    {
+      "path": "tests/integrity.test.mjs",
+      "bytes": 3816,
+      "sha256": "b31a099a5b14fa19783ab8fec717e7eb16ff20f1790827e592db72cc2c2de8e3"
+    },
+    {
+      "path": "tests/launch.test.mjs",
+      "bytes": 5386,
+      "sha256": "6206b18157e5cbfd1d2fdcdfbfc80a8ae4a161575b3fd8abbbfca18fd26aee9d"
+    },
+    {
+      "path": "tests/library.test.mjs",
+      "bytes": 1041,
+      "sha256": "d4a1ab8b4670acb13c02e55e3e5db122902505e2753e70c0b8f02d30fd13f0dc"
+    },
+    {
+      "path": "tests/offline-network.test.mjs",
+      "bytes": 1813,
+      "sha256": "58c38734fa0a657d9e830d8401bb34cb8873793bfc9bafd02a8cc4548ed74e1c"
+    },
+    {
+      "path": "tests/public-release.test.mjs",
+      "bytes": 5566,
+      "sha256": "197448710d337b3cbb696e26918369a82bc6d6078a0a0a1cd2618e68adb6f4fe"
+    },
+    {
+      "path": "tests/school.test.mjs",
+      "bytes": 1502,
+      "sha256": "704f0477eae523c27421bc38026cecb87e085e14895b8d424daf2a80663a9c50"
+    },
+    {
+      "path": "tests/search-readiness.test.mjs",
+      "bytes": 1925,
+      "sha256": "e01646206e68f93761b11851f9f0a69c55c86064b45a9e29dd86b0bd4efb53d9"
+    },
+    {
+      "path": "tests/spread-state.test.mjs",
+      "bytes": 2041,
+      "sha256": "616a864981d8c262b2ddac3ad95e70c181fc0c2e58ba9747b9821fb72245a616"
+    },
+    {
+      "path": "tests/tarot-state.test.mjs",
+      "bytes": 2505,
+      "sha256": "21bab3b494d5f94bb0a93db017dbb6f93276af9b75e76e2cfe412f53e6f9b84b"
+    },
+    {
+      "path": "tests/wisdom-integrity.test.mjs",
+      "bytes": 2039,
+      "sha256": "0af74513187095eda7376f5c8a99c6cd4594762d3e4fd941ffc88c896759791b"
+    },
+    {
+      "path": "tests/worlds.test.mjs",
+      "bytes": 1432,
+      "sha256": "5f58d42fa7d9e3a036146345657a12ded4f35dd7aa84eaf75529be903d99cf7c"
+    },
+    {
+      "path": "tienda-mistica.html",
+      "bytes": 6518,
+      "sha256": "8ff5ae2c86fb4dad76b8d69db7b4db4987e9b46357e8bdd6ed6cadddec5711e7"
+    },
+    {
+      "path": "tipos-de-tarot.html",
+      "bytes": 30946,
+      "sha256": "1a838eb4b2f548735c1fd490389fbe597688b58dbecf739bdad59183eefebfb4"
+    },
+    {
+      "path": "tipos-tarot-v169.css",
+      "bytes": 15158,
+      "sha256": "0b99e8969f89d05074dbc005c3bd975b1e0bfeca78157b8d026429147d5e95d5"
+    },
+    {
+      "path": "tiradas-tarot.html",
+      "bytes": 6859,
+      "sha256": "5a182340179c06b6208461bee5d7dfc4ed62e451cfc5797e69b244a31b3278a9"
+    },
+    {
+      "path": "tiragem-caminho-em-cinco.html",
+      "bytes": 10689,
+      "sha256": "a928b559f68c25eebd07434ac4627f9d70d70194db7703f8c4dcfa85a4a403c7"
+    },
+    {
+      "path": "tiragem-de-tres-cartas.html",
+      "bytes": 16864,
+      "sha256": "7fb6c7dfc6ccf838e0432e9aae9fa616ee9bcdacc2db5186c536afeb1b5b3c89"
+    },
+    {
+      "path": "tiragem-de-uma-carta.html",
+      "bytes": 15672,
+      "sha256": "3aca1e76ab91d1d8840c5715bf2dd3d2cbc2b25be1de0cab84a8885bd49373a7"
+    },
+    {
+      "path": "tiragem-dois-caminhos.html",
+      "bytes": 14711,
+      "sha256": "6595192eaba75f808b9d47e4741a366933e1edfbd27e332810679a072eb97a87"
+    },
+    {
+      "path": "tiragens-de-tarot.html",
+      "bytes": 22936,
+      "sha256": "e6e51c553fe4759170bacd408052947edc6b7dd0800b736e69d2007452b919a7"
+    },
+    {
+      "path": "verdade-editorial-v181.css",
+      "bytes": 2784,
+      "sha256": "16f0a8eccb69a757212dea2a06856fcc138ba85697f58962caeea4593ee5e388"
+    },
+    {
+      "path": "videos-world-v311.js",
+      "bytes": 7477,
+      "sha256": "9185f3f06d7c2ff7bb0be76db4b669994d74281c8c6aab3369ab90fc100e3214"
+    },
+    {
+      "path": "whit-alma-divina-auditoria.mjs",
+      "bytes": 5157,
+      "sha256": "1ff48a6e3e2a39e2696148fb6f8e501579410f169ef348d29680c29bad2b56d7"
+    },
+    {
+      "path": "whit-alma-divina-base-v1.js",
+      "bytes": 35739,
+      "sha256": "64441f2953c95eea452f28a9482c9389fb51341a5a844e28b512f1ed201ec787"
+    },
+    {
+      "path": "whit-alma-divina-base.test.mjs",
+      "bytes": 7496,
+      "sha256": "90a7d8a2f87f1bee8f584e3644e3648ef7fa7b617d9e7f882e7db39f6b98639b"
+    },
+    {
+      "path": "whit-alma-divina-core-v1.js",
+      "bytes": 8234,
+      "sha256": "4a274567b03c22e96f4f4ace6675949fdf1fac56711d6f2460166fc8e7ef4c8e"
+    },
+    {
+      "path": "whit-alma-divina-core.test.mjs",
+      "bytes": 6159,
+      "sha256": "87fdb7cadcf3701659e5678f6ba446f11c2749bd49c727fee38c11c26510a956"
+    },
+    {
+      "path": "whit-alma-divina-experiencia-v1.css",
+      "bytes": 775,
+      "sha256": "e66cac79dce7b6049c49c33101cbed46aea170e62a905c526f5bc30c2052241b"
+    },
+    {
+      "path": "whit-alma-divina-experiencia.test.mjs",
+      "bytes": 6720,
+      "sha256": "a4533af7fd5a8fd632644feeaf68782bcf8ef60cf8042ce5b7b3be1a53b8ecfc"
+    },
+    {
+      "path": "whit-alma-divina-fechamento.test.mjs",
+      "bytes": 2106,
+      "sha256": "dd41983f46d5c265fa06310cb061e425ad80fe087f82003efa2d3dba6bc88047"
+    },
+    {
+      "path": "whit-alma-divina-posicoes-v1.js",
+      "bytes": 6926,
+      "sha256": "b502048b067ac3bb886b969529071bb265b5d2f3ef0328b656c819225ba2cdaa"
+    },
+    {
+      "path": "whit-alma-divina-relacoes-v1.js",
+      "bytes": 7054,
+      "sha256": "dcfa37666a15cdd0d90d7872a8353116419d3c23380b6e1f0369b44de0bb243e"
+    },
+    {
+      "path": "whit-alma-divina-sessoes-v1.css",
+      "bytes": 851,
+      "sha256": "2f800f3fd18fcdd4d855308ed703f732c249b5b12bc18f50de28a7ef4fa1b6c2"
+    },
+    {
+      "path": "whit-alma-divina-sessoes-v1.js",
+      "bytes": 4577,
+      "sha256": "fc7774c150c1a3aa16fd3fe54ff596f4c77732cc863ce2f52669ce99e847a083"
+    },
+    {
+      "path": "whit-alma-divina-sessoes.test.mjs",
+      "bytes": 5998,
+      "sha256": "1eef430e8afc332def4c95ba7e4565916d55aee60d40cd1e61ea5a0bc3a857b8"
+    },
+    {
+      "path": "whit-alma-divina-tiragens-v1.js",
+      "bytes": 10613,
+      "sha256": "ceb1a33ba5e0bfcfc7054363c52419699dc526cc0b43b5a2a563a6ca8e7c9d88"
+    },
+    {
+      "path": "whit-alma-divina-tiragens.test.mjs",
+      "bytes": 5338,
+      "sha256": "1024f986b3df9efb188ccefa06861142fc7d4688c94b267cec30cfca7c08d4d2"
+    },
+    {
+      "path": "whit-alma-divina-utils-v1.js",
+      "bytes": 1302,
+      "sha256": "99728562d920a51d05572cf093f771c7e896d53319d19791973ce62245ef23cf"
+    },
+    {
+      "path": "whit-alma-divina-voz-v1.js",
+      "bytes": 22850,
+      "sha256": "97cbd98ef55ea9752d26d5f21d5580f9a990ca7a5aaa435eeb663683a853fe19"
+    },
+    {
+      "path": "whit-alma-divina-voz.test.mjs",
+      "bytes": 5796,
+      "sha256": "2bcfe021c3f27026eb34117ab2cb319af230e8cc6e4f3e5220b1b91c4ae402df"
+    },
+    {
+      "path": "whit-divine-soul-engine-v408.js",
+      "bytes": 31662,
+      "sha256": "5547390d97be8993a96894124c3cfdaa8b00ecaa04aaa7616992693455e8308f"
+    },
+    {
+      "path": "whit-superior-tarot-engine-v407.js",
+      "bytes": 28293,
+      "sha256": "2d9d22a7e11cb164068da5911333e2d33ebed6c5912c5882e5444782a66824db"
+    },
+    {
+      "path": "whit-tarot-dialogue-engine-v412.js",
+      "bytes": 16905,
+      "sha256": "45d08384127dee8d07e538a3423f81a7db4db454f2ca542060a4e8dda3dfdbf7"
+    },
+    {
+      "path": "whit-tarot-human-reality-v413.js",
+      "bytes": 19584,
+      "sha256": "b53cef3b936a7e3a065b9af21f6a6c9309f86db30c29d91cdeec2ce94fa73b35"
+    },
+    {
+      "path": "whit-tarot-knowledge-v410.js",
+      "bytes": 27217,
+      "sha256": "d8d795fbf6bcb0e9fe3954a3d4ddd18d802a26726aa74bcc1912e3a52ee04e08"
+    },
+    {
+      "path": "whit-tarot-living-depth-v416.js",
+      "bytes": 10479,
+      "sha256": "51d46b9bef7511be9ed8aac06eb68bdccc33f897839f501b6bd496f7dcc5b2cd"
+    },
+    {
+      "path": "whit-tarot-narrative-consciousness-v414.js",
+      "bytes": 18720,
+      "sha256": "1c761e9d4f6e3f79240687fa990d80ea8dee1d8ec76354d195a9230bccb9b739"
+    },
+    {
+      "path": "whit-tarot-position-engine-v411.js",
+      "bytes": 13059,
+      "sha256": "033db7668a675079ff0117f1eb7f6e52a4b8c14753a89499afcb8ecbc6ba473b"
+    },
+    {
+      "path": "whit-tarot-proving-ground-v418.js",
+      "bytes": 7393,
+      "sha256": "0fef78a55efd7a8fa99e7674396ccd99841034486f40540e5fcd1ad0c7089ebe"
+    },
+    {
+      "path": "whit-tarot-reader-engine-v406.js",
+      "bytes": 17628,
+      "sha256": "ff4a4e4e270a4a0fc73029aa6694521d624ed1d5b942f441ed328b74ac5d1ed0"
+    },
+    {
+      "path": "whit-tarot-soul-consultation-v419.js",
+      "bytes": 18613,
+      "sha256": "01128c477b8d598d84a837a1ba937a54b6dc72cc1b2b7eb1631c09945b2c2b10"
+    },
+    {
+      "path": "whit-tarot-soul-voice-v415.js",
+      "bytes": 13956,
+      "sha256": "0e7025918524d548a490115a35644e27018d979453f3ed0cc6abd6e820c0e879"
+    },
+    {
+      "path": "whit-tarot-supreme-counsel-v417.js",
+      "bytes": 12615,
+      "sha256": "9dcd3ed5ee53dcc4cb56bfedee94ae912ee9f1c85ef388c904a23aee61af97ed"
+    },
+    {
+      "path": "whit-world-v401.js",
+      "bytes": 9135,
+      "sha256": "2558e925ae88be55e0db1949100a46bb20d61c0aa0877cbae5ba8cef5859f3eb"
+    },
+    {
+      "path": "worlds/account.js",
+      "bytes": 14988,
+      "sha256": "7dd6d1b64c9fd82bf9b574f56c879d96af5401f2618152e3e3173a98743152be"
+    },
+    {
+      "path": "worlds/consultations.js",
+      "bytes": 21298,
+      "sha256": "851b7410c6d64b723fb1f6b2d3e69ea309b4439e7ff1196c6ed21ce20147c373"
+    },
+    {
+      "path": "worlds/journal.js",
+      "bytes": 8729,
+      "sha256": "4de87cdebbd8c8bca6ca26b3ad3b968dba13f9f3031efe6e960d254e3dd1472a"
+    },
+    {
+      "path": "worlds/library.js",
+      "bytes": 3940,
+      "sha256": "3fa62ea2ca9ed9baf37545e465ae3fe618eb3f4e750e00e88bbe893cdd05487e"
+    },
+    {
+      "path": "worlds/music.js",
+      "bytes": 2601,
+      "sha256": "3c283f22baf31ec68f8827c660dbb35fedd5a8df64679cf7878956aaf663280c"
+    },
+    {
+      "path": "worlds/premium.js",
+      "bytes": 2035,
+      "sha256": "568f432b739c56907f6990e8e611c7e754aff1222053d2340434888d5de6c332"
+    },
+    {
+      "path": "worlds/school.js",
+      "bytes": 5578,
+      "sha256": "93c8e05f50ab8e4cd53b4f8a87539a83a61e6fecac877be57a0e4af130f66651"
+    },
+    {
+      "path": "worlds/skins.js",
+      "bytes": 4803,
+      "sha256": "1c563a08f232a2c6ed7673b89f1a8d004902f77c6e6fa4d6ad8bfec1c681af51"
+    },
+    {
+      "path": "worlds/store.js",
+      "bytes": 4555,
+      "sha256": "e0c9190a1fa405e540e287336d47341c07ef0ddcf533e3cc39b381e96f17955c"
+    },
+    {
+      "path": "worlds/videos.js",
+      "bytes": 28209,
+      "sha256": "d5984d6acc1285d00e27cba277c422a66d76dadbbc7312119665339d3deda65d"
+    },
+    {
+      "path": "worlds/whit.js",
+      "bytes": 4660,
+      "sha256": "b88addfa9ac823a48b6ae46a1bafc95945cdb4fada5e845258cf6d133b10bfef"
+    }
+  ],
+  "activeGraph": {
+    "app.js": [
+      "data/cards.js",
+      "routes.js",
+      "data/config.js",
+      "data/library.js",
+      "data/worlds.js",
+      "lib/daily-card.js",
+      "spread-state-v310.js",
+      "premium-entitlement-v310.js",
+      "lib/tarot-state.js",
+      "worlds/journal.js",
+      "worlds/library.js",
+      "school-world-v322.js",
+      "whit-world-v401.js",
+      "worlds/account.js",
+      "worlds/consultations.js",
+      "worlds/music.js",
+      "premium-world-v310.js",
+      "skins-world-v301.js",
+      "worlds/store.js",
+      "videos-world-v311.js",
+      "orb-engine-v68.js",
+      "living-universe-core-v524.js",
+      "whit-alma-divina-utils-v1.js",
+      "whit-alma-divina-core-v1.js",
+      "whit-alma-divina-sessoes-v1.js"
+    ],
+    "data/cards.js": [],
+    "routes.js": [
+      "data/worlds.js"
+    ],
+    "data/worlds.js": [],
+    "data/config.js": [],
+    "data/library.js": [],
+    "lib/daily-card.js": [],
+    "spread-state-v310.js": [
+      "lib/tarot-state.js"
+    ],
+    "lib/tarot-state.js": [],
+    "premium-entitlement-v310.js": [],
+    "worlds/journal.js": [
+      "lib/daily-card.js"
+    ],
+    "worlds/library.js": [
+      "data/library.js"
+    ],
+    "school-world-v322.js": [
+      "school-data-v322.js"
+    ],
+    "school-data-v322.js": [],
+    "whit-world-v401.js": [
+      "whit-alma-divina-utils-v1.js",
+      "whit-alma-divina-core-v1.js"
+    ],
+    "whit-alma-divina-utils-v1.js": [],
+    "whit-alma-divina-core-v1.js": [
+      "data/cards.js",
+      "whit-alma-divina-base-v1.js",
+      "whit-alma-divina-voz-v1.js",
+      "whit-alma-divina-tiragens-v1.js",
+      "whit-alma-divina-posicoes-v1.js",
+      "whit-alma-divina-relacoes-v1.js",
+      "whit-alma-divina-utils-v1.js"
+    ],
+    "whit-alma-divina-base-v1.js": [
+      "data/cards.js"
+    ],
+    "whit-alma-divina-voz-v1.js": [
+      "whit-alma-divina-base-v1.js",
+      "whit-alma-divina-utils-v1.js"
+    ],
+    "whit-alma-divina-tiragens-v1.js": [
+      "whit-alma-divina-base-v1.js"
+    ],
+    "whit-alma-divina-posicoes-v1.js": [
+      "spread-state-v310.js"
+    ],
+    "whit-alma-divina-relacoes-v1.js": [
+      "whit-alma-divina-base-v1.js",
+      "whit-alma-divina-posicoes-v1.js"
+    ],
+    "worlds/account.js": [
+      "data/config.js"
+    ],
+    "worlds/consultations.js": [
+      "data/config.js",
+      "data/consultations.js"
+    ],
+    "data/consultations.js": [],
+    "worlds/music.js": [
+      "data/media.js"
+    ],
+    "data/media.js": [],
+    "premium-world-v310.js": [
+      "data/config.js",
+      "data/plans.js",
+      "data/consultations.js"
+    ],
+    "data/plans.js": [],
+    "skins-world-v301.js": [
+      "data/skins.js",
+      "data/consultations.js"
+    ],
+    "data/skins.js": [],
+    "worlds/store.js": [
+      "data/config.js",
+      "data/store.js"
+    ],
+    "data/store.js": [],
+    "videos-world-v311.js": [
+      "data/config.js",
+      "data/media.js"
+    ],
+    "orb-engine-v68.js": [],
+    "living-universe-core-v524.js": [],
+    "whit-alma-divina-sessoes-v1.js": [
+      "whit-alma-divina-base-v1.js",
+      "whit-alma-divina-utils-v1.js"
+    ]
+  },
+  "missing": [],
+  "syntax": [
+    {
+      "path": "amazon-store-core-v543.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "app.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "arbitrio-engine-v360.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "arbitrio-engine-v370.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "auth-client-v201.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "auth-client-v6.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "biblioteca-universal-v184.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "busca-v165.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "card-library-engine.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "card-library-policy.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "cartas-invertidas-v175.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "commercial-truth-v200.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "config-v200.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "cuidar-baralho-tarot-v174.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "data/cards.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "data/config.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "data/consultations.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "data/library.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "data/media.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "data/plans.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "data/school.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "data/skins.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "data/store.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "data/worlds.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "diario-tarot-v173.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "editorial-journey-v192.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "embaralhar-tarot-v171.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "escolher-baralho-v170.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "experience-depth-core-v541.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "glossario-v166.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "international-card-content-v545.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "international-card-image-v196.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "international-consultations-v195.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "international-home-v195.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "international-library-v195.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "international-tarot-v195.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "lib/daily-card.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "lib/spread-state.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "lib/tarot-state.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "living-universe-core-v524.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "love-engine-v370.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "matter-engine-v400.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "memorizar-tarot-v176.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "mind-engine-v380.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "music-video-supreme-v559.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "oracle-moment-v323.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "oracle-voice-v321.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "orb-engine-v68.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "plano-estudo-tarot-v172.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "premium-entitlement-v310.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "premium-world-v310.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "privacy-center-v9.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "public-library-core-v544.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "pwa-world-v196.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "pwa-world-v324.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "routes.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "school-data-v322.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "school-world-v322.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "simbolos-tarot-v168.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "skins-world-v301.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "spirit-engine-v390.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "spread-state-v310.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "storage.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "store-engine.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "store-policy.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "story-engine-v401.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "sw.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tarot-data.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tarot-image-runtime.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tarot-life-engine-v404.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tarot-meanings.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tarot-orbe-realities-engine-v405.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tarot-soul-engine-v403.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tarot-story-engine-v402.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/consultation-contact.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/daily-card.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/encounter-creations.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/integrity.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/launch.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/library.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/offline-network.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/public-release.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/school.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/search-readiness.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/spread-state.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/tarot-state.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/wisdom-integrity.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "tests/worlds.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "videos-world-v311.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-auditoria.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-base-v1.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-base.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-core-v1.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-core.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-experiencia.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-fechamento.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-posicoes-v1.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-relacoes-v1.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-sessoes-v1.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-sessoes.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-tiragens-v1.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-tiragens.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-utils-v1.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-voz-v1.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-alma-divina-voz.test.mjs",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-divine-soul-engine-v408.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-superior-tarot-engine-v407.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-tarot-dialogue-engine-v412.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-tarot-human-reality-v413.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-tarot-knowledge-v410.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-tarot-living-depth-v416.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-tarot-narrative-consciousness-v414.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-tarot-position-engine-v411.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-tarot-proving-ground-v418.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-tarot-reader-engine-v406.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-tarot-soul-consultation-v419.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-tarot-soul-voice-v415.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-tarot-supreme-counsel-v417.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "whit-world-v401.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "worlds/account.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "worlds/consultations.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "worlds/journal.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "worlds/library.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "worlds/music.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "worlds/premium.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "worlds/school.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "worlds/skins.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "worlds/store.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "worlds/videos.js",
+      "passed": true,
+      "error": null
+    },
+    {
+      "path": "worlds/whit.js",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "cacheMissing": [],
+  "spreads": [
+    {
+      "id": "conselho",
+      "name": "Conselho",
+      "access": "free",
+      "positions": [
+        "Conselho para o agora"
+      ],
+      "stable": true,
+      "cardsConsidered": 1
+    },
+    {
+      "id": "tres-tempos",
+      "name": "Três Tempos",
+      "access": "free",
+      "positions": [
+        "Origem",
+        "Agora",
+        "Próximo movimento"
+      ],
+      "stable": true,
+      "cardsConsidered": 3
+    },
+    {
+      "id": "dois-caminhos",
+      "name": "Dois Caminhos",
+      "access": "free",
+      "positions": [
+        "Você diante da escolha",
+        "Caminho A · potência",
+        "Caminho A · desafio",
+        "Caminho B · potência",
+        "Caminho B · desafio",
+        "Critério de integração"
+      ],
+      "stable": true,
+      "cardsConsidered": 6
+    },
+    {
+      "id": "cruz-celta",
+      "name": "Cruz Celta",
+      "access": "free",
+      "positions": [
+        "Situação presente",
+        "Desafio que atravessa",
+        "Consciência e intenção",
+        "Base profunda",
+        "Passado que se afasta",
+        "Futuro próximo",
+        "Sua postura",
+        "Ambiente e influências",
+        "Esperanças e receios",
+        "Síntese e direção"
+      ],
+      "stable": true,
+      "cardsConsidered": 10
+    },
+    {
+      "id": "mesa-real",
+      "name": "Mesa Real",
+      "access": "premium",
+      "positions": [
+        "Linha 1 · Casa 1",
+        "Linha 1 · Casa 2",
+        "Linha 1 · Casa 3",
+        "Linha 1 · Casa 4",
+        "Linha 1 · Casa 5",
+        "Linha 1 · Casa 6",
+        "Linha 1 · Casa 7",
+        "Linha 1 · Casa 8",
+        "Linha 1 · Casa 9",
+        "Linha 1 · Casa 10",
+        "Linha 1 · Casa 11",
+        "Linha 1 · Casa 12",
+        "Linha 1 · Casa 13",
+        "Linha 2 · Casa 1",
+        "Linha 2 · Casa 2",
+        "Linha 2 · Casa 3",
+        "Linha 2 · Casa 4",
+        "Linha 2 · Casa 5",
+        "Linha 2 · Casa 6",
+        "Linha 2 · Casa 7",
+        "Linha 2 · Casa 8",
+        "Linha 2 · Casa 9",
+        "Linha 2 · Casa 10",
+        "Linha 2 · Casa 11",
+        "Linha 2 · Casa 12",
+        "Linha 2 · Casa 13",
+        "Linha 3 · Casa 1",
+        "Linha 3 · Casa 2",
+        "Linha 3 · Casa 3",
+        "Linha 3 · Casa 4",
+        "Linha 3 · Casa 5",
+        "Linha 3 · Casa 6",
+        "Linha 3 · Casa 7",
+        "Linha 3 · Casa 8",
+        "Linha 3 · Casa 9",
+        "Linha 3 · Casa 10",
+        "Linha 3 · Casa 11",
+        "Linha 3 · Casa 12",
+        "Linha 3 · Casa 13",
+        "Linha 4 · Casa 1",
+        "Linha 4 · Casa 2",
+        "Linha 4 · Casa 3",
+        "Linha 4 · Casa 4",
+        "Linha 4 · Casa 5",
+        "Linha 4 · Casa 6",
+        "Linha 4 · Casa 7",
+        "Linha 4 · Casa 8",
+        "Linha 4 · Casa 9",
+        "Linha 4 · Casa 10",
+        "Linha 4 · Casa 11",
+        "Linha 4 · Casa 12",
+        "Linha 4 · Casa 13",
+        "Linha 5 · Casa 1",
+        "Linha 5 · Casa 2",
+        "Linha 5 · Casa 3",
+        "Linha 5 · Casa 4",
+        "Linha 5 · Casa 5",
+        "Linha 5 · Casa 6",
+        "Linha 5 · Casa 7",
+        "Linha 5 · Casa 8",
+        "Linha 5 · Casa 9",
+        "Linha 5 · Casa 10",
+        "Linha 5 · Casa 11",
+        "Linha 5 · Casa 12",
+        "Linha 5 · Casa 13",
+        "Linha 6 · Casa 1",
+        "Linha 6 · Casa 2",
+        "Linha 6 · Casa 3",
+        "Linha 6 · Casa 4",
+        "Linha 6 · Casa 5",
+        "Linha 6 · Casa 6",
+        "Linha 6 · Casa 7",
+        "Linha 6 · Casa 8",
+        "Linha 6 · Casa 9",
+        "Linha 6 · Casa 10",
+        "Linha 6 · Casa 11",
+        "Linha 6 · Casa 12",
+        "Linha 6 · Casa 13"
+      ],
+      "stable": true,
+      "cardsConsidered": 78
+    },
+    {
+      "id": "amor-relacao",
+      "name": "Amor & Relação",
+      "access": "premium",
+      "positions": [
+        "Você no vínculo",
+        "A outra presença no vínculo",
+        "O que aproxima",
+        "O que pede cuidado",
+        "Necessidade não expressa",
+        "Limite saudável",
+        "Próximo gesto possível"
+      ],
+      "stable": true,
+      "cardsConsidered": 7
+    },
+    {
+      "id": "vinculo-percepcoes",
+      "name": "Vínculo & Percepções",
+      "access": "premium",
+      "positions": [
+        "O que você percebe",
+        "O que é observável",
+        "O que permanece ambíguo",
+        "Sua projeção possível",
+        "Dinâmica compartilhada",
+        "Limite que traz clareza",
+        "Conversa ou gesto possível"
+      ],
+      "stable": true,
+      "cardsConsidered": 7
+    },
+    {
+      "id": "trabalho-vocacao",
+      "name": "Trabalho & Vocação",
+      "access": "premium",
+      "positions": [
+        "Momento profissional",
+        "Talento disponível",
+        "Valor que orienta",
+        "Desafio presente",
+        "Recurso a desenvolver",
+        "Oportunidade concreta",
+        "Próximo movimento"
+      ],
+      "stable": true,
+      "cardsConsidered": 7
+    },
+    {
+      "id": "dinheiro-recursos",
+      "name": "Dinheiro & Recursos",
+      "access": "premium",
+      "positions": [
+        "Relação atual com recursos",
+        "Recurso já disponível",
+        "Vazamento ou tensão",
+        "Prioridade material",
+        "Ação responsável",
+        "Critério para decidir"
+      ],
+      "stable": true,
+      "cardsConsidered": 6
+    },
+    {
+      "id": "sombra-integracao",
+      "name": "Sombra & Integração",
+      "access": "premium",
+      "positions": [
+        "O que pede reconhecimento",
+        "Gatilho ou contexto",
+        "Proteção que já serviu",
+        "Custo dessa proteção hoje",
+        "Recurso consciente",
+        "Limite de cuidado",
+        "Gesto de integração"
+      ],
+      "stable": true,
+      "cardsConsidered": 7
+    },
+    {
+      "id": "ciclo-12-meses",
+      "name": "Ciclo de 12 Meses",
+      "access": "premium",
+      "positions": [
+        "Mês 1 · tema simbólico",
+        "Mês 2 · tema simbólico",
+        "Mês 3 · tema simbólico",
+        "Mês 4 · tema simbólico",
+        "Mês 5 · tema simbólico",
+        "Mês 6 · tema simbólico",
+        "Mês 7 · tema simbólico",
+        "Mês 8 · tema simbólico",
+        "Mês 9 · tema simbólico",
+        "Mês 10 · tema simbólico",
+        "Mês 11 · tema simbólico",
+        "Mês 12 · tema simbólico"
+      ],
+      "stable": true,
+      "cardsConsidered": 12
+    },
+    {
+      "id": "mandala-ano",
+      "name": "Mandala do Ano",
+      "access": "premium",
+      "positions": [
+        "Centro · eixo do ciclo",
+        "Casa 1 · presença",
+        "Casa 2 · recursos",
+        "Casa 3 · expressão",
+        "Casa 4 · raízes",
+        "Casa 5 · criação",
+        "Casa 6 · cotidiano",
+        "Casa 7 · relações",
+        "Casa 8 · transformação",
+        "Casa 9 · horizontes",
+        "Casa 10 · vocação",
+        "Casa 11 · comunidade",
+        "Casa 12 · mundo interior"
+      ],
+      "stable": true,
+      "cardsConsidered": 13
+    },
+    {
+      "id": "arvore-da-vida",
+      "name": "Árvore da Vida",
+      "access": "premium",
+      "positions": [
+        "Coroa · intenção",
+        "Sabedoria · impulso",
+        "Entendimento · forma",
+        "Misericórdia · expansão",
+        "Força · limite",
+        "Beleza · integração",
+        "Vitória · desejo",
+        "Esplendor · linguagem",
+        "Fundamento · vínculo",
+        "Reino · manifestação"
+      ],
+      "stable": true,
+      "cardsConsidered": 10
+    },
+    {
+      "id": "proposito-caminho",
+      "name": "Propósito & Caminho",
+      "access": "premium",
+      "positions": [
+        "O chamado presente",
+        "Dom em movimento",
+        "Valor inegociável",
+        "Experiência que ensina",
+        "O que pede desapego",
+        "Apoio disponível",
+        "Próximo passo possível"
+      ],
+      "stable": true,
+      "cardsConsidered": 7
+    },
+    {
+      "id": "cura-emocional",
+      "name": "Cura Emocional",
+      "access": "premium",
+      "positions": [
+        "Emoção que pede espaço",
+        "Necessidade por trás dela",
+        "Recurso interno",
+        "Apoio externo possível",
+        "Limite protetor",
+        "Cuidado para o agora"
+      ],
+      "stable": true,
+      "cardsConsidered": 6
+    }
+  ],
+  "suiteExitCode": 1,
+  "repositoryUnchanged": true
+}
