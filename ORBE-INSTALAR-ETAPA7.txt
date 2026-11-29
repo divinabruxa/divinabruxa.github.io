@@ -1,0 +1,42 @@
+DIVINA BRUXA — MACROETAPA 7 DE 8
+Base necessária: etapa 6, commit público conferido 6ce33a8.
+Implementação e testes disponíveis prontos. iPhone/Safari real ainda pendente.
+
+1. Guarde uma cópia do repositório atual. Extraia o ZIP principal. Todos os arquivos estão soltos, sem pastas.
+2. Envie juntos à RAIZ do mesmo repositório os seis arquivos de funcionamento:
+
+app.js
+index.html
+orb-engine-v68.js
+sw.js
+experiencia-movel-v7.css
+interface-acessivel-v7.js
+
+3. Envie também à RAIZ os sete arquivos de validação e configuração:
+
+package.json
+site-integridade-etapa7.test.mjs
+site-publicacao-etapa7.test.mjs
+site-recursos-etapa7.mjs
+site-testes-etapa7.mjs
+site-paginas-etapa7.json
+whit-alma-divina-movel-etapa7.test.mjs
+
+4. Mantenha todos os arquivos, imagens, pastas e testes anteriores. Não substitua estilos globais ou cartas. Os documentos ORBE-* são evidências e instruções; o ZIP de retorno não é um arquivo de funcionamento do site.
+5. Confirme a alteração conjunta e aguarde o GitHub Pages. Abra o site novamente. A entrada é app.js?v=orbe-macroetapa7-20261129 e o cache é divina-bruxa-3-shell-20261129-movel-7. Não limpe dados pessoais do navegador para tentar atualizar a versão.
+6. Confira Home, menu, Carta do Dia, Tarot Livre e leitura completa. Abra o menu no meio de uma leitura longa e confira se voltou ao mesmo ponto. Complete o roteiro ORBE-ETAPA7-VALIDAR-NO-IPHONE.md no aparelho real antes do lançamento final.
+
+TESTES LOCAIS
+npm test
+node --test whit-alma-divina-*.test.mjs
+
+Resultado registrado: 285/285 testes gerais e 222/222 testes Whit. As verificações públicas antigas em tests/integrity.test.mjs e tests/public-release.test.mjs foram preservadas como referência. O novo executor as substitui pelas duas versões corrigidas na raiz, mantendo os quatorze grupos e todos os outros testes anteriores. Usar diretamente o comando antigo tests/*.test.mjs ainda executará as verificações desatualizadas.
+
+LIMITES
+Não foi feita homologação em iPhone/Safari real, VoiceOver, PWA instalado, modo avião real ou conta Premium real. A prévia usou viewports CSS em Chrome. Não há certificação de segurança completa, criptografia nova ou sincronização de dados em nuvem. A assistente não publicou esta etapa.
+
+RETORNO
+DIVINA-BRUXA-ETAPA7-RETORNO.zip restaura os cinco arquivos anteriores substituídos. Ele não apaga Diário, consultas ou preferências. Exporte dados importantes antes de qualquer intervenção. Não apague dados do site ao voltar. A versão anterior também volta a apresentar as quatro falhas de verificação documentadas.
+
+PRÓXIMA
+Macroetapa 8: validação geral, otimização e lançamento, após resolver a homologação física pendente.

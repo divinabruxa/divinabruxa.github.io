@@ -498,7 +498,7 @@ export class RealityOrbEngine {
 
   handleTap(point) {
     const now = clock();
-    const closeInTime = now - this.lastTap < 330;
+    const closeInTime = this.lastTap > 0 && now - this.lastTap < 330;
     const closeInSpace = Math.hypot(point.x - this.lastTapPoint.x, point.y - this.lastTapPoint.y) < .16;
     if (closeInTime && closeInSpace) {
       clearTimeout(this.tapTimer);

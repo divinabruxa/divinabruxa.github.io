@@ -1,0 +1,189 @@
+{
+  "stage": 7,
+  "totalStages": 8,
+  "date": "2026-11-29",
+  "baseCommit": "6ce33a88b05be777391778e6dc9bbedff65c4e24",
+  "branch": "work/verdade-da-orbe-etapa-7",
+  "publishedByAssistant": false,
+  "status": "Implementação pronta; verificações disponíveis aprovadas; homologação física em iPhone/Safari pendente.",
+  "implementationAndTestFiles": [
+    {
+      "name": "app.js",
+      "bytes": 64173,
+      "sha256": "8731d01ba8c991f69c98cb9ced2f1a28092bd5427962e3380883b869fed505af",
+      "syntaxPassed": true,
+      "action": "replace"
+    },
+    {
+      "name": "index.html",
+      "bytes": 35368,
+      "sha256": "4a007bd7fef2c65e933273b0e7d7c66e975c2618b74045db849f18d0f4b5fbda",
+      "syntaxPassed": null,
+      "action": "replace"
+    },
+    {
+      "name": "orb-engine-v68.js",
+      "bytes": 28958,
+      "sha256": "fd6598de5d0c24ef17d606c62258e6003772e3220c3e9fc6d963118d2d0fb46a",
+      "syntaxPassed": true,
+      "action": "replace"
+    },
+    {
+      "name": "sw.js",
+      "bytes": 4358,
+      "sha256": "2927ab80df84bad0a92d0369a92188cfe3ea7f3c2749b72602974140f437451e",
+      "syntaxPassed": true,
+      "action": "replace"
+    },
+    {
+      "name": "experiencia-movel-v7.css",
+      "bytes": 4320,
+      "sha256": "d284aeaf0835e3d0d28b4fa185c77815ba3bb20c83749e2bdf2d79a58aeee67e",
+      "syntaxPassed": null,
+      "action": "add"
+    },
+    {
+      "name": "interface-acessivel-v7.js",
+      "bytes": 844,
+      "sha256": "b9eaef5a94bb7a0380968027960b673bfe5c7509ff7049474a7ee6b83ba878bf",
+      "syntaxPassed": true,
+      "action": "add"
+    },
+    {
+      "name": "package.json",
+      "bytes": 162,
+      "sha256": "e8193d6e362a0a6d9c0fdc7324badcf219278bbbbf17148dd7c64543a0bda613",
+      "syntaxPassed": null,
+      "action": "replace"
+    },
+    {
+      "name": "site-integridade-etapa7.test.mjs",
+      "bytes": 3912,
+      "sha256": "08728ad7b4d88454572b571d09bc01e774d70889fda1c4e0305d0fbe47bf087b",
+      "syntaxPassed": true,
+      "action": "add"
+    },
+    {
+      "name": "site-publicacao-etapa7.test.mjs",
+      "bytes": 5763,
+      "sha256": "ba2c054c02ed322eede67a520dbd1cadfdbf3fb8685b71e50d5ba2b3779e6a55",
+      "syntaxPassed": true,
+      "action": "add"
+    },
+    {
+      "name": "site-recursos-etapa7.mjs",
+      "bytes": 436,
+      "sha256": "f828758c55514f4e08511bc05a0c8f1348c2cda6f6c5332505c2871babd4b534",
+      "syntaxPassed": true,
+      "action": "add"
+    },
+    {
+      "name": "site-testes-etapa7.mjs",
+      "bytes": 1224,
+      "sha256": "31d830bc75c0c9158e7031761cbf07ecea88dabd87315db58d3381bf577f2c12",
+      "syntaxPassed": true,
+      "action": "add"
+    },
+    {
+      "name": "site-paginas-etapa7.json",
+      "bytes": 9072,
+      "sha256": "f49b508dda054f09f5a8db477726ddf277385e859efc1c9a6f2ac23098904b38",
+      "syntaxPassed": null,
+      "action": "add"
+    },
+    {
+      "name": "whit-alma-divina-movel-etapa7.test.mjs",
+      "bytes": 12908,
+      "sha256": "4a429f4bbd46831bfa0522186ef4d0098ef68830f8b71ebd67de860b6bc43823",
+      "syntaxPassed": true,
+      "action": "add"
+    }
+  ],
+  "documents": [
+    {
+      "name": "DIVINA-BRUXA-ETAPA7-RETORNO.zip",
+      "bytes": 35916,
+      "sha256": "8e15d1d3ac968ad43e4bda706a2b9b95cf8664d87913d9576025d7d5dd2b712f"
+    },
+    {
+      "name": "ORBE-ETAPA7-COMPARACOES.json",
+      "bytes": 76039,
+      "sha256": "bfa61c46959dc93715894c125f1efa336355b400cf3ebf00c2a46490fbc6ca8c"
+    },
+    {
+      "name": "ORBE-ETAPA7-INTERFACE.json",
+      "bytes": 7240,
+      "sha256": "a6d5eaac56a4f65816ad5b667fa66867db7957906a0f1db8ae0ef63f3f18bf08"
+    },
+    {
+      "name": "ORBE-ETAPA7-TESTES-BASE.txt",
+      "bytes": 47708,
+      "sha256": "6815d1c41d1e3da3d3c9a720dfab7e372380ccda56898bf926051b44eab4693b"
+    },
+    {
+      "name": "ORBE-ETAPA7-TESTES-GERAIS.txt",
+      "bytes": 24750,
+      "sha256": "2f0b33a97f99fa6c5bc5752244e141a787ef157db54bcabde49ceea368379f34"
+    },
+    {
+      "name": "ORBE-ETAPA7-TESTES-WHIT.txt",
+      "bytes": 19482,
+      "sha256": "76cd184d521b2245a0dc4d53c17a9239d678a2012dbe7b6b14ddf47edec003f0"
+    },
+    {
+      "name": "ORBE-ETAPA7-VALIDAR-NO-IPHONE.md",
+      "bytes": 2858,
+      "sha256": "0960b656b1a6711cc4ecba17a8a20a534eb8b8f03df4707baf860f9a2da7ec74"
+    },
+    {
+      "name": "ORBE-INSTALAR-ETAPA7.txt",
+      "bytes": 2728,
+      "sha256": "5f61483a8b7d8e827069abf3d2c3dc39131f29379d90d74169550ae30c6cc18e"
+    },
+    {
+      "name": "ORBE-MACROETAPA-7.md",
+      "bytes": 9430,
+      "sha256": "5b8ffb55ef2f10a000941eb59a1506052d7cd52be20f517cd4400d7de9e783db"
+    }
+  ],
+  "checks": {
+    "general": {
+      "tests": 285,
+      "pass": 285,
+      "fail": 0
+    },
+    "whit": {
+      "tests": 222,
+      "pass": 222,
+      "fail": 0
+    },
+    "baseline": {
+      "tests": 260,
+      "pass": 256,
+      "fail": 4
+    },
+    "newTests": 25,
+    "publicTestGroupsRetained": 14,
+    "narrativeComparisons": 175,
+    "unchangedCriticalFiles": 24,
+    "unchangedPublicHtml": 321,
+    "publicInventory": 322,
+    "orbOnlyInitialGestureChanged": true,
+    "offlineCoreFiles": 52,
+    "offlineCoreExists": true,
+    "diffWhitespacePassed": true
+  },
+  "physicalGate": {
+    "realIPhoneSafari": "pending",
+    "voiceOver": "pending",
+    "installedPwa": "pending",
+    "realOffline": "pending",
+    "realPremiumAccount": "pending"
+  },
+  "limits": [
+    "Iframe CSS em Chrome não simula Safari, toque ou teclado virtual.",
+    "Sem certificação de segurança completa, RLS ou conformidade legal.",
+    "Sem FPS ou Lighthouse medidos.",
+    "Memória permanece local, sem criptografia ou sincronização em nuvem."
+  ]
+}

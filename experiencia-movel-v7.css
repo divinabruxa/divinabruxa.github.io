@@ -1,0 +1,49 @@
+/* Etapa 7: lapidação do menu e leitura. A geometria e a imagem da Orbe são preservadas. */
+.journey__topline{gap:.75rem}
+.journey__topline>div:first-child{min-width:0}
+.journey__actions{flex-shrink:0}
+.journey__close,.journey__home{flex-shrink:0;min-width:44px;min-height:44px}
+.journey__about{font-size:.875rem;line-height:1.45}
+.path-constellation .path-node{width:min(6rem,28vw);min-height:56px}
+.path-constellation .path-node b{font-size:.875rem;letter-spacing:.02em;line-height:1.25;overflow:visible;text-overflow:clip;white-space:normal}
+.living-map[data-intention]:not([data-intention=""]) .path-node:not([aria-expanded="true"]){transform:translate(-50%,-50%);opacity:.65}
+.path-constellation .path-node[aria-expanded="true"]{transform:translate(-50%,-50%)}
+.living-map .constellation{top:calc(100% + 1.5rem);width:min(calc(100vw - 36px),22rem)}
+.living-map .destination{min-height:48px;white-space:normal;overflow-wrap:anywhere}
+.living-map .destination b{font-size:.875rem;line-height:1.3;letter-spacing:.02em}
+.journey__hint{font-size:.875rem;letter-spacing:.03em;line-height:1.4}
+.card-dialog{max-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 24px);overscroll-behavior:contain;scroll-padding-block:4rem 1rem}
+.card-dialog__close{position:sticky;top:0;right:auto;z-index:3;margin:0 0 .5rem auto;min-width:44px;min-height:44px;background:#160d23}
+.card-dialog__oracle,.card-dialog__arbitrio .card-dialog__oracle,.living-depth__response,.private-memory__reading,.whit-message{font-size:1rem;line-height:1.75;overflow-wrap:anywhere;word-break:normal}
+.living-depth__choices button,.private-memory button,.card-memory-actions button,#whitClear,#dailyArbitrioAgain,#spreadArbitrioAgain{min-height:44px;white-space:normal}
+.living-depth__response,.private-memory details{scroll-margin-top:calc(var(--safe-top) + 5rem)}
+.world:not(.home-world){min-width:0;padding-bottom:calc(9rem + env(safe-area-inset-bottom))}
+.journal-layout>*,.private-memory,.whit-message{min-width:0}
+.whit-message small,.whit-message em{font-size:.875rem;letter-spacing:.02em;color:var(--muted)}
+@media(max-width:600px) and (orientation:portrait){
+ .journey__actions{display:grid;grid-template-columns:44px 44px;gap:.5rem;align-items:start}
+ .journey__about{grid-column:1/-1;grid-row:2;padding:.4rem 0!important;text-align:right}
+ .journey__home{width:44px;justify-content:center;padding:0}
+ .journey__home b{display:none}
+ .journey__topline{padding-top:.35rem}
+ .journey h2{font-size:1.35rem;line-height:1.1}
+}
+@media(orientation:landscape) and (max-height:560px){
+ .living-map .constellation{top:50%;left:calc(100% + 3rem);width:min(19rem,calc(62vw - var(--menu-map-size)/2 - 4.125rem));transform:translateY(-50%)}
+ .journey__hint{font-size:.875rem}
+}
+@media(orientation:landscape) and (max-height:560px) and (max-width:740px){
+ .living-map .constellation{grid-template-columns:1fr;top:calc(50% + 1.5rem);gap:.35rem}
+ .living-map .destination{min-height:44px;padding:.4rem}
+ .journey__about{max-width:8rem;text-align:right}
+}
+@media(prefers-reduced-motion:reduce){.journey,.destination,.path-node,.living-pentagram{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+body[data-menu="open"] .journey-bar{visibility:hidden}
+@media(max-height:720px) and (orientation:portrait){body{--menu-map-top:clamp(9.6rem,22dvh,10rem)}}
+/* Reserva visual para barra superior e Orbe ao trazer controles à vista. */
+html{scroll-padding-top:calc(var(--safe-top) + 5rem);scroll-padding-bottom:calc(var(--safe-bottom) + 7rem)}
+.world :is(button,a,summary,input,textarea,select){scroll-margin-top:calc(var(--safe-top) + 4rem);scroll-margin-bottom:calc(var(--safe-bottom) + 7rem)}
+#dailyDepthMessage,#dailyMessage,#spreadSynthesisStory,.arbitrio-panel__story,.arbitrio-panel__presence{font-size:1rem;line-height:1.75;overflow-wrap:anywhere}
+.daily-state,.daily-date,.arbitrio-signature,.arbitrio-disclaimer{font-size:.875rem;letter-spacing:.03em;line-height:1.5}
+.daily-depth summary{min-height:44px;font-size:.875rem;line-height:1.5;padding:.5rem 0}
+#previousCard,#nextCard,#shuffleRemaining,#resetTarot,#tarotArbitrioAction,#tarotSequenceAction,#dailyArbitrioAgain,#spreadArbitrioAgain,#dialogArbitrioAction,#whitClear,.living-depth__choices button{min-height:44px;font-size:.875rem;white-space:normal}

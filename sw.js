@@ -1,7 +1,8 @@
 /* Divina Bruxa 4.2.1 · Lançamento público. */
-const CACHE = 'divina-bruxa-3-shell-20261129-memoria-6';
+const CACHE = 'divina-bruxa-3-shell-20261129-movel-7';
 const PREFIX = 'divina-bruxa-';
 const CORE = [
+  './experiencia-movel-v7.css', './interface-acessivel-v7.js',
   './private-storage-v6.js', './private-memory-panel-v6.js', './private-memory-v6.css',
   './whit-carta-do-dia-conteudo-v1.js',
   './whit-alma-divina-experiencia-v1.css', './whit-alma-divina-tiragens-v1.js', './whit-alma-divina-sessoes-v1.css', './whit-alma-divina-sessoes-v1.js', './whit-alma-divina-voz-v1.js', './whit-alma-divina-utils-v1.js', './whit-alma-divina-core-v1.js', './whit-alma-divina-base-v1.js', './whit-alma-divina-posicoes-v1.js', './whit-alma-divina-relacoes-v1.js',
@@ -29,35 +30,44 @@ self.addEventListener('activate', event => {
   );
 });
 
+// Cache indisponível ou cheio não deve bloquear uma resposta válida da rede.
+async function openCache(){try{return await caches.open(CACHE);}catch{return null;}}
+async function cachedResponse(cache,request){try{return await cache?.match(request);}catch{return undefined;}}
+async function rememberResponse(cache,request,response){
+  if(!cache||!response.ok||/\b(?:private|no-store)\b/i.test(response.headers.get('Cache-Control')||''))return;
+  try{await cache.put(request,response.clone());}catch{}
+}
 async function networkFirst(request) {
-  const cache = await caches.open(CACHE);
+  const cache = await openCache();
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 8000);
   try {
     const response = await fetch(new Request(request, { cache:'no-store', signal:controller.signal }));
-    if (response.ok) await cache.put(request, response.clone());
+    if(response.ok)await rememberResponse(cache,request,response);
+    if(response.status>=500)return (await cachedResponse(cache,request))||response;
     return response;
   } catch {
-    return (await cache.match(request)) || (request.mode === 'navigate' ? (await cache.match('./index.html')) || Response.error() : Response.error());
-  } finally {
-    clearTimeout(timeout);
-  }
+    return (await cachedResponse(cache,request)) || (request.mode === 'navigate' ? (await cachedResponse(cache,'./index.html')) || Response.error() : Response.error());
+  } finally { clearTimeout(timeout); }
 }
-
 async function assetCache(request) {
-  const cache = await caches.open(CACHE);
-  const cached = await cache.match(request);
-  if (cached) return cached;
+  const cache = await openCache();
+  const cached = await cachedResponse(cache,request);
+  if(cached)return cached;
   const response = await fetch(request);
-  if (response.ok) await cache.put(request, response.clone());
+  await rememberResponse(cache,request,response);
   return response;
+}
+function publicCacheRequest(request,url){
+  if(request.method!=='GET'||url.origin!==self.location.origin||request.headers.has('Authorization'))return false;
+  if(/^\/(?:auth|rest|functions)\/v1(?:\/|$)/.test(url.pathname))return false;
+  return !['access_token','refresh_token','token','code'].some(key=>url.searchParams.has(key));
 }
 
 self.addEventListener('fetch', event => {
   const request = event.request;
-  if (request.method !== 'GET') return;
   const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return;
+  if (!publicCacheRequest(request,url)) return;
   const code = request.mode === 'navigate' || /\.(?:html?|js|mjs|css|json|webmanifest)$/i.test(url.pathname);
   const onDemandAsset = /\/assets\/(?:cards|skins)\//.test(url.pathname);
   if (code) event.respondWith(networkFirst(request));

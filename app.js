@@ -23,6 +23,7 @@ import { createLivingUniverseV524 } from './living-universe-core-v524.js';
 import { whitHash as arbitrioHash, secureWhitSeed as secureArbitrioSeed } from './whit-alma-divina-utils-v1.js';
 import { whitTarotReading } from './whit-alma-divina-core-v1.js';
 import { createWhitSessions } from './whit-alma-divina-sessoes-v1.js';
+import { containModalFocus } from './interface-acessivel-v7.js';
 import { createPrivateStorage } from './private-storage-v6.js';
 import { createPrivateMemoryPanel } from './private-memory-panel-v6.js';
 // Somente dados pessoais locais passam por esta fachada. A sessão de conta permanece em sessionStorage.
@@ -106,7 +107,11 @@ function lockJourneyViewport() {
 
 function unlockJourneyViewport() {
   body.style.removeProperty('--menu-scroll-y');
+  const rootStyle=document.documentElement.style;
+  const previousBehavior=rootStyle.scrollBehavior;
+  rootStyle.scrollBehavior='auto';
   window.scrollTo(0, menuScrollY);
+  rootStyle.scrollBehavior=previousBehavior;
 }
 
 function announce(message) {
@@ -347,11 +352,12 @@ function openMap() {
   // recebe o toque. A Orbe continua viva no próprio motor, sem competir por
   // outro frame loop com a abertura do pentagrama.
   livingUniverse?.pause?.('menu-opening');
+  // Capture a posição antes de position:fixed recolher a rolagem da janela.
+  lockJourneyViewport();
   body.dataset.menu = 'opening';
   journey.hidden = false;
   journey.setAttribute('aria-hidden', 'false');
   journeyTrigger.setAttribute('aria-expanded', 'true');
-  lockJourneyViewport();
   setJourneyIsolation(true);
   renderIntention(null);
   document.dispatchEvent(new CustomEvent('divina:menu-state', { detail:{ state:'opening', route:currentRoute } }));
@@ -417,20 +423,9 @@ routeLinks.forEach(link => link.addEventListener('click', event => {
 }));
 
 document.addEventListener('keydown', event => {
-  if (!['opening','open'].includes(body.dataset.menu)) return;
-  if (event.key === 'Escape') return closeMap();
-  if (event.key !== 'Tab') return;
-  const focusable = [...journey.querySelectorAll('button:not(:disabled)')].filter(node => !node.hidden);
-  if (!focusable.length) return;
-  const first = focusable[0];
-  const last = focusable.at(-1);
-  if (event.shiftKey && document.activeElement === first) {
-    event.preventDefault();
-    last.focus();
-  } else if (!event.shiftKey && document.activeElement === last) {
-    event.preventDefault();
-    first.focus();
-  }
+  if (!['opening','open','closing'].includes(body.dataset.menu)) return;
+  if (event.key === 'Escape') {event.preventDefault();return closeMap();}
+  containModalFocus(event,journey);
 });
 
 window.addEventListener('popstate', () => {

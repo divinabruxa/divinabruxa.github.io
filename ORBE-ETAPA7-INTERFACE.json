@@ -1,0 +1,320 @@
+{
+  "date": "2026-11-29",
+  "environment": "Chrome remoto; aplicativo real em iframe com viewport CSS controlado",
+  "realSafariOrIPhoneTested": false,
+  "source": "Transcrição das medições DOM observadas durante a verificação da prévia.",
+  "menu": [
+    {
+      "width": 320,
+      "height": 568,
+      "documentWidth": 320,
+      "minimumTargetWidth": 44,
+      "minimumTargetHeight": 44,
+      "outside": [],
+      "intersections": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "documentWidth": 375,
+      "minimumTargetWidth": 44,
+      "minimumTargetHeight": 44,
+      "outside": [],
+      "intersections": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "minimumTargetWidth": 44,
+      "minimumTargetHeight": 44,
+      "outside": [],
+      "intersections": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "documentWidth": 430,
+      "minimumTargetWidth": 44,
+      "minimumTargetHeight": 44,
+      "outside": [],
+      "intersections": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "documentWidth": 844,
+      "minimumTargetWidth": 44,
+      "minimumTargetHeight": 44,
+      "outside": [],
+      "intersections": []
+    }
+  ],
+  "groups": {
+    "tarot": [
+      "Tarot Livre",
+      "Carta do Dia",
+      "Tiragens",
+      "Biblioteca"
+    ],
+    "learn": [
+      "Escola"
+    ],
+    "inner": [
+      "Diário & Espelho",
+      "Whit"
+    ],
+    "universes": [
+      "Música",
+      "Vídeos",
+      "Skins"
+    ],
+    "encounter": [
+      "Consultas",
+      "Loja",
+      "Premium",
+      "Conta"
+    ]
+  },
+  "reading": [
+    {
+      "width": 320,
+      "height": 568,
+      "usableWidth": 305,
+      "documentWidth": 305,
+      "readingFonts": [
+        "16px",
+        "16px",
+        "16px"
+      ],
+      "textUnchanged": true
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "usableWidth": 360,
+      "documentWidth": 360,
+      "readingFonts": [
+        "16px",
+        "16px",
+        "16px"
+      ],
+      "textUnchanged": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "usableWidth": 375,
+      "documentWidth": 375,
+      "readingFonts": [
+        "16px",
+        "16px",
+        "16px"
+      ],
+      "textUnchanged": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "usableWidth": 415,
+      "documentWidth": 415,
+      "readingFonts": [
+        "16px",
+        "16px",
+        "16px"
+      ],
+      "textUnchanged": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "usableWidth": 829,
+      "documentWidth": 829,
+      "readingFonts": [
+        "16px",
+        "16px",
+        "16px"
+      ],
+      "textUnchanged": true
+    }
+  ],
+  "daily": [
+    {
+      "width": 320,
+      "height": 568,
+      "usableWidth": 305,
+      "documentWidth": 305,
+      "bodyFont": "16px",
+      "textFont": "16px",
+      "buttonFont": "14px",
+      "characters": 3093,
+      "textUnchanged": true
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "usableWidth": 360,
+      "documentWidth": 360,
+      "bodyFont": "16px",
+      "textFont": "16px",
+      "buttonFont": "14px",
+      "characters": 3093,
+      "textUnchanged": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "usableWidth": 375,
+      "documentWidth": 375,
+      "bodyFont": "16px",
+      "textFont": "16px",
+      "buttonFont": "14px",
+      "characters": 3093,
+      "textUnchanged": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "usableWidth": 415,
+      "documentWidth": 415,
+      "bodyFont": "16px",
+      "textFont": "16px",
+      "buttonFont": "14px",
+      "characters": 3093,
+      "textUnchanged": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "usableWidth": 829,
+      "documentWidth": 829,
+      "bodyFont": "16px",
+      "textFont": "16px",
+      "buttonFont": "14px",
+      "characters": 3093,
+      "textUnchanged": true
+    }
+  ],
+  "tarot": [
+    {
+      "width": 320,
+      "height": 568,
+      "usableWidth": 305,
+      "documentWidth": 305,
+      "portrait": true,
+      "centerDeltaUsable": 0,
+      "insideHorizontal": true,
+      "controlFont": "14px",
+      "resetHeight": 44
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "usableWidth": 360,
+      "documentWidth": 360,
+      "portrait": true,
+      "centerDeltaUsable": 0,
+      "insideHorizontal": true,
+      "controlFont": "14px",
+      "resetHeight": 44
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "usableWidth": 375,
+      "documentWidth": 375,
+      "portrait": true,
+      "centerDeltaUsable": 0,
+      "insideHorizontal": true,
+      "controlFont": "14px",
+      "resetHeight": 44
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "usableWidth": 415,
+      "documentWidth": 415,
+      "portrait": true,
+      "centerDeltaUsable": 0,
+      "insideHorizontal": true,
+      "controlFont": "14px",
+      "resetHeight": 44
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "usableWidth": 829,
+      "documentWidth": 829,
+      "portrait": false,
+      "centerDeltaUsable": 171.921875,
+      "insideHorizontal": true,
+      "controlFont": "14px",
+      "resetHeight": 44
+    }
+  ],
+  "home": {
+    "width": 390,
+    "height": 844,
+    "usableWidth": 390,
+    "orbCount": 1,
+    "canvasCount": 1,
+    "centerDelta": 0,
+    "orbSize": 343.1875
+  },
+  "dialog": {
+    "viewportWidth": 320,
+    "dialogWidth": 267,
+    "scrollHeight": 5880,
+    "clientHeight": 542,
+    "scrollTop": 5338,
+    "scrollWidth": 250,
+    "closeTop": 29,
+    "dialogTop": 12,
+    "closeVisible": true,
+    "completeCharacters": 3127,
+    "font": "16px"
+  },
+  "royalArchive": {
+    "synthetic": true,
+    "renderedCardNames": 78,
+    "completeCharacters": 11743,
+    "sixthRowCharacters": 6062,
+    "crossingsCharacters": 11830,
+    "lastColumnObserved": "Coluna 13. Entre as linhas 1 e 2",
+    "chapterTitles": [
+      "Linha 1 · os fios desta passagem",
+      "Linha 2 · os fios desta passagem",
+      "Linha 3 · os fios desta passagem",
+      "Linha 4 · os fios desta passagem",
+      "Linha 5 · os fios desta passagem",
+      "Linha 6 · os fios desta passagem",
+      "O centro da mesa",
+      "Relações entre as linhas"
+    ]
+  },
+  "scrollRegression": {
+    "beforeFix": {
+      "beforeOpening": 13713,
+      "savedWhileOpen": 0,
+      "afterClosing": 0
+    },
+    "afterFix": {
+      "beforeOpening": 962,
+      "savedWhileOpen": 962,
+      "afterClosing": 962
+    },
+    "samePositionSample": false,
+    "note": "Amostras em pontos diferentes da página; a correção preservou exatamente o ponto usado no novo teste."
+  },
+  "focus": {
+    "shiftTabFromAbout": "Biblioteca",
+    "tabFromLastDestination": "Conheça a Divina Bruxa"
+  },
+  "limits": [
+    "Viewports CSS não simulam Safari, toque, teclado virtual, notch ou barras móveis reais.",
+    "Barra de rolagem do Chrome consumiu 15 pixels nas páginas longas; a centralização foi medida pela largura útil.",
+    "Em paisagem o Tarot conserva a distribuição existente em colunas; não fica centralizado na largura inteira.",
+    "Sem medição de FPS, Lighthouse ou certificação de acessibilidade.",
+    "Sem exercício de Premium ou autenticação real."
+  ]
+}
