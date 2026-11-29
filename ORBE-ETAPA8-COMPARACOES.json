@@ -1,0 +1,2369 @@
+{
+  "orbUnchangedFromStage7": true,
+  "publicHtmlPreserved": [
+    {
+      "name": "404.html",
+      "sha256": "f504bc68fc8e4aad786e90bd1398e591e7ae63f82a94c6704eb39958e345d822"
+    },
+    {
+      "name": "acessibilidade.html",
+      "sha256": "dc7133d71d0da7048c5fddf48c01eaf6715faf86148e699aea512fd38b41a16b"
+    },
+    {
+      "name": "arcanos-maiores.html",
+      "sha256": "06be224c8916d0d6fa9aee2533087371e72db26a4eac3852ae747f70023e5eac"
+    },
+    {
+      "name": "arcanos-menores.html",
+      "sha256": "ada9899da902dbe7ac0d5c8876445610fad51215062edf77a4d1acd1fdf3e0a9"
+    },
+    {
+      "name": "arvore-da-vida-no-tarot.html",
+      "sha256": "4256b13c48416ac3e9ee4d0f0503c211fe64f2b03811b97d63a78528d6c64753"
+    },
+    {
+      "name": "buscar.html",
+      "sha256": "9f9ce5233dfe053aa3f701ec9a1162b39770bc5af084c77bc02c99bde4060b5d"
+    },
+    {
+      "name": "carta-00-o-louco.html",
+      "sha256": "d6089b6e4ec14a8a37c008374cfe0be1ee4835229373a49f5339f07de1ab3c65"
+    },
+    {
+      "name": "carta-01-o-mago.html",
+      "sha256": "68502fc71c6d3a7a13f6b4298ec4566be5d92aabb17e38d35be45ec72f29d558"
+    },
+    {
+      "name": "carta-02-a-sacerdotisa.html",
+      "sha256": "6a922bb5e5fcd895a59824180aaf428ff018885c69b405f3647e887303a94a5c"
+    },
+    {
+      "name": "carta-03-a-imperatriz.html",
+      "sha256": "637fe390ddff1e4faa9a14f8323aa00ba154e865cca289124f0bc6e0e8ba5517"
+    },
+    {
+      "name": "carta-04-o-imperador.html",
+      "sha256": "4609238a2de8b3e9c55e92ac374f8555ffe603cd88fe34f1cfedcf7b4504bfd4"
+    },
+    {
+      "name": "carta-05-o-hierofante.html",
+      "sha256": "dc863cddc7fa4c7bd9e723d02c6ea52f4bad0c259974a81a04888313c377646a"
+    },
+    {
+      "name": "carta-06-os-enamorados.html",
+      "sha256": "d8f78780c20e839f3fbefd9c4e3ecc8c3de66d404efea30592e87901b66ce912"
+    },
+    {
+      "name": "carta-07-o-carro.html",
+      "sha256": "23616cb73dd18990c662a310506247518d0b63277b2bbf9fcdcaeab970c1d0bf"
+    },
+    {
+      "name": "carta-08-a-forca.html",
+      "sha256": "0f7fa28f9cde45a0ec9abf1a5407f35050cbb457f14888927fa0644c46beaca8"
+    },
+    {
+      "name": "carta-09-o-eremita.html",
+      "sha256": "bf2a53b4a4ad51544150de603a29a96684a2fb47a08e1daf7493b42b923ab2bd"
+    },
+    {
+      "name": "carta-10-a-roda-da-fortuna.html",
+      "sha256": "4fc4884d4f98d597ec43bdc2e75ab3c0132a836b58fcc61ebcae27d904a58f84"
+    },
+    {
+      "name": "carta-10-de-copas.html",
+      "sha256": "73f3ce2e6f7712b365b9b5baf9d34930e7fa48a91bd4791125280e8bdf6ea35d"
+    },
+    {
+      "name": "carta-10-de-espadas.html",
+      "sha256": "3c80dbc9343813e655bec68878b52b5022ffc690ae6dcd8f7b381dd813100fba"
+    },
+    {
+      "name": "carta-10-de-ouros.html",
+      "sha256": "0e59e7fe542c2c55ab22a226bd1a72812803635586d472a4c48db1743294d55c"
+    },
+    {
+      "name": "carta-10-de-paus.html",
+      "sha256": "fa78ddb65dc0884aed91497a70d21662d6d0cd8af09932b9850e59b0f14989de"
+    },
+    {
+      "name": "carta-11-a-justica.html",
+      "sha256": "213ef00a4169a1a24586e4d4bf5c422ac501ff8a1fc1b1d24db063dabaa61b76"
+    },
+    {
+      "name": "carta-12-o-pendurado.html",
+      "sha256": "f40a980b1c687e305e176b61cbdc9b89e4b6b761a90790e3a0dcc85293c42890"
+    },
+    {
+      "name": "carta-13-a-morte.html",
+      "sha256": "c953488a49b833cc6515f10652ecc1f78700453e506dfddaac99a4b14302ae87"
+    },
+    {
+      "name": "carta-14-a-temperanca.html",
+      "sha256": "7e0ac3e579199f10d013eb92e6e6c8584f5f855783347a958650d2c4c5860002"
+    },
+    {
+      "name": "carta-15-o-diabo.html",
+      "sha256": "2dc345bd23b922ef1b2c9088120b027562c26ed6a5c7e507dd14c501d2a015d9"
+    },
+    {
+      "name": "carta-16-a-torre.html",
+      "sha256": "de83b69ab81374bc77ae1bd4dbc608f296f5df59d4b4e3167bbf3a1663affa29"
+    },
+    {
+      "name": "carta-17-a-estrela.html",
+      "sha256": "47b975ff5aa6ed602f970e9acfedf1b5a9ca200e2258f4dd9f628fcd79cfa9dd"
+    },
+    {
+      "name": "carta-18-a-lua.html",
+      "sha256": "8b53f6762368cd07480187a885d6de674ea7bfe1b8802e64fdde45d44b8000ff"
+    },
+    {
+      "name": "carta-19-o-sol.html",
+      "sha256": "2fd5c8f1df7602d55b7a71dad9ee2fa07803edfedfcf6c5aa7836ab862dd3d3d"
+    },
+    {
+      "name": "carta-2-de-copas.html",
+      "sha256": "dfb88a6ea211e20e2e3a44235cf5a5e64aba7c9d533da3b0830ecb76e85d1a42"
+    },
+    {
+      "name": "carta-2-de-espadas.html",
+      "sha256": "ff21033c642ee570636459fe587758b5d42994a8ed6d2b1115d713146579af48"
+    },
+    {
+      "name": "carta-2-de-ouros.html",
+      "sha256": "082c45d15f2361945e99dedaacdfa85605002ee4ac3ab77fd9c5aba9a216737a"
+    },
+    {
+      "name": "carta-2-de-paus.html",
+      "sha256": "f8e6035bfbe43cfe9dbcf9085e4c8552852f6c4de6aba02a4604242b2b78ddd4"
+    },
+    {
+      "name": "carta-20-o-julgamento.html",
+      "sha256": "f6b133dd1219ae0d5b4ee685b3a7a181618e0b39eba8e88d06baa5bf81fcb9b9"
+    },
+    {
+      "name": "carta-21-o-mundo.html",
+      "sha256": "b95a339e2be7bc3beaa2a454c88532d1b8410f5f2fc46d4e5c8c01a846bb12ca"
+    },
+    {
+      "name": "carta-3-de-copas.html",
+      "sha256": "4cb63dc6de70aeb8f8c497858c5651db141050f9dca644bac4650a319b2d0ac5"
+    },
+    {
+      "name": "carta-3-de-espadas.html",
+      "sha256": "4e688244f97f430552f7f7a4c5142f92a6ecaf5914d702afe0bcfdafcfca5afe"
+    },
+    {
+      "name": "carta-3-de-ouros.html",
+      "sha256": "27a92b9ff6e5d954b2afc780ea3af37d8ba3cb02256aa4d433971a73bb71fc40"
+    },
+    {
+      "name": "carta-3-de-paus.html",
+      "sha256": "d6de6fd18258dea49152478b03ceb6074ebce7155ae3725bd48f38ad102846a3"
+    },
+    {
+      "name": "carta-4-de-copas.html",
+      "sha256": "3323b408e09a99cf0a1683a73b2d93d12a4955e691eb6156488aec41bab554c3"
+    },
+    {
+      "name": "carta-4-de-espadas.html",
+      "sha256": "1957e244562980f2d3b759653ef4a427e1e1b890369d8529764777168fa3b42e"
+    },
+    {
+      "name": "carta-4-de-ouros.html",
+      "sha256": "b33786ca197533516a6e3c020c34f094910c43fdff891b491240df4dfdea4724"
+    },
+    {
+      "name": "carta-4-de-paus.html",
+      "sha256": "fee7e15c58ab8d35edbd311d1a3a9f86da42d7ea6a8742136c831dd5835565d1"
+    },
+    {
+      "name": "carta-5-de-copas.html",
+      "sha256": "dda9daefd1314512809e912400c35b25d7a264bc9a9a36281255e89cf2fbd375"
+    },
+    {
+      "name": "carta-5-de-espadas.html",
+      "sha256": "f4eb03be3b4f4e994f4eee0d57383376f329f3a0e362a053bcbe41498a833de1"
+    },
+    {
+      "name": "carta-5-de-ouros.html",
+      "sha256": "9d3349c2b7d9d813e30199f8371ee1a1f3df6c5959f51170b96414ca6fbdf896"
+    },
+    {
+      "name": "carta-5-de-paus.html",
+      "sha256": "c7cbc5d32b5a710fdae6ab9b80b93616a0ae0199b6e4052a5bd0c92150f8d9c0"
+    },
+    {
+      "name": "carta-6-de-copas.html",
+      "sha256": "cac81457b4121eb40c60c1af2a29e5462995490f89a186078d7875bd2488c121"
+    },
+    {
+      "name": "carta-6-de-espadas.html",
+      "sha256": "6ec5b0d34bbb0aa056c98e57e892de49492163bdb194b5c0fea359cacff06fb2"
+    },
+    {
+      "name": "carta-6-de-ouros.html",
+      "sha256": "3f7e7023646f347425ebb8050e446d2b6436bd7f5ee6f91d11c30c639dca4f2e"
+    },
+    {
+      "name": "carta-6-de-paus.html",
+      "sha256": "4e3d0ea29067bf8cb5875cbbe2108f1210b08d7433fe3439ae776940a51c812c"
+    },
+    {
+      "name": "carta-7-de-copas.html",
+      "sha256": "157788b1ce8528a469469b80d090ab5120b72350a804bbcb2d9187d37360beed"
+    },
+    {
+      "name": "carta-7-de-espadas.html",
+      "sha256": "a12799ca6730586906691e2987c95e02afc4787d411a2cc6e7104cd07185d665"
+    },
+    {
+      "name": "carta-7-de-ouros.html",
+      "sha256": "723a4fa8d5a9efbe38be93351350bd98fc1019931bfaa5a4e5a0757cef6655b2"
+    },
+    {
+      "name": "carta-7-de-paus.html",
+      "sha256": "a05092e8456df93206aefa6da3e38cc3c24fbadd02296b58e56b31961f406125"
+    },
+    {
+      "name": "carta-8-de-copas.html",
+      "sha256": "a39045cc48a23309cf723e1f24c11922f11f353da9961224a24bf29c06df4e3a"
+    },
+    {
+      "name": "carta-8-de-espadas.html",
+      "sha256": "cdfb961fb300fcc0c155ba3d18869d0e4a889877c6488775ee8ed0007896d62d"
+    },
+    {
+      "name": "carta-8-de-ouros.html",
+      "sha256": "3e0aed1e6d013d58118b1342b03a35012f5d06e978d21dcf1440e93823d74a88"
+    },
+    {
+      "name": "carta-8-de-paus.html",
+      "sha256": "9d0190af07bcbe7e062b10a070f071e10826adc0517b8aac3b2ae1e66a9eee89"
+    },
+    {
+      "name": "carta-9-de-copas.html",
+      "sha256": "00142cd1f300b0767ea4afef9092879281854b7e41ec0954a27f49a33bea9523"
+    },
+    {
+      "name": "carta-9-de-espadas.html",
+      "sha256": "a188346e09d3e941f15fa1c5a0f173e91822d43aae133e99fad7c2f17f72e0c1"
+    },
+    {
+      "name": "carta-9-de-ouros.html",
+      "sha256": "c94693041c1994668f415ce1c4a401e0a7c771655ee2ccf09118068ff200b086"
+    },
+    {
+      "name": "carta-9-de-paus.html",
+      "sha256": "8603938637c7938664346bbad5e5bf86da340d0e9a2932a0fb3bd9dbb8363453"
+    },
+    {
+      "name": "carta-as-de-copas.html",
+      "sha256": "0298fbb8f0ca6170aa5c8e32d1e820cd2488b61ac2312cbba2166858d30fc86d"
+    },
+    {
+      "name": "carta-as-de-espadas.html",
+      "sha256": "c358c8b9e0f67fb4751e3506599680e9d202106b24bdda9ad0627ac54fa714d0"
+    },
+    {
+      "name": "carta-as-de-ouros.html",
+      "sha256": "e7b866a5ff5b72d18c1f42e1f4f2595689837c78ca5ee6064c35718774e35861"
+    },
+    {
+      "name": "carta-as-de-paus.html",
+      "sha256": "2335e59f00d173c2053dc01aa812b627d9233d55ceca2e2f74431488a458cc49"
+    },
+    {
+      "name": "carta-cavaleiro-de-copas.html",
+      "sha256": "2709ed34161fda14314caabec70b9de222466dfee467021293c2e97e5caf8d1b"
+    },
+    {
+      "name": "carta-cavaleiro-de-espadas.html",
+      "sha256": "501fb33a1a56ab96cdf87b0ef10deb8ce4930688d94f3014cc89595a5d6d9ff2"
+    },
+    {
+      "name": "carta-cavaleiro-de-ouros.html",
+      "sha256": "48e7d04b7c0a1921dac2a0f960e2210b59184f7b4e04fc089d49f73a15c78d04"
+    },
+    {
+      "name": "carta-cavaleiro-de-paus.html",
+      "sha256": "6d7eb7a751afa66c198e8934c3381abd1ecb195c72be07ff8b3814ae970e25da"
+    },
+    {
+      "name": "carta-do-dia.html",
+      "sha256": "5043e6f0f678b8f9524e92bbf929d40a72101f11d0f9aa75ac413d1d52e0eac4"
+    },
+    {
+      "name": "carta-pajem-de-copas.html",
+      "sha256": "b49217a716c74cf9f56a1c9696a94d9271dc3d6b3ed50f8595c906e65c37967f"
+    },
+    {
+      "name": "carta-pajem-de-espadas.html",
+      "sha256": "5f0d9e61bc6b25d51f704a1cffed26d2e9e073f47830c55d1311c44e81764273"
+    },
+    {
+      "name": "carta-pajem-de-ouros.html",
+      "sha256": "013f7416b6fc31692e293bcbded0e3e13f1c12e5a0e75b705e8bd412e746e343"
+    },
+    {
+      "name": "carta-pajem-de-paus.html",
+      "sha256": "1cbc616b378ad7b24e58b4fe72a374528f3db4b91719fd291f9d6789f78386ce"
+    },
+    {
+      "name": "carta-rainha-de-copas.html",
+      "sha256": "4656d1112c82829b4287a122a3ec673e715459449140ab37d00455f1ca43be30"
+    },
+    {
+      "name": "carta-rainha-de-espadas.html",
+      "sha256": "ecdf30d9e3b4f7132d170dc37edc9e37552bba9f2b36887b48daf49975a83d29"
+    },
+    {
+      "name": "carta-rainha-de-ouros.html",
+      "sha256": "c79628a1b5ba1b93cd895ccc491e493eafc51acba1d93ccd233b1ff620a8beff"
+    },
+    {
+      "name": "carta-rainha-de-paus.html",
+      "sha256": "e6d285676ad374a90f52f532863eb9a2ea4e7c7c051b1b119ac173251c226e33"
+    },
+    {
+      "name": "carta-rei-de-copas.html",
+      "sha256": "6b7d2c2b448a7c199c04368374c0e6ef51617a9a80a848dff95dbb123c111dd7"
+    },
+    {
+      "name": "carta-rei-de-espadas.html",
+      "sha256": "1598353449439372c8197a7a8b86b9b59a2d66d98d6d609a1434ff5affb6220b"
+    },
+    {
+      "name": "carta-rei-de-ouros.html",
+      "sha256": "7e3e1829f9d156d3788f080b6475f1e69e65b9e21308d33f062a144dd7402385"
+    },
+    {
+      "name": "carta-rei-de-paus.html",
+      "sha256": "1465be102b56ff14d02392b5e59d6842594c55b2f74b814d0c25b21192834ab6"
+    },
+    {
+      "name": "cartas-do-tarot.html",
+      "sha256": "0c7af1184e0b0897e23288b84ca115b2ad540fc8a78c92d4a6ed3541f9674985"
+    },
+    {
+      "name": "cartas-invertidas-no-tarot.html",
+      "sha256": "b57c5a51ee12206dc0a8ee17e44e11ebcc5bd545f13dce1f52ca350de7cbac15"
+    },
+    {
+      "name": "combinacoes-de-cartas-no-tarot.html",
+      "sha256": "a7d6abb446baddbe116a2ec4c0c91272f99c07e27fbeabd8272f4cb78c487053"
+    },
+    {
+      "name": "como-embaralhar-cartas-de-tarot.html",
+      "sha256": "0cbcaddef30deff6e2e973e08fab631966ceef151faa100246205c2221278664"
+    },
+    {
+      "name": "como-escolher-um-baralho-de-tarot.html",
+      "sha256": "09b1ad208ba49189f231af24fb6b37511d933e63177c2dd1ceb9733554f92be7"
+    },
+    {
+      "name": "como-fazer-perguntas-ao-tarot.html",
+      "sha256": "e8477428a471611a68f90d3b0004c2e1b08534721d6f60a93eb8cc075f7ce718"
+    },
+    {
+      "name": "como-limpar-consagrar-baralho-de-tarot.html",
+      "sha256": "8227da3c8e1c6e94a1681b970aff94f04e0c4aeeb69a2e6de2d03a2dcdf94008"
+    },
+    {
+      "name": "como-memorizar-as-cartas-do-tarot.html",
+      "sha256": "53cc7f0c8e4a5f97beacb53075da53f3cc624a58a4ef17dc7e19a806b7e7f99c"
+    },
+    {
+      "name": "consultas-de-tarot.html",
+      "sha256": "7718f5bea893a9aaa1c68c0892ea2964e54dacf2d2812979720be61c38061d6a"
+    },
+    {
+      "name": "consultas-tarot.html",
+      "sha256": "b318be60cb20ca79651e3b48df456b48cfc22cc1290b872f228719df3c5a4c32"
+    },
+    {
+      "name": "contact.html",
+      "sha256": "986f260e5459b992f211ec4f0e0ea189452b1c41e03557b9f5722350ee51f737"
+    },
+    {
+      "name": "contacto.html",
+      "sha256": "381a68aceccfc246effcd20676d77b16fb0e0d66d2515be5af2ca6e299c69e5c"
+    },
+    {
+      "name": "contato.html",
+      "sha256": "dda884a285a32f19e51dc4f7b6f2c6b84e1b049f8256cdd15b9c1f67ffd2616c"
+    },
+    {
+      "name": "convite.html",
+      "sha256": "bfc336bb89b2c92bc69eacb33760bc9c05b20263e89420a1d5bd28a661a7d04d"
+    },
+    {
+      "name": "cruz-celta-no-tarot.html",
+      "sha256": "cec1e9c50cef8d39059377309ed512f38610a2e5e5eb7ca850bbe20cc1842e1d"
+    },
+    {
+      "name": "de-frente-com-o-tarot.html",
+      "sha256": "6c1ace6be3614d80f70e86eb0e761db3e5355e50284c4322cb0ab16a607ac504"
+    },
+    {
+      "name": "de-frente-con-el-tarot.html",
+      "sha256": "eee95912173d7ac29b13434184093eb7d6e476a366beb1614556b27884bc28aa"
+    },
+    {
+      "name": "diario-de-tarot.html",
+      "sha256": "2e6e3adb1bab05f98288744e2beb0b1d71210cbf6aab322de137ab44ec7334a2"
+    },
+    {
+      "name": "en-00-o-louco.html",
+      "sha256": "f78380660c7b9983bac25b7c9cb0a179d13cde64693164cf1532fbdd14936155"
+    },
+    {
+      "name": "en-01-o-mago.html",
+      "sha256": "8941bb1b115db5632369a01a05753f261360a7f812e18e771428115a9f7a5b78"
+    },
+    {
+      "name": "en-02-a-sacerdotisa.html",
+      "sha256": "20c98ebd5bdb5080844a1132395ae243b0dba32b75921599a6d9313515105f2f"
+    },
+    {
+      "name": "en-03-a-imperatriz.html",
+      "sha256": "bf10303b3b9fc7e439b390c23d526b11e55113865e33c9f6b1fd641a7f8bc3d3"
+    },
+    {
+      "name": "en-04-o-imperador.html",
+      "sha256": "b6c6c3502288631fa2d5d497e071091ed26ca542d37268e9077173d155c42ea6"
+    },
+    {
+      "name": "en-05-o-hierofante.html",
+      "sha256": "b5c7b8da6f1e78c7faad8e20cef87ae6e0611cf5d2e648c4944abfda4d29a4ea"
+    },
+    {
+      "name": "en-06-os-enamorados.html",
+      "sha256": "d5470d72a7fcc15301f9af9dc71bce0c7ff8197ae71562c9fecf539dd67d3ca4"
+    },
+    {
+      "name": "en-07-o-carro.html",
+      "sha256": "b33e59dfed3d11b1d6e52e8a5e0e87b543d29c5b2cc7acc51aa9b5eef68572dd"
+    },
+    {
+      "name": "en-08-a-forca.html",
+      "sha256": "a521c777cd61ecf2454708a3cc30aadb0f86e490d87fdda029d7232c49910ac2"
+    },
+    {
+      "name": "en-09-o-eremita.html",
+      "sha256": "4a643c49f3e495a714bdd531ba8acdcd32e4afd921d9a6b0da7bef6689037380"
+    },
+    {
+      "name": "en-10-a-roda-da-fortuna.html",
+      "sha256": "70d8b11ff74d2c6491220bb5f9a12d531318d4608a43bacf434611b5dfdb9536"
+    },
+    {
+      "name": "en-11-a-justica.html",
+      "sha256": "ad2fc142438e577ae4931c2d474fe7d397387b781dec098ce852d88c3b5e2e7a"
+    },
+    {
+      "name": "en-12-o-pendurado.html",
+      "sha256": "cec7204f2125f0511d7ec8f8c7e2ab4324f919cd52c9293aa9dd7f587b4682bd"
+    },
+    {
+      "name": "en-13-a-morte.html",
+      "sha256": "67470b43765d2e9e2fcc0c0724317b1c13535c61405057a9ff53faa926c19be7"
+    },
+    {
+      "name": "en-14-a-temperanca.html",
+      "sha256": "edc163683a83cafcf39dbc356645d90adb2aa571e2ca0d33215a46555dd27675"
+    },
+    {
+      "name": "en-15-o-diabo.html",
+      "sha256": "4a38fc2d59b0cdb87823e39c2254ed2e449aa90410478878ae93b85a8babbb39"
+    },
+    {
+      "name": "en-16-a-torre.html",
+      "sha256": "247b2ec99f77b2bc22185ad822ff82156a164d12ceed878ee2240cf4c28cfbc6"
+    },
+    {
+      "name": "en-17-a-estrela.html",
+      "sha256": "7e34d6b45f96459655659b216b3bd6aff934ac9b26b6ec08ea268257ed4242ee"
+    },
+    {
+      "name": "en-18-a-lua.html",
+      "sha256": "2d3adcc1d47d30c91b284eabdb3877e84d544df078320a28c065dd43a6b2147d"
+    },
+    {
+      "name": "en-19-o-sol.html",
+      "sha256": "ea6920b78abc66b0e2822693571c43579d99555e94d7cef55d4c05edbd06bd1e"
+    },
+    {
+      "name": "en-20-o-julgamento.html",
+      "sha256": "6f25217b890b9ccee91ae10e4c68b6c97bc4a6d213f7f7ea1388ad98defb7a17"
+    },
+    {
+      "name": "en-21-o-mundo.html",
+      "sha256": "6debb46165582a1d6f8fe5c88c3cce59893f2e0eeff7eea9f8c21f476641e6ba"
+    },
+    {
+      "name": "en-22-as-de-copas.html",
+      "sha256": "3f2cf7f5c7f6c640809d7af6941110251dd0570b60f251c0200f8e1e4520bfab"
+    },
+    {
+      "name": "en-23-2-de-copas.html",
+      "sha256": "5b5298e838c2a5f97e9bfb4ed58e4c167cb1c43d636dfb6caf78b7ff49120278"
+    },
+    {
+      "name": "en-24-3-de-copas.html",
+      "sha256": "33a49e535e438778a190ddaf01075d466860d38ff72ae9a668adf07e97e08f7d"
+    },
+    {
+      "name": "en-25-4-de-copas.html",
+      "sha256": "0bb326a70d5b573de8aaba6b18f781bbe01ea2650530db507976c398799c32ea"
+    },
+    {
+      "name": "en-26-5-de-copas.html",
+      "sha256": "1d1e438ddfbd34994bb7c59b9fbca104645653606ab050fd7f0b699a8e08d79f"
+    },
+    {
+      "name": "en-27-6-de-copas.html",
+      "sha256": "7b2c9054fd1ca4b2b649bbecff57703bd99cfe02727efe9663f9dc2ad3920b17"
+    },
+    {
+      "name": "en-28-7-de-copas.html",
+      "sha256": "0c6ac33c5d869668d0a1577bb513953eb1677a77f6c9a09a3075db151f848f66"
+    },
+    {
+      "name": "en-29-8-de-copas.html",
+      "sha256": "871ad43bfc5f04a12202b882ca66b3c9b74753e6d45aa78805b3d8df0be4b439"
+    },
+    {
+      "name": "en-30-9-de-copas.html",
+      "sha256": "4b8e64ed4eeac6a2fa81248c503571ce55c64dab9ede64ed0f837d5fcec6bf9c"
+    },
+    {
+      "name": "en-31-10-de-copas.html",
+      "sha256": "5966c2e22f058ad7521c2b115c04d903851519bef2b6db808cab6f1fcbdf089b"
+    },
+    {
+      "name": "en-32-pajem-de-copas.html",
+      "sha256": "5220d7a625a9f089b5acd6fa87a85271d135d79c459516269e12f350f2821580"
+    },
+    {
+      "name": "en-33-cavaleiro-de-copas.html",
+      "sha256": "c69a6930cc4f7c6c78a7357aff7a8f0bf4cd61ca5803e6f0c0ccdb5ed068554d"
+    },
+    {
+      "name": "en-34-rainha-de-copas.html",
+      "sha256": "695d3db56bd32a9af1b222067d7363a9999cc37beafb79578622a240dd1095b7"
+    },
+    {
+      "name": "en-35-rei-de-copas.html",
+      "sha256": "5d9c7d1cf9d4079b85ff4874293af1f5c8286c151f9cfa88af40442be27de49b"
+    },
+    {
+      "name": "en-36-as-de-espadas.html",
+      "sha256": "3767933343165290f75b70542c62a4736f2ca75286b474af06abe1bcabdc8aab"
+    },
+    {
+      "name": "en-37-2-de-espadas.html",
+      "sha256": "1b0b457c0f0e50c26723eadd1968671db5319250c9b905ab861981184c630c6c"
+    },
+    {
+      "name": "en-38-3-de-espadas.html",
+      "sha256": "28bc49cbd49ad9bfb5ed4a3cc387a44c0e217c2cd159011f4f240b19d301819a"
+    },
+    {
+      "name": "en-39-4-de-espadas.html",
+      "sha256": "538ca5543800f40f2b7c651f071ec0ecb54c77c476eeb4864dbfc7c50d1e36b3"
+    },
+    {
+      "name": "en-40-5-de-espadas.html",
+      "sha256": "42014315a1f348ddd3177ef9ca0d641e9f392b8127a19d42753dd151928c8b2d"
+    },
+    {
+      "name": "en-41-6-de-espadas.html",
+      "sha256": "06980d173140605ab7f6a2707f64d28df314fd66739cef69900e77218091d8bf"
+    },
+    {
+      "name": "en-42-7-de-espadas.html",
+      "sha256": "106e09c382f4db4c1e97bfa4d5ef9efce487c23747ca125ec0fcd9ebbe8c4fa6"
+    },
+    {
+      "name": "en-43-8-de-espadas.html",
+      "sha256": "3c1faf390a786e0bf2ff40926bea0ae5949210c72a2d3166a2bd058fd9398f8d"
+    },
+    {
+      "name": "en-44-9-de-espadas.html",
+      "sha256": "35da803998b86ec87eb98862c6b55d7115ffa075ae49a3e1ce2e27a418ba40f5"
+    },
+    {
+      "name": "en-45-10-de-espadas.html",
+      "sha256": "b74108c64658ffb98b17896f3470ca4396ae670a3844779b0abcb66c803ce5b9"
+    },
+    {
+      "name": "en-46-pajem-de-espadas.html",
+      "sha256": "993c63fccaa3520bec6c43cdf8362ec930ed890553cdc9b437ed7872b3a3e5cb"
+    },
+    {
+      "name": "en-47-cavaleiro-de-espadas.html",
+      "sha256": "6faade6ef446d9f055ecd34cffb4091ccd71ca426e1372a8a7183aeef0dfcbb0"
+    },
+    {
+      "name": "en-48-rainha-de-espadas.html",
+      "sha256": "e576a88cd8f832f6382e46b7b82a40c3b139f04fd50a8a1e728e333fb0a86ab9"
+    },
+    {
+      "name": "en-49-rei-de-espadas.html",
+      "sha256": "a703c698e955b5415d4fe7a907a85285b73633e356d67c4e11b620ccc17a754a"
+    },
+    {
+      "name": "en-50-as-de-paus.html",
+      "sha256": "d46d2d175201cad4846b2626f1670ccec4ae97a78206bbfe8b46ee1a435de6b3"
+    },
+    {
+      "name": "en-51-2-de-paus.html",
+      "sha256": "0fd8525c86b4ae878a1f7827f51eb538e2ed1321a926eaae0f3981e6ace628cc"
+    },
+    {
+      "name": "en-52-3-de-paus.html",
+      "sha256": "3fd8b7cb5d64102ad9ed35e90678c7c8bee9c56d80b784ac5da6d05ba7f3af05"
+    },
+    {
+      "name": "en-53-4-de-paus.html",
+      "sha256": "e81202d7e7cf70ee20922db17ae03c22e442c89d2b25bb06702bb2f30340724d"
+    },
+    {
+      "name": "en-54-5-de-paus.html",
+      "sha256": "d9c823b0a9b0528c7a2809cb5b2058c4191571c05741ec3eeb620b4dae92daea"
+    },
+    {
+      "name": "en-55-6-de-paus.html",
+      "sha256": "c54cc5d6ac01b12a38d580b7de94a102174d098106d020d563723870bccb84b8"
+    },
+    {
+      "name": "en-56-7-de-paus.html",
+      "sha256": "896f068216f115ffb0e164fba076b1338388be31485f00929b8771bf45ae6d61"
+    },
+    {
+      "name": "en-57-8-de-paus.html",
+      "sha256": "c7cb49fb5334253f367a852baaac52a18ddd54ea6601f8b7a67131d3abdd0f06"
+    },
+    {
+      "name": "en-58-9-de-paus.html",
+      "sha256": "8a40ead6c6ccc5474e7470daf1ed177d4d96bd41abd1c33e3c62cd32ffcfad6f"
+    },
+    {
+      "name": "en-59-10-de-paus.html",
+      "sha256": "d504b4b3d22b808a4618494c1a803a7b6a6a6433731ab82758b609e9fdf3c99e"
+    },
+    {
+      "name": "en-60-pajem-de-paus.html",
+      "sha256": "b1df10889bed39d9177f95c91ac0931b0220447f90e822d85eb0526070c32c6a"
+    },
+    {
+      "name": "en-61-cavaleiro-de-paus.html",
+      "sha256": "f3f4b2ef5973fb5df3a3a4d53b9eba23106f5367e1d0fcb5ffc523a61bdc60f0"
+    },
+    {
+      "name": "en-62-rainha-de-paus.html",
+      "sha256": "eb2b6fc05ba0d0916b3dca51b82307d03c78d037fc68a23531c0725dba93f1d1"
+    },
+    {
+      "name": "en-63-rei-de-paus.html",
+      "sha256": "492f3ec18e69db1f9f62954eae661654d2bea05479ad0fef43aa81ab1533b9a4"
+    },
+    {
+      "name": "en-64-as-de-ouros.html",
+      "sha256": "19d2b4c8b2763c9e482bdb71573ba4ecc0cc281f0a8bc2a2e91a34d6d377a5ba"
+    },
+    {
+      "name": "en-65-2-de-ouros.html",
+      "sha256": "c0d803087ac632aec234aa9ffe8ccee2ca8cdb31db89c8d166df11c1961fcdbf"
+    },
+    {
+      "name": "en-66-3-de-ouros.html",
+      "sha256": "733684001f938f708feb73d9b9828cbf2d26e38bb16c7439872159fe17b7e953"
+    },
+    {
+      "name": "en-67-4-de-ouros.html",
+      "sha256": "c25e2642ad3109a84900231bec36b601ee93eedc341a90c12cc3fdc107bba5b1"
+    },
+    {
+      "name": "en-68-5-de-ouros.html",
+      "sha256": "936f233b357f7463c92f3f1b15bca4af2314dbe6bb8e40ab1343a3b3687c2d04"
+    },
+    {
+      "name": "en-69-6-de-ouros.html",
+      "sha256": "80c8ee2c962877347abe3be9266ed701a770a406588110a9c8bdb7f8d9bf9c98"
+    },
+    {
+      "name": "en-70-7-de-ouros.html",
+      "sha256": "8350c55621c2e87d714aef29a21a4abc2d837281c6b037afb46f07f318b600df"
+    },
+    {
+      "name": "en-71-8-de-ouros.html",
+      "sha256": "5a19d193cb40c3a37456e63eb83fe3485bd03d8b61b141136cd7ccb0096190ad"
+    },
+    {
+      "name": "en-72-9-de-ouros.html",
+      "sha256": "8feb16834289535db07e70cb0217545523a763ca8215f38d3de4678d2111676d"
+    },
+    {
+      "name": "en-73-10-de-ouros.html",
+      "sha256": "aaf79fb6273187e32f2bd192d80c41d946aeb08329460a70e1dd8648466fe39f"
+    },
+    {
+      "name": "en-74-pajem-de-ouros.html",
+      "sha256": "b4d9039f208a90334c091526f5271481c01557daae88fe490f0217a967144c02"
+    },
+    {
+      "name": "en-75-cavaleiro-de-ouros.html",
+      "sha256": "c7b0d71649c3b9caa59a48b3feadccfd6b987b17ad4b65ada87a6c05a169a9ed"
+    },
+    {
+      "name": "en-76-rainha-de-ouros.html",
+      "sha256": "316fef0f25d0ac6d7d9a27c1cf79526d7dba90f1b12b1bda475e976a342e6290"
+    },
+    {
+      "name": "en-77-rei-de-ouros.html",
+      "sha256": "09f49bb22d35a66ad77e49ab18f22964bb590e05202c6640b8e95589d19436a1"
+    },
+    {
+      "name": "english.html",
+      "sha256": "028b546a0d5ece439f5f79cbef29eaf11af975b81616e2fc68796be7766a09a4"
+    },
+    {
+      "name": "es-00-o-louco.html",
+      "sha256": "cc77d4abbbcd11c389f11b588226b7651453c174737f9e2c8c901a1756811958"
+    },
+    {
+      "name": "es-01-o-mago.html",
+      "sha256": "ad0927ba025b43013958d4034980d2a3332475d7b3a49434d93dab91cacee3b5"
+    },
+    {
+      "name": "es-02-a-sacerdotisa.html",
+      "sha256": "553d9c45948b103cdb5526318fd89e2a2b90fc61ddbb63a5a4b37361bbea13a4"
+    },
+    {
+      "name": "es-03-a-imperatriz.html",
+      "sha256": "c01edd3ef8b730c8fb8564a8301845ac6fb8bb7444d4e503f50f5552c9bc7c79"
+    },
+    {
+      "name": "es-04-o-imperador.html",
+      "sha256": "bb1a3439035e6bc6c8eaba5edf5c437c3f3ab4a93c01ea34971d1257c025c6e5"
+    },
+    {
+      "name": "es-05-o-hierofante.html",
+      "sha256": "4f59f83088cbcb37ef661745f182e5a3acb27dfb1668971b68ffacf82b7809b8"
+    },
+    {
+      "name": "es-06-os-enamorados.html",
+      "sha256": "2051ab55fcd433b6c5839c5ba5b4c42e791b101c70f163ad9d3dba86c3965b5d"
+    },
+    {
+      "name": "es-07-o-carro.html",
+      "sha256": "9d25d7bc50b2ddf022e834152419dfe027bffcd3a08d74af88c127d18d7ac2bf"
+    },
+    {
+      "name": "es-08-a-forca.html",
+      "sha256": "a858c1be22c8df072cb347c44f4b279541895441b8fe99b78a11f427b119283e"
+    },
+    {
+      "name": "es-09-o-eremita.html",
+      "sha256": "6a7faa77ef95267da93dc6d71ab596586f875f75d6e7d3e214d1d9390a355299"
+    },
+    {
+      "name": "es-10-a-roda-da-fortuna.html",
+      "sha256": "c15cc827e738ba0e5994edc436070a839378dd2e08d8194831f305df443136a3"
+    },
+    {
+      "name": "es-11-a-justica.html",
+      "sha256": "416f25d7a3c363a951d4dd4d1bffc1d6f7bcd00c91e11dd5bf30acf9d071f3e9"
+    },
+    {
+      "name": "es-12-o-pendurado.html",
+      "sha256": "ff3e22a53f79303db4bbfbc853ed01a1803374854badaaff7668787dd04b4aea"
+    },
+    {
+      "name": "es-13-a-morte.html",
+      "sha256": "f9dc76920ef8d0c9b6bb005005adaca1b42f0e35085c72303e468fa5da19e783"
+    },
+    {
+      "name": "es-14-a-temperanca.html",
+      "sha256": "eabe165418995e0459c6b659f09b6242386246844878cb27b1daf7fa4e5e957a"
+    },
+    {
+      "name": "es-15-o-diabo.html",
+      "sha256": "10b5f2a4c952305fbfb88c836222d6f6f9338bfc7b097f347fa1765067a679a6"
+    },
+    {
+      "name": "es-16-a-torre.html",
+      "sha256": "0685c9d87e817d26d711edfa5ae65a4d380dca649f76d9e81d34e6ce38c51f95"
+    },
+    {
+      "name": "es-17-a-estrela.html",
+      "sha256": "b66fe3cda3b31ad51f2937a8fc6c2c1c01910673ccb6060d6c9a11c2e103cc56"
+    },
+    {
+      "name": "es-18-a-lua.html",
+      "sha256": "2d2bbde7a30c70dddf0393afa4befa02c1f62426a67b72b184e9a9b9d26727dc"
+    },
+    {
+      "name": "es-19-o-sol.html",
+      "sha256": "642554c6b17c45065eccc018c4a260f97ba0f5ef0a3c5749381354ad651ea332"
+    },
+    {
+      "name": "es-20-o-julgamento.html",
+      "sha256": "072b2efaabfb7ca6dd27730fad888d517b65fdac5b65c491307c3dab237cc8eb"
+    },
+    {
+      "name": "es-21-o-mundo.html",
+      "sha256": "b497bf3e81b01bf6465034ab48e5149e4368bfc4f1ae708ace857ae744fb63f5"
+    },
+    {
+      "name": "es-22-as-de-copas.html",
+      "sha256": "f8edf7e149f696782e68469237c9f58b4425d21789468680d1e382d5867f80be"
+    },
+    {
+      "name": "es-23-2-de-copas.html",
+      "sha256": "63f0cec2c1ca377f557e707433fa4b44fbcf09b7a60cff1481121fe184b7fa9a"
+    },
+    {
+      "name": "es-24-3-de-copas.html",
+      "sha256": "933e7b30bc80ca39d2161f9ae3bd2ab8a3a56f0dd8ffe286910b5b615cd12bd6"
+    },
+    {
+      "name": "es-25-4-de-copas.html",
+      "sha256": "02128f5677dd0a703fa73dd060ff248b743fdb8dac2065489cd2397f2776d2f6"
+    },
+    {
+      "name": "es-26-5-de-copas.html",
+      "sha256": "0e8009d891a0dae6f3a9c57ee019771fd88b666011a6e3e5c3696345a04c3d70"
+    },
+    {
+      "name": "es-27-6-de-copas.html",
+      "sha256": "733fcaa3bc4decea384d1b1edf6ca09d8cfe675311d4239f4159b8e65cbcd982"
+    },
+    {
+      "name": "es-28-7-de-copas.html",
+      "sha256": "f104cf687cd892e53a9fda22b4ecae49bb7729ea39920a07e16f3509dd9c4c0a"
+    },
+    {
+      "name": "es-29-8-de-copas.html",
+      "sha256": "5e9b625219e92c520603a9fe3aa864ba8cc977a64513dfefb3f65125313fedac"
+    },
+    {
+      "name": "es-30-9-de-copas.html",
+      "sha256": "ece1203584b99da7c26dcc7980b261849e493da51adefa3abce3e05c02a0e513"
+    },
+    {
+      "name": "es-31-10-de-copas.html",
+      "sha256": "ba3491a8b235b345a52af45a94563313ca774e3606782478a612cc65b8c12099"
+    },
+    {
+      "name": "es-32-pajem-de-copas.html",
+      "sha256": "a241babc6ecb434f4ad3ce9078d6f6d07287d6b80088cbaf19773cd51f57982a"
+    },
+    {
+      "name": "es-33-cavaleiro-de-copas.html",
+      "sha256": "74943a1b85f3cbed43b3923e85c3e92ac0e82463df2376d2aac9375996b04e0c"
+    },
+    {
+      "name": "es-34-rainha-de-copas.html",
+      "sha256": "33939b580e6973b62a70aedf2950bf7bf00c10e6aa5d4b53ec1c4ef342470521"
+    },
+    {
+      "name": "es-35-rei-de-copas.html",
+      "sha256": "0a58efb4199b112432332672c97fcbab601e7394c7d06faf7762cf1d1507e1ef"
+    },
+    {
+      "name": "es-36-as-de-espadas.html",
+      "sha256": "4836fce439dd22f8e26eba94d225bc13780586eb1d071adc9a1d47af69f11982"
+    },
+    {
+      "name": "es-37-2-de-espadas.html",
+      "sha256": "e1d844fb2d6a7849d986bc74705033cd608b1a6773a1b4de765fbd4f0e74310d"
+    },
+    {
+      "name": "es-38-3-de-espadas.html",
+      "sha256": "a37b3b3eb4077f3fd333c3d990cbf3a999056f8f69711ad32bd4ca9757013ae4"
+    },
+    {
+      "name": "es-39-4-de-espadas.html",
+      "sha256": "da67d852f30d4c6af781a8c5caf2401a8e9694521568c90cae0bfff7ba9aa97b"
+    },
+    {
+      "name": "es-40-5-de-espadas.html",
+      "sha256": "d260d1bf326e09a185dcffde76383933619366b7ac235ff64149651a5ec5243a"
+    },
+    {
+      "name": "es-41-6-de-espadas.html",
+      "sha256": "ff92f2cce51bb5662502a44ddb4fbe8ea896c3f6e56f2c99cb71b607240d3dc9"
+    },
+    {
+      "name": "es-42-7-de-espadas.html",
+      "sha256": "532c61da59d3fabd684366ac64e9870e893f54b3104bf33547f542b4894448d9"
+    },
+    {
+      "name": "es-43-8-de-espadas.html",
+      "sha256": "7e7f33d35d2598b9389f40d6a4a89fed52b7b6bed11031186be237c774cf7a47"
+    },
+    {
+      "name": "es-44-9-de-espadas.html",
+      "sha256": "4417bd04120555d00aad4e78ae7b14bd9dc54f2c42a854a1a7c909269a3d95ef"
+    },
+    {
+      "name": "es-45-10-de-espadas.html",
+      "sha256": "ca9d9abc59ad907938a2f710d006046f88afd881e2fcd62ebc3962c67c7f88db"
+    },
+    {
+      "name": "es-46-pajem-de-espadas.html",
+      "sha256": "8281c7db4e54fa599f5c7f5ea2d8d9308aba2ff59f0f9843c10dabeafa21a3d8"
+    },
+    {
+      "name": "es-47-cavaleiro-de-espadas.html",
+      "sha256": "2f49290b1783b536c52d2507a84c76d5272bee893ec85260cf195db12bcfba6a"
+    },
+    {
+      "name": "es-48-rainha-de-espadas.html",
+      "sha256": "dca238ec2b26383e6e068c2a39ac0542333d4ff2dde442d09c9b0b23320fa602"
+    },
+    {
+      "name": "es-49-rei-de-espadas.html",
+      "sha256": "0c1eeb8096384aee5681c18d1a275e17fd48f76337fb2e913083be681a84e53c"
+    },
+    {
+      "name": "es-50-as-de-paus.html",
+      "sha256": "29e0aa5d89f3d924584a7a31cbeff43a6adec3b1e8474bbcd3f1434cd7c8c958"
+    },
+    {
+      "name": "es-51-2-de-paus.html",
+      "sha256": "1885b307a24a60e41eeab4a8d44853699134ac99c4b1afb4fd6138c3c286b439"
+    },
+    {
+      "name": "es-52-3-de-paus.html",
+      "sha256": "de923d976c7a60b9e5172a4ad55f2631a5d831b496bf15497e64ae7cc211634a"
+    },
+    {
+      "name": "es-53-4-de-paus.html",
+      "sha256": "e9823dc558654d2b64ee58458fa25eae2f8a4613cb04efdbfda18ab961dce8d0"
+    },
+    {
+      "name": "es-54-5-de-paus.html",
+      "sha256": "ebca803cd61e296d7b57387502e2633a3554641a31853b8fba77a4322a473e57"
+    },
+    {
+      "name": "es-55-6-de-paus.html",
+      "sha256": "57f908c193a7ac9b10c0d08c54cb4e075dc0714b08a97b45a62cfd94d6d85c10"
+    },
+    {
+      "name": "es-56-7-de-paus.html",
+      "sha256": "5e3fb9688917a094e6f1064ee300b0d13cd7903ca580bb3603af232fa826d91a"
+    },
+    {
+      "name": "es-57-8-de-paus.html",
+      "sha256": "57959f98f29ce514b8fe149c8af2be8b57bc714910b9429cc86b91152065e6f9"
+    },
+    {
+      "name": "es-58-9-de-paus.html",
+      "sha256": "ffcba87edd80a83016a145b0503247d94866a98dac691489fd1c6ddf36cb7cb9"
+    },
+    {
+      "name": "es-59-10-de-paus.html",
+      "sha256": "8789cca3f59baa266915246e7e4649f94393628f909f734366977cc4a6108b32"
+    },
+    {
+      "name": "es-60-pajem-de-paus.html",
+      "sha256": "d3e6f0b4e69643b2182e1573f0ebceeff86fb3a12b3470bf2d75c48b7976a280"
+    },
+    {
+      "name": "es-61-cavaleiro-de-paus.html",
+      "sha256": "5d3e41bc58c45f1f508e72f752afc88416cdbb7589a083be2aaa40185935b17d"
+    },
+    {
+      "name": "es-62-rainha-de-paus.html",
+      "sha256": "835738bfd81e1716df3ac2ee8cac22e36730bb5940bb37b7ab5bbebe97835cfc"
+    },
+    {
+      "name": "es-63-rei-de-paus.html",
+      "sha256": "5d69bc753b9745f14016dc2db790cd714e5520c3686282ea5b7db893496996e7"
+    },
+    {
+      "name": "es-64-as-de-ouros.html",
+      "sha256": "8e5e90c1ae13ad57938acb21f670cca7351c3ac2e2bfbf734f0da469cccbe3bc"
+    },
+    {
+      "name": "es-65-2-de-ouros.html",
+      "sha256": "71978a2389258dbceb61cd18d72ab162be8f5c596628acea2a76fadf91f1f69b"
+    },
+    {
+      "name": "es-66-3-de-ouros.html",
+      "sha256": "44f803f43c2016272340440f24c246be65a49cd614de8ead99221bc4b2823b6c"
+    },
+    {
+      "name": "es-67-4-de-ouros.html",
+      "sha256": "62e909fff1550abac6ce37e24c7739a57376f599d2f23d0b378d2074bcce9460"
+    },
+    {
+      "name": "es-68-5-de-ouros.html",
+      "sha256": "0be47cb649aa7398b4efb7be750b19c9b2edb7984d410fe4fdcf548f6b6c1364"
+    },
+    {
+      "name": "es-69-6-de-ouros.html",
+      "sha256": "4fbfb0bd617f17993abcd51d85a0ca773ccf27c3e31bf94c4eb7560c5af19f47"
+    },
+    {
+      "name": "es-70-7-de-ouros.html",
+      "sha256": "43d7c85df1cbebd91776eb3c725ceddce5793ebf3e1a6ea8e3bdd326774d4c08"
+    },
+    {
+      "name": "es-71-8-de-ouros.html",
+      "sha256": "966b24417fd023305ea05263e1cffbae63caa60767709b2b03a60a5c9d282d88"
+    },
+    {
+      "name": "es-72-9-de-ouros.html",
+      "sha256": "d2fcd39658670af0391ebb56d865253c6793023e7c5454f56fa0f0dba454358f"
+    },
+    {
+      "name": "es-73-10-de-ouros.html",
+      "sha256": "870097d2341d47146089dad57c5e125aa71eb6714d184289a671479aa4803cc3"
+    },
+    {
+      "name": "es-74-pajem-de-ouros.html",
+      "sha256": "c8ef456070da4c01a8412ea28c58b605d23270c4c49e01bfdf218979496454e1"
+    },
+    {
+      "name": "es-75-cavaleiro-de-ouros.html",
+      "sha256": "1965b4d0e6d7ca1f6b7d28c952c51f75c3579971c5e37228bd0439dffcc1fe29"
+    },
+    {
+      "name": "es-76-rainha-de-ouros.html",
+      "sha256": "ad8097bc7b80b0f8a4ba0bb495eb46cae23af73e45e61baa5cd8b98379ef1760"
+    },
+    {
+      "name": "es-77-rei-de-ouros.html",
+      "sha256": "49ab75e3ca62339f996549b9ae2e03d98f140d8782c382ca1a39b7c49dcb342b"
+    },
+    {
+      "name": "escola-do-tarot.html",
+      "sha256": "dafac91577dd94b6aee44bd83d3b85726592f3fe40e1c975c91950845fed4453"
+    },
+    {
+      "name": "escuela-tarot.html",
+      "sha256": "2817767008d96dfa4dd5b3dd7bbaebc18cc42816a7009f3d12fa1f1e6e3cbf76"
+    },
+    {
+      "name": "espanol.html",
+      "sha256": "0cbf42c066b49caadf928a968c56ba63d5c3e5f7c6ce4f884d65c0ffd738e45f"
+    },
+    {
+      "name": "etica-e-responsabilidade.html",
+      "sha256": "faeba897e2daf35004b750b94abcb012342258ef673656b866987589209755d6"
+    },
+    {
+      "name": "etica-tarot.html",
+      "sha256": "284326f1cb2e86b9ffe9f3abfc90c54e2d49484fdf60173360cbd9fb308cd592"
+    },
+    {
+      "name": "face-to-face-with-tarot.html",
+      "sha256": "55cf3781461e2eff3d14c4b3d0e5d675ca18c57fd4d89633ed93335763dd9a34"
+    },
+    {
+      "name": "figuras-da-corte-no-tarot.html",
+      "sha256": "894e64b1fd73f4c27b3cc01e1480b9db0927aaa1f0f0b47f5c0b8d8754234c28"
+    },
+    {
+      "name": "fontes-e-referencias.html",
+      "sha256": "236e85f3422b4670a2bc86afa456f219f0e7054875b163cc418ea884bfe13afe"
+    },
+    {
+      "name": "free-tarot-reading.html",
+      "sha256": "d446461bcbf578b463f9ddeb2e6ede160c57361ed5715e26b76631f7c0e4ab6f"
+    },
+    {
+      "name": "glossario-do-tarot.html",
+      "sha256": "e7ad1a4f6ad831c7bbc56f713cff438a6da1f3eb5823a3382648bf98c9196368"
+    },
+    {
+      "name": "guias-para-comecar.html",
+      "sha256": "1b3be9cd1a9f6b7107a51f65e6c183a7ac83b0ede38676c28f259b48a36ad71d"
+    },
+    {
+      "name": "historia-do-tarot.html",
+      "sha256": "1d3a1f18db23f64886866329fc17c53aceeafc0e39d9bed5f7fb4edbbe7e70d5"
+    },
+    {
+      "name": "instalar-aplicacion.html",
+      "sha256": "ecdd444747bcb76b878d69909fc8d094f67bef301b4dac66a00a783fe3b50459"
+    },
+    {
+      "name": "instalar-app.html",
+      "sha256": "b165862b05f6cbea8148d291f7fa49f1e9d9a94b922d6a5e918fa2e0b656b1ee"
+    },
+    {
+      "name": "install-app.html",
+      "sha256": "2bdca4808dad5d83909d8f83ce7102c027b6ff0382af615eed8fa5bff95637bc"
+    },
+    {
+      "name": "loja-mistica.html",
+      "sha256": "c0055eb71f9fae5513484e2fa9945cd24efc9298031909e6d86a03bf22d24cb8"
+    },
+    {
+      "name": "mandala-astrologica-no-tarot.html",
+      "sha256": "e42e4d16edf9e39e0a803849b3207144d0616eff66c6089b5555563b4cb8d0d0"
+    },
+    {
+      "name": "mapa-do-tarot.html",
+      "sha256": "3ddf170d0528f790e3210c06b34b11ae600df081212d680dc35321eed1328453"
+    },
+    {
+      "name": "mesa-personalizada-no-tarot.html",
+      "sha256": "0ee9b70f9ce4d8b73bef00eefe55a3e76c06c49b94ae7e45b72fb9c3d7d6a383"
+    },
+    {
+      "name": "mesa-real-no-tarot.html",
+      "sha256": "1ce9f9fa087bcba068dd43f6c42c5cd26efd7547f92ca766b2547682d5aaa2de"
+    },
+    {
+      "name": "metodologia-do-tarot.html",
+      "sha256": "df1cf54fe84fe15dd406df67e1789187e15cabb07e7e6e0727dc4c558e26cf30"
+    },
+    {
+      "name": "music.html",
+      "sha256": "19fde92e23b9f700476b3b2352e5dec0acb794ac5dc12ecb81e2267d245ced58"
+    },
+    {
+      "name": "musica-tarot.html",
+      "sha256": "e59ec038f244a1eb07c131a755f6266827eb48fef9aee112117315e24ab5908a"
+    },
+    {
+      "name": "musica.html",
+      "sha256": "5c489ca95067172d5af52c166b50cae1fada858601a0c99769db26739a215b48"
+    },
+    {
+      "name": "mystic-store.html",
+      "sha256": "6bd51cb91855c7542da60613e6634fd86fa5248385c7b2800b5912d0d022960a"
+    },
+    {
+      "name": "naipe-de-copas.html",
+      "sha256": "d1d7800ec28cd9c1043277ffeff9fa61a7fc4e6ecff570c9dc957df33839204c"
+    },
+    {
+      "name": "naipe-de-espadas.html",
+      "sha256": "787b8493599761ed89779a3c04967c1cde261ecfb7cad450fc3902421924a41d"
+    },
+    {
+      "name": "naipe-de-ouros.html",
+      "sha256": "2676eefd17255d9a5390695b5a9c58d91c219045ac4a9fb02f3112164f547cb7"
+    },
+    {
+      "name": "naipe-de-paus.html",
+      "sha256": "edf5278ad36b3f2ec959104ca0c2271d09a6a5d60ff90f78a26ba581859014ed"
+    },
+    {
+      "name": "numerologia-no-tarot.html",
+      "sha256": "1ffb42cfe8e06a3c7706646750655fa27bccd04fd2e3e44cced2a8acc429c728"
+    },
+    {
+      "name": "offline-en.html",
+      "sha256": "0a3c2a189751d502bf8f39ca50d60f9ab79593dc5c8a9b2235bda88909216dc2"
+    },
+    {
+      "name": "offline-es.html",
+      "sha256": "957227b032c24269e4f323f30f227e2ffcbeb27e1a0cabf0a6919428764da264"
+    },
+    {
+      "name": "offline.html",
+      "sha256": "02f208a3ae639d2aed7f605e96f60c61ec0e94962a804713d695160f7c958537"
+    },
+    {
+      "name": "parcerias.html",
+      "sha256": "871c45ae0f48a38147e5c1b537d2b5151cc4e7992e3985d47e57131b106da5e6"
+    },
+    {
+      "name": "plano-de-estudo-do-tarot-em-30-dias.html",
+      "sha256": "aa7bec5519a28439891edd1cf55e871e1f58e41c0a9cd7084f328b7436424a09"
+    },
+    {
+      "name": "politica-editorial.html",
+      "sha256": "a8fb1da921ecfce384ba81ea6e213c958ea76f221895b395b7fcec09d45020cb"
+    },
+    {
+      "name": "privacidade-e-dados.html",
+      "sha256": "db4235aec8da5e0436c2895af79fb420cd23c826db541a0c1764fae9499fb4ad"
+    },
+    {
+      "name": "significados-cartas-tarot.html",
+      "sha256": "b2d1ddbd06af8547b9da5eabc4ca2b4216388d8f5b3736d5f8e2598ee5626315"
+    },
+    {
+      "name": "simbolos-do-tarot.html",
+      "sha256": "90ecd87a8b08107e555a926e79740d52e409db1c9020e4599c40c425a495c45c"
+    },
+    {
+      "name": "sobre-a-divina-bruxa.html",
+      "sha256": "69bfc98ff5ba4e86da581d4e5381f32f6c1283099c7bf58b52b0a880d3ceb4b1"
+    },
+    {
+      "name": "tarot-card-meanings.html",
+      "sha256": "fbd960abc0c3cc527b6eb575c9bc51cd3c6235e062784199daf088dfc355300b"
+    },
+    {
+      "name": "tarot-consultations.html",
+      "sha256": "4e6eba9c67632cf10f806c92aff25bcf265a6034becef1b3b17c066b19dc9479"
+    },
+    {
+      "name": "tarot-do-amor.html",
+      "sha256": "aa1a2bd9e73c48ae14c7f7841017e4d363f221a42dd418a5af693a2550ce93c2"
+    },
+    {
+      "name": "tarot-espiritual.html",
+      "sha256": "a59272dcc0a17dc3e4ea975f851272a081bad09b4859c407fb7575fcfd2099ed"
+    },
+    {
+      "name": "tarot-ethics.html",
+      "sha256": "cbf57571a52cc2a22127b28fa8d16383f602af188f0aa9b774fa9dedde7313d3"
+    },
+    {
+      "name": "tarot-libre.html",
+      "sha256": "bc1ec6822840d8b9b1eef40c1119d7196408800dff22681ae928025d8d55a56c"
+    },
+    {
+      "name": "tarot-livre.html",
+      "sha256": "cebd690c1b6ebc2542771e3b620c2f2e1ec10983bcfe419ac24d6676101cd197"
+    },
+    {
+      "name": "tarot-para-dinheiro.html",
+      "sha256": "be9fb877f1066380a625d2014f1b8ad220741855069c87d8b95a2d0de107910d"
+    },
+    {
+      "name": "tarot-para-iniciantes.html",
+      "sha256": "53c286194e87379ffe446c0e14056eb8cf6703eb49758ace30fbc3d5aa3b3600"
+    },
+    {
+      "name": "tarot-para-trabalho.html",
+      "sha256": "bdb559168b91bddf33d7f44a3e6e1683318fbdb377e891fe0bcc0d102c1e0994"
+    },
+    {
+      "name": "tarot-school.html",
+      "sha256": "bc072c2a72090cfac6ce8a7e48c94171a9568134ac7bc76a4aa12f2a0d2af46e"
+    },
+    {
+      "name": "tarot-spreads.html",
+      "sha256": "b383c02db92adcb8a65b940cd097242653b72c1890a6ee22d2b400e9c97b6434"
+    },
+    {
+      "name": "termos-de-uso.html",
+      "sha256": "0aea97191df2ce0e6c651aae4bfeb4802ad614da7bbcd38f542b73342dcc657b"
+    },
+    {
+      "name": "tienda-mistica.html",
+      "sha256": "8ff5ae2c86fb4dad76b8d69db7b4db4987e9b46357e8bdd6ed6cadddec5711e7"
+    },
+    {
+      "name": "tipos-de-tarot.html",
+      "sha256": "1a838eb4b2f548735c1fd490389fbe597688b58dbecf739bdad59183eefebfb4"
+    },
+    {
+      "name": "tiradas-tarot.html",
+      "sha256": "5a182340179c06b6208461bee5d7dfc4ed62e451cfc5797e69b244a31b3278a9"
+    },
+    {
+      "name": "tiragem-caminho-em-cinco.html",
+      "sha256": "a928b559f68c25eebd07434ac4627f9d70d70194db7703f8c4dcfa85a4a403c7"
+    },
+    {
+      "name": "tiragem-de-tres-cartas.html",
+      "sha256": "7fb6c7dfc6ccf838e0432e9aae9fa616ee9bcdacc2db5186c536afeb1b5b3c89"
+    },
+    {
+      "name": "tiragem-de-uma-carta.html",
+      "sha256": "3aca1e76ab91d1d8840c5715bf2dd3d2cbc2b25be1de0cab84a8885bd49373a7"
+    },
+    {
+      "name": "tiragem-dois-caminhos.html",
+      "sha256": "6595192eaba75f808b9d47e4741a366933e1edfbd27e332810679a072eb97a87"
+    },
+    {
+      "name": "tiragens-de-tarot.html",
+      "sha256": "e6e51c553fe4759170bacd408052947edc6b7dd0800b736e69d2007452b919a7"
+    }
+  ],
+  "base": "6d7629d310cb28e3753c484d3cb6695749773215",
+  "date": "2026-11-29",
+  "narrativeComparisons": 175,
+  "results": [
+    {
+      "case": "dia:00-o-louco",
+      "unchanged": true,
+      "sha256": "230a9f3e50a640b3158f49f0f82edcc286fb54098a18b8d56f3810d669ef528e"
+    },
+    {
+      "case": "biblioteca:00-o-louco",
+      "unchanged": true,
+      "sha256": "de99ba4ce1aea37b7b82155b583977ac11ca5c02c444c68107bb946800e92d60"
+    },
+    {
+      "case": "dia:01-o-mago",
+      "unchanged": true,
+      "sha256": "c690a5baa6481e7eb3633d418555365ced17e16e10741482dc5a866a9bc3d14b"
+    },
+    {
+      "case": "biblioteca:01-o-mago",
+      "unchanged": true,
+      "sha256": "0f8498b37937a4dde4d2c4f5be2102ecc516aca317eefcaddaee0a93b203e3f8"
+    },
+    {
+      "case": "dia:02-a-sacerdotisa",
+      "unchanged": true,
+      "sha256": "d9c251138de78de7039b132eb44007370ba6362c5a0e2bfececee99a94795e42"
+    },
+    {
+      "case": "biblioteca:02-a-sacerdotisa",
+      "unchanged": true,
+      "sha256": "ffec97179264b8d6b9383aca3e6c4295378791988322d95a8cc9021055b10175"
+    },
+    {
+      "case": "dia:03-a-imperatriz",
+      "unchanged": true,
+      "sha256": "9a71415a235e128aab6d6c160463ce6cafc551b5aa4a4f0ea6b8d5cc5321ee42"
+    },
+    {
+      "case": "biblioteca:03-a-imperatriz",
+      "unchanged": true,
+      "sha256": "43ee9a8e3abce14e7c2b5466657bc0045770875437866e3b8f765e737b9fb45c"
+    },
+    {
+      "case": "dia:04-o-imperador",
+      "unchanged": true,
+      "sha256": "875548c57b19d07a819c6d1e8e3ce731dd8bb7564d025f5d02d473daa7c9e2c5"
+    },
+    {
+      "case": "biblioteca:04-o-imperador",
+      "unchanged": true,
+      "sha256": "0cc36aac4efc41299986313ef58929596daf6b2e1fd775cae80d3d093183e154"
+    },
+    {
+      "case": "dia:05-o-hierofante",
+      "unchanged": true,
+      "sha256": "e0a4f8d4c95853fac5919a2db2973da167ea4c7d44111ec0f56b7834ec18ee8e"
+    },
+    {
+      "case": "biblioteca:05-o-hierofante",
+      "unchanged": true,
+      "sha256": "a28f8be5f08ef4a985df6e4fffc1027db4b053e181c1f5ec3bbbb75e349afbbe"
+    },
+    {
+      "case": "dia:06-os-enamorados",
+      "unchanged": true,
+      "sha256": "d497082242c94cc7cd52ec6fde2fe774134bba93e7ad891b7817f037716dd9f7"
+    },
+    {
+      "case": "biblioteca:06-os-enamorados",
+      "unchanged": true,
+      "sha256": "147e919c51383308a3354cd623caafb8ab7909645283530bc0cac2a508c91a8a"
+    },
+    {
+      "case": "dia:07-o-carro",
+      "unchanged": true,
+      "sha256": "db0d3f4916e2bdfdc63d036401d44051dc8788d95a3ab02ae08716e6adec0554"
+    },
+    {
+      "case": "biblioteca:07-o-carro",
+      "unchanged": true,
+      "sha256": "128275f898c2f29af9ecfc4c84ddbbcfa20c3290f1e3dc65e8dcdd75640e35ea"
+    },
+    {
+      "case": "dia:08-a-forca",
+      "unchanged": true,
+      "sha256": "0c4ae9391090626b58460f2e6a4e45869f427a26d750ce89961297e7780c8d09"
+    },
+    {
+      "case": "biblioteca:08-a-forca",
+      "unchanged": true,
+      "sha256": "34dae1340078c5a7e4bfffe30d7e8799e82680147a2ef3da581baf1cbd45d397"
+    },
+    {
+      "case": "dia:09-o-eremita",
+      "unchanged": true,
+      "sha256": "9fdef1c11de52c485f58b3770ac5e173af20855b9707df5ce7e72de8c31b02ad"
+    },
+    {
+      "case": "biblioteca:09-o-eremita",
+      "unchanged": true,
+      "sha256": "c7db73b897d89e729170f6840d34b6229687ca44ad11136589938440a0ec43d7"
+    },
+    {
+      "case": "dia:10-a-roda-da-fortuna",
+      "unchanged": true,
+      "sha256": "2c313c601ffdb898573a3fd20c5b11e25f35ec2a92d45b203acc71443dda236b"
+    },
+    {
+      "case": "biblioteca:10-a-roda-da-fortuna",
+      "unchanged": true,
+      "sha256": "b922a455a0af2f61ee1eec8bd2604dd11af3b0ab57c4b497f5a710cb3447088a"
+    },
+    {
+      "case": "dia:11-a-justica",
+      "unchanged": true,
+      "sha256": "935eab214d1af8908d4cb0519754393f783010846d956ed1c1ccdef3e850c50b"
+    },
+    {
+      "case": "biblioteca:11-a-justica",
+      "unchanged": true,
+      "sha256": "3948c32c2c8d30566c6daec0c90e6e663fb6c6adae6f33d9898ff55a9986f76e"
+    },
+    {
+      "case": "dia:12-o-pendurado",
+      "unchanged": true,
+      "sha256": "32de290f79d1a8e51d912d036184371c64b24a6fdb10a043d1c8b861d8b735c6"
+    },
+    {
+      "case": "biblioteca:12-o-pendurado",
+      "unchanged": true,
+      "sha256": "590b5b02b1b93bac8c9fc2d7d3b3968ad9b0e369fb8b4e4f7571d2aed8e441f2"
+    },
+    {
+      "case": "dia:13-a-morte",
+      "unchanged": true,
+      "sha256": "97c00f6716b566f75e37e8a12508d2a18d18ab3778658d91dd1284fe5526019c"
+    },
+    {
+      "case": "biblioteca:13-a-morte",
+      "unchanged": true,
+      "sha256": "de2ff6ad61c0d53a2e697d1cdd85eda26668e85106b4f08a400ffe9eb6eaf5f2"
+    },
+    {
+      "case": "dia:14-a-temperanca",
+      "unchanged": true,
+      "sha256": "32bbb19a07abd9803c35882f52ebd3b4ea68597c25d3bc4d8cee307d9e3e9ad2"
+    },
+    {
+      "case": "biblioteca:14-a-temperanca",
+      "unchanged": true,
+      "sha256": "93a32b76d89b53ead38599a29ef25532186a08bed4d3655f8dae4e277c9e5ed9"
+    },
+    {
+      "case": "dia:15-o-diabo",
+      "unchanged": true,
+      "sha256": "6458afeb544c0a0bf2a31e3494ea4f93e954111cf1f691e117dd1573ca42ecee"
+    },
+    {
+      "case": "biblioteca:15-o-diabo",
+      "unchanged": true,
+      "sha256": "744eec4e047e05467350b65004d9682cf6cb3566c0489cf02fe7abaadc55e56c"
+    },
+    {
+      "case": "dia:16-a-torre",
+      "unchanged": true,
+      "sha256": "6596aaece4c166f2e30402081356f51f181e8265f19e15de03e14786ec38ac30"
+    },
+    {
+      "case": "biblioteca:16-a-torre",
+      "unchanged": true,
+      "sha256": "1d295e391b57ab01b0c1be58e69ba24eb102c31cfe177d9bb3e07c20a40648cb"
+    },
+    {
+      "case": "dia:17-a-estrela",
+      "unchanged": true,
+      "sha256": "b5f54d8e4128cc51e97d15e60a85ab0dbd12488ddd272f1add633da9eadfd05a"
+    },
+    {
+      "case": "biblioteca:17-a-estrela",
+      "unchanged": true,
+      "sha256": "96b08aa39b968246d3f210d88fc0d6bbe309da8d42cfbb143ef42aeb92396fe0"
+    },
+    {
+      "case": "dia:18-a-lua",
+      "unchanged": true,
+      "sha256": "1e97799c94d0785fcf0037ffe283ab3b6b99960b2019c3520dee5460487e1624"
+    },
+    {
+      "case": "biblioteca:18-a-lua",
+      "unchanged": true,
+      "sha256": "959073835e055d83eb0789b00ec4ccf15a42acc35e2c14cd2f9358c1357ff705"
+    },
+    {
+      "case": "dia:19-o-sol",
+      "unchanged": true,
+      "sha256": "6e0b01a381d2f401e3c3c0746650264a9b7f98985b5f460c1828aa800cbd4b88"
+    },
+    {
+      "case": "biblioteca:19-o-sol",
+      "unchanged": true,
+      "sha256": "9db94ded4fd068d172d3ba917ac9b96cc8d76ecd8605e0688b76a25b3d14c9a6"
+    },
+    {
+      "case": "dia:20-o-julgamento",
+      "unchanged": true,
+      "sha256": "d95d6a775022069d66a5c217f3b70469cc0443ab9d4cd25a355b23d86a52abbc"
+    },
+    {
+      "case": "biblioteca:20-o-julgamento",
+      "unchanged": true,
+      "sha256": "33305c877abc8ddd9feb1425ac2a42e145d95a3c75ec8ba86c8c80e1e5a382a1"
+    },
+    {
+      "case": "dia:21-o-mundo",
+      "unchanged": true,
+      "sha256": "2142b1d7ab77d76c8d8f0e0d3fa6551c7538bdddfeac1413d5baf4257e38739b"
+    },
+    {
+      "case": "biblioteca:21-o-mundo",
+      "unchanged": true,
+      "sha256": "92c4dfc0e969a7bfa6c15eab55795da78d7630de35e16e961953b321596fa4e8"
+    },
+    {
+      "case": "dia:22-as-de-copas",
+      "unchanged": true,
+      "sha256": "2e2d03127f06667402cbad1fb6b5b73742eb08c238c4f8a7fbe0ac2d8bc4bac0"
+    },
+    {
+      "case": "biblioteca:22-as-de-copas",
+      "unchanged": true,
+      "sha256": "57ad376df3d76641bb5fc94e778d8ea2902023cb0bb3b2665bb18f5d521cf2b1"
+    },
+    {
+      "case": "dia:23-2-de-copas",
+      "unchanged": true,
+      "sha256": "e77e814f226acb01229316accbb87340cb0cb4a70f37a5b3c0d9ca954b10fca1"
+    },
+    {
+      "case": "biblioteca:23-2-de-copas",
+      "unchanged": true,
+      "sha256": "d05e05efa00781362b7d01c12c32cfae97eac9899fdf40f9e64b6133520c0d65"
+    },
+    {
+      "case": "dia:24-3-de-copas",
+      "unchanged": true,
+      "sha256": "99e148d71d2a94f7df9e20b4923b22507bb7114fb2b501d626163a24d58ada96"
+    },
+    {
+      "case": "biblioteca:24-3-de-copas",
+      "unchanged": true,
+      "sha256": "969e4a1182e4cc2843c1e1df5b2c031f16b6d0e04ebe1aeb2e849879c75d5b18"
+    },
+    {
+      "case": "dia:25-4-de-copas",
+      "unchanged": true,
+      "sha256": "fe7ee712ec7c905c6b1f9b9c7332ff6ec6d4d0e508e430acedf7760047c1b476"
+    },
+    {
+      "case": "biblioteca:25-4-de-copas",
+      "unchanged": true,
+      "sha256": "009e9d7178d329dfaae9a9d84e8e442a336e63e519bd3139aaf8908beb35a1e8"
+    },
+    {
+      "case": "dia:26-5-de-copas",
+      "unchanged": true,
+      "sha256": "88e9e0431ad767c6bf4ba5f59bbb3c933aa51db63851c572739f5dc6d94c9eb5"
+    },
+    {
+      "case": "biblioteca:26-5-de-copas",
+      "unchanged": true,
+      "sha256": "d6f0abb34fe467348336b769051501e87fb39fe3649aec6851c1df891b694bc6"
+    },
+    {
+      "case": "dia:27-6-de-copas",
+      "unchanged": true,
+      "sha256": "656d7a6d25321e7dac4c04fa024a4f817ed1bfc8f750369503a6eccac72a05c5"
+    },
+    {
+      "case": "biblioteca:27-6-de-copas",
+      "unchanged": true,
+      "sha256": "5b63e5f5e2f3c2d279f7c204f563e88d2601a1a4782b1ad5e103f53f6ad5fd7b"
+    },
+    {
+      "case": "dia:28-7-de-copas",
+      "unchanged": true,
+      "sha256": "1bea99b4c4aae7ecbf30d2811d159c89d6b5ac340bfadbe29365bc59f09e84f0"
+    },
+    {
+      "case": "biblioteca:28-7-de-copas",
+      "unchanged": true,
+      "sha256": "6bf3c68186ec8a47fb362449d57fb5e172afa767f25f6644f9fbf7d7a9b58abd"
+    },
+    {
+      "case": "dia:29-8-de-copas",
+      "unchanged": true,
+      "sha256": "0b8fd222a5de5eaf6b00f6c0d7450577ac5958b6faf40edd64c17a25cf8e8da1"
+    },
+    {
+      "case": "biblioteca:29-8-de-copas",
+      "unchanged": true,
+      "sha256": "13976d1452233b87ceb8f60295bc06db662be985b26172f7c205c3050b5744cb"
+    },
+    {
+      "case": "dia:30-9-de-copas",
+      "unchanged": true,
+      "sha256": "444de0a14684dc79a4b24d8c55bee6f1372b736a77d0ee9f16e8c1e7a7fa7867"
+    },
+    {
+      "case": "biblioteca:30-9-de-copas",
+      "unchanged": true,
+      "sha256": "2fd81841712919c3eefd881b8f9f48e0cefdacb5294fed2ff3b4b9c68dd7bb87"
+    },
+    {
+      "case": "dia:31-10-de-copas",
+      "unchanged": true,
+      "sha256": "0779c152c39ebfb68a534be933c74dff3453399ab1dbb39a3703fb92470991f5"
+    },
+    {
+      "case": "biblioteca:31-10-de-copas",
+      "unchanged": true,
+      "sha256": "921956ab201694362a4a85b807290fb25ddc5e176957675b9ac0fcefaabc47c1"
+    },
+    {
+      "case": "dia:32-pajem-de-copas",
+      "unchanged": true,
+      "sha256": "ec9e644517e5e755b7617e6ef20c01aebcdd14814c1e6984f8bbe2322512211f"
+    },
+    {
+      "case": "biblioteca:32-pajem-de-copas",
+      "unchanged": true,
+      "sha256": "46e496506027b48255f27725fd1c2ed14f6a7fcd81c151ee179f284bd5028953"
+    },
+    {
+      "case": "dia:33-cavaleiro-de-copas",
+      "unchanged": true,
+      "sha256": "1b5d21a1d947595b11bb9960451ea71950c3a645635a1356061f0a880a06bf94"
+    },
+    {
+      "case": "biblioteca:33-cavaleiro-de-copas",
+      "unchanged": true,
+      "sha256": "4320cd8a3a7e733fcfab45038e1eb867b8bbe700cc380aba4217ee0d300de75a"
+    },
+    {
+      "case": "dia:34-rainha-de-copas",
+      "unchanged": true,
+      "sha256": "2da6d66da0a2f06703ad5bcda5a65f82a20da532d3ab63ddddf3079b5b2b5e40"
+    },
+    {
+      "case": "biblioteca:34-rainha-de-copas",
+      "unchanged": true,
+      "sha256": "85f9697526418a7d4f9a83a6171711dfeaa43b2bd39c2db7fb959622c999de85"
+    },
+    {
+      "case": "dia:35-rei-de-copas",
+      "unchanged": true,
+      "sha256": "7d0aaac0e4e9ee40edfd9dc05e84ad3b6532827789ae3041e6727a7ee751a9fa"
+    },
+    {
+      "case": "biblioteca:35-rei-de-copas",
+      "unchanged": true,
+      "sha256": "6fb78fbbb49178af789f8fc53e43aa3b11ecf9bbb01db1f7d9484dfb1a27fdfd"
+    },
+    {
+      "case": "dia:36-as-de-espadas",
+      "unchanged": true,
+      "sha256": "b741dd5812b7b779291738c80944a4d0393829ec8a5aec2ec143dbcd2917100a"
+    },
+    {
+      "case": "biblioteca:36-as-de-espadas",
+      "unchanged": true,
+      "sha256": "917041d2e160421a38ee8fd44baa77b4b0ee35190b5cd7afa85f397204ccd399"
+    },
+    {
+      "case": "dia:37-2-de-espadas",
+      "unchanged": true,
+      "sha256": "ecb4fbe625fedbfeaf323fb5ccaf93338e715206086b3f97b59f80ea33d54523"
+    },
+    {
+      "case": "biblioteca:37-2-de-espadas",
+      "unchanged": true,
+      "sha256": "d1126ced4ef13c0fc727e9ed5720687196f42bba2f13796ad559a87924ce5845"
+    },
+    {
+      "case": "dia:38-3-de-espadas",
+      "unchanged": true,
+      "sha256": "e7a78be907e1b4d3911a5eac102ea2a4906da8ecf9022fd8edd1dbb541b5a9ee"
+    },
+    {
+      "case": "biblioteca:38-3-de-espadas",
+      "unchanged": true,
+      "sha256": "2eea3da5e709d58a93e1f3c57975f2eef3da630140f7f741e175153991f94823"
+    },
+    {
+      "case": "dia:39-4-de-espadas",
+      "unchanged": true,
+      "sha256": "e196fa56b2cd3ade9e294caa390ceaa47fb9a120759130a927250f629e643126"
+    },
+    {
+      "case": "biblioteca:39-4-de-espadas",
+      "unchanged": true,
+      "sha256": "faad7c3a451e9220c3b81bfdd72b7372df92e7e771c30f19d4ea21e9b0523e10"
+    },
+    {
+      "case": "dia:40-5-de-espadas",
+      "unchanged": true,
+      "sha256": "41150ecab8374651c27b7cbca2591dcfd240c342064c3b3d7ff7b7f16a133f12"
+    },
+    {
+      "case": "biblioteca:40-5-de-espadas",
+      "unchanged": true,
+      "sha256": "3d3a4819fc998582efedd1304ccc0ff13cbe76766a418e6047e9d0409e8982ed"
+    },
+    {
+      "case": "dia:41-6-de-espadas",
+      "unchanged": true,
+      "sha256": "33605e673bc683e2099e53b882562cdc6aa94eb5b400f4791c35b6eaabe76433"
+    },
+    {
+      "case": "biblioteca:41-6-de-espadas",
+      "unchanged": true,
+      "sha256": "caf7d60b9e47d4ad25c21dceb1e5c1409ecf5d7aeba0120f89af759e6a400a0a"
+    },
+    {
+      "case": "dia:42-7-de-espadas",
+      "unchanged": true,
+      "sha256": "d7b4251b9f39e51e18d6bafb0ddd7c78b8c4283cf4cc7b21ff8e53d5e9ad7828"
+    },
+    {
+      "case": "biblioteca:42-7-de-espadas",
+      "unchanged": true,
+      "sha256": "4004c955381eced26583f6091d902bc6fd5185f474d1b1a1b3b49cc0e67e51b4"
+    },
+    {
+      "case": "dia:43-8-de-espadas",
+      "unchanged": true,
+      "sha256": "10d73401d3c74ad3eeb0a0762615a0db5628b66c12832004cc7bb9e0a18099b5"
+    },
+    {
+      "case": "biblioteca:43-8-de-espadas",
+      "unchanged": true,
+      "sha256": "8b060fc71bb755f1ed865675039168585dcf9b34667d002dc1950fdf033a6742"
+    },
+    {
+      "case": "dia:44-9-de-espadas",
+      "unchanged": true,
+      "sha256": "7506b23c3a96a6170e95ff558d1a4bbb83a6ed0e03ec9258745a7c8bdcd625c8"
+    },
+    {
+      "case": "biblioteca:44-9-de-espadas",
+      "unchanged": true,
+      "sha256": "07308f8f77664bfca989e353f4e53d9067c167417d2ea41f16781fa803f0e919"
+    },
+    {
+      "case": "dia:45-10-de-espadas",
+      "unchanged": true,
+      "sha256": "ae6990a543e9385f15bb5b9a102eae2e6e79a8ed67803f6c5568bad6361f2979"
+    },
+    {
+      "case": "biblioteca:45-10-de-espadas",
+      "unchanged": true,
+      "sha256": "e2e1e1419169912ba89ea566657acf5e1dd779aff809da29e0f59cda97a3491f"
+    },
+    {
+      "case": "dia:46-pajem-de-espadas",
+      "unchanged": true,
+      "sha256": "62e1037f2912d5d1d8378e2cc56dcbebadbb137f8057260e74a0d1c0244257af"
+    },
+    {
+      "case": "biblioteca:46-pajem-de-espadas",
+      "unchanged": true,
+      "sha256": "916c5fc11251287aeb1ed04d041873a54f4a721f05a30475114743fd0ae16ab6"
+    },
+    {
+      "case": "dia:47-cavaleiro-de-espadas",
+      "unchanged": true,
+      "sha256": "3f909a642df000383c5e025c8911588cedcdb3bfe768d2ab7d1e61800ed889c9"
+    },
+    {
+      "case": "biblioteca:47-cavaleiro-de-espadas",
+      "unchanged": true,
+      "sha256": "95b74936f0371fd57801c461c8ff4830cce28fd2cdd017a89573215896bd73f2"
+    },
+    {
+      "case": "dia:48-rainha-de-espadas",
+      "unchanged": true,
+      "sha256": "0ce72bfdc44df9880f1e1350d862dc802b2287f9fa4115b6326923a253dd389a"
+    },
+    {
+      "case": "biblioteca:48-rainha-de-espadas",
+      "unchanged": true,
+      "sha256": "d840ea06612dc9f0cff061fdaa49b47bd13dae9c56804da9cd96c89fd6db8027"
+    },
+    {
+      "case": "dia:49-rei-de-espadas",
+      "unchanged": true,
+      "sha256": "2ec0f02be53f7ebf98abd3b087a5ffa5b3ee4f14bd9b79da687280da6b88eb90"
+    },
+    {
+      "case": "biblioteca:49-rei-de-espadas",
+      "unchanged": true,
+      "sha256": "287fdc74245bcbb77343d5c9684f1fe7b781d72a9a6bb6480b422a1b973e02ff"
+    },
+    {
+      "case": "dia:50-as-de-paus",
+      "unchanged": true,
+      "sha256": "e1fb673ea92d2e5912e35838e963202e97986f6fe10b1c0234d2d126bfb98b4a"
+    },
+    {
+      "case": "biblioteca:50-as-de-paus",
+      "unchanged": true,
+      "sha256": "82fe7e44fac025180f6ece6e3729bdb1135b956a808a25169f88601d8c675559"
+    },
+    {
+      "case": "dia:51-2-de-paus",
+      "unchanged": true,
+      "sha256": "ee14ad10a1a19c520fbcbd1a52ba25a4edc6ff8450a46bd6dbe55a832ec95403"
+    },
+    {
+      "case": "biblioteca:51-2-de-paus",
+      "unchanged": true,
+      "sha256": "525a9a8cb55163e0b191977a8056c789119368f1b6ae021c4fcf137b50642973"
+    },
+    {
+      "case": "dia:52-3-de-paus",
+      "unchanged": true,
+      "sha256": "0f07f4c0c8699bd0c3bf98f1cb93cbad15e5b9b7fb924d3b2f997851d26fd7d1"
+    },
+    {
+      "case": "biblioteca:52-3-de-paus",
+      "unchanged": true,
+      "sha256": "65c2438fbac566763bcad6025fe95e29f69bff3dedce78d1702e2a34f407da16"
+    },
+    {
+      "case": "dia:53-4-de-paus",
+      "unchanged": true,
+      "sha256": "18b39470a305b2250ecacc04792a63e015439865e8c9c18ac2b0238acc98dccd"
+    },
+    {
+      "case": "biblioteca:53-4-de-paus",
+      "unchanged": true,
+      "sha256": "9346777f6411f9e541be180aacb662bd42d51e3fc8960a99ab7c836307249776"
+    },
+    {
+      "case": "dia:54-5-de-paus",
+      "unchanged": true,
+      "sha256": "d474f5e14d615b18f59498d6c2734f3919253483eb15bcee78f6617297175039"
+    },
+    {
+      "case": "biblioteca:54-5-de-paus",
+      "unchanged": true,
+      "sha256": "5f469c033670f9bb2c1b003342e98ed7c3cfb25f304206c99e1c3df42518c418"
+    },
+    {
+      "case": "dia:55-6-de-paus",
+      "unchanged": true,
+      "sha256": "aa2d4eced1f8f9ed668bc41b88e2495357a24d1a601d5f157f12abd37e03a784"
+    },
+    {
+      "case": "biblioteca:55-6-de-paus",
+      "unchanged": true,
+      "sha256": "28273513acf3008335a16083ec0d463bd6879e97fd9a922e38a3bb4ad6e82082"
+    },
+    {
+      "case": "dia:56-7-de-paus",
+      "unchanged": true,
+      "sha256": "fc768064bf65301f7868d89b9ecea4c87dc084e16f7e905c8e2bf7afe357a80e"
+    },
+    {
+      "case": "biblioteca:56-7-de-paus",
+      "unchanged": true,
+      "sha256": "a39f0084c429d17fb27ff3df8500ab273e8dcd4b77e68aa37938cdf9f9fd807d"
+    },
+    {
+      "case": "dia:57-8-de-paus",
+      "unchanged": true,
+      "sha256": "c460285ab9f088c9f9fb086b76571cb9c34bddc0a073c55afd11647b67d108b4"
+    },
+    {
+      "case": "biblioteca:57-8-de-paus",
+      "unchanged": true,
+      "sha256": "b272a9a6987e08614485f83511e6569221a71a96423f26a28a4b794430ae63e5"
+    },
+    {
+      "case": "dia:58-9-de-paus",
+      "unchanged": true,
+      "sha256": "6e667184144563b038a57c4dc1705a945e919cf89bdabb7a0e47486f60f6ccf9"
+    },
+    {
+      "case": "biblioteca:58-9-de-paus",
+      "unchanged": true,
+      "sha256": "9fd7eea5cdde3134198e41b2f093413352c062d51b18a562ce144c3fe66a89a9"
+    },
+    {
+      "case": "dia:59-10-de-paus",
+      "unchanged": true,
+      "sha256": "3a78d977fc6a9b1947a71c3dc34b446bc1a16e120d8b20aaa07d8fdbee154e97"
+    },
+    {
+      "case": "biblioteca:59-10-de-paus",
+      "unchanged": true,
+      "sha256": "13fe7a51cb6277634734d0304a13dfb5aaecc1277aea4f4dc56c1fd62ea6d9bf"
+    },
+    {
+      "case": "dia:60-pajem-de-paus",
+      "unchanged": true,
+      "sha256": "17e71a8359d7d37e665187c29bd30b7c2dfd717dbd620095e92adfc9b070c443"
+    },
+    {
+      "case": "biblioteca:60-pajem-de-paus",
+      "unchanged": true,
+      "sha256": "7d6364dbd0d64d3f233367abacbbd8b2d4e76370ece1d95e5c5d5f8db3c1072b"
+    },
+    {
+      "case": "dia:61-cavaleiro-de-paus",
+      "unchanged": true,
+      "sha256": "3180ac166a3c42c8b0c01a20f7cf3c526a77bb6ceca90dfa08709084f5522cc0"
+    },
+    {
+      "case": "biblioteca:61-cavaleiro-de-paus",
+      "unchanged": true,
+      "sha256": "738ea6167b5db356013c99eceb49e44b0f378c566f3094c0d95f75a4617adfbf"
+    },
+    {
+      "case": "dia:62-rainha-de-paus",
+      "unchanged": true,
+      "sha256": "a4f2c9f1d1a4ca0cfa4ab07d742347021f8dab2c7355bf8c74412346f5e30585"
+    },
+    {
+      "case": "biblioteca:62-rainha-de-paus",
+      "unchanged": true,
+      "sha256": "e096870ec9a5b884ad44be0b85e3ce3278106fc5a2ae6855afbf85a66de0936d"
+    },
+    {
+      "case": "dia:63-rei-de-paus",
+      "unchanged": true,
+      "sha256": "f6f7c8aaf3c0859e878b67a0e8ec66fc16a71547de44c6e274775b580746e9bd"
+    },
+    {
+      "case": "biblioteca:63-rei-de-paus",
+      "unchanged": true,
+      "sha256": "85ae0c0fc97b5deceb462031f43408ee14045bee61a5df4a2804e9f958c81ca0"
+    },
+    {
+      "case": "dia:64-as-de-ouros",
+      "unchanged": true,
+      "sha256": "1176e369f662539c3fd7c98483a89d23a0d3af57517066bd0f7668108e39e27b"
+    },
+    {
+      "case": "biblioteca:64-as-de-ouros",
+      "unchanged": true,
+      "sha256": "e0a66f66e5fb17aef6a8ca5915113ea7124ee95381608e189c01f37b83636100"
+    },
+    {
+      "case": "dia:65-2-de-ouros",
+      "unchanged": true,
+      "sha256": "07b74fc5dfa408f1018ab9ba53f0fd755371610f9d6f3c79d5b6808e2c63f08c"
+    },
+    {
+      "case": "biblioteca:65-2-de-ouros",
+      "unchanged": true,
+      "sha256": "97acc0a7711fa7eb6cf4fe0561f4779e854a1b5fb418586f95966c31113962c5"
+    },
+    {
+      "case": "dia:66-3-de-ouros",
+      "unchanged": true,
+      "sha256": "b0dde0a2aaec9f1fc49394300bff4d2d89bb7eaafcb0663d4c5114faf4a594e6"
+    },
+    {
+      "case": "biblioteca:66-3-de-ouros",
+      "unchanged": true,
+      "sha256": "0e30facfde6e3b8e729611073d9481c3c9bf9cd8cef0e4edf45321d3025d8b90"
+    },
+    {
+      "case": "dia:67-4-de-ouros",
+      "unchanged": true,
+      "sha256": "fc46727779561f803140beb623f5d4561f9356eeec77fdbe5ee8657d38a1b4c5"
+    },
+    {
+      "case": "biblioteca:67-4-de-ouros",
+      "unchanged": true,
+      "sha256": "73b5b11afd2bb6fe08e3afdbbbac7961e8b09b041013dd600ef80c20d89200e3"
+    },
+    {
+      "case": "dia:68-5-de-ouros",
+      "unchanged": true,
+      "sha256": "ef053100d88868348023582989e92b4e0fe6698315b259f8a9216a309ab55b81"
+    },
+    {
+      "case": "biblioteca:68-5-de-ouros",
+      "unchanged": true,
+      "sha256": "0d68faee8a6d8657a4be16db1c9ba443494d3f7a125da13fdda988464acf5e1c"
+    },
+    {
+      "case": "dia:69-6-de-ouros",
+      "unchanged": true,
+      "sha256": "592ae2a837cc9e23d1bd9a612e365c2fd278dfe55387849b9f2f6089992d39f4"
+    },
+    {
+      "case": "biblioteca:69-6-de-ouros",
+      "unchanged": true,
+      "sha256": "32e0ea1ff7ce78aea78ff9221d7299dd0121cd7acab2878f6f028c570a6111ea"
+    },
+    {
+      "case": "dia:70-7-de-ouros",
+      "unchanged": true,
+      "sha256": "f3af9ae14b03985687810d35ae03f2ffcdfe28d73a8438465bf6cb56a194a65d"
+    },
+    {
+      "case": "biblioteca:70-7-de-ouros",
+      "unchanged": true,
+      "sha256": "703def1e909591bafcfe4d296bdaa9274a53bf3b4470f7223a71293f00cb4117"
+    },
+    {
+      "case": "dia:71-8-de-ouros",
+      "unchanged": true,
+      "sha256": "43a32d9ccf0f72ce7ba58a262e438cc09241c0e91a9eb2b33bea13e88b56e203"
+    },
+    {
+      "case": "biblioteca:71-8-de-ouros",
+      "unchanged": true,
+      "sha256": "41fe717548d23feab76ed2ebac09180057186f68ca9734663b225fce8b45a85d"
+    },
+    {
+      "case": "dia:72-9-de-ouros",
+      "unchanged": true,
+      "sha256": "84fff92490b158205aaf42a182fdfee45cd926dbc3eb2ca50a04f6b770af8b3f"
+    },
+    {
+      "case": "biblioteca:72-9-de-ouros",
+      "unchanged": true,
+      "sha256": "a148b16e3c46b56a697e342f8f322deebe3a09a404e4557f2a1b90d16b99ccf8"
+    },
+    {
+      "case": "dia:73-10-de-ouros",
+      "unchanged": true,
+      "sha256": "fbc740758f2ac6e73ad2368a70644e16d0d808f7d2bed8dbcc47aa867b5dd597"
+    },
+    {
+      "case": "biblioteca:73-10-de-ouros",
+      "unchanged": true,
+      "sha256": "f474f1e279c8eeea4105f12461d1d6b4fe3bc32d4df593efc0783255539386ff"
+    },
+    {
+      "case": "dia:74-pajem-de-ouros",
+      "unchanged": true,
+      "sha256": "bfee65f585bd2270c3d0ed9cb458c953bda8f11d8336b21b84160c659e428984"
+    },
+    {
+      "case": "biblioteca:74-pajem-de-ouros",
+      "unchanged": true,
+      "sha256": "247d79a70551b29f3531e18d5b7512136c5ae901a37c8b66ed7903a295aa1613"
+    },
+    {
+      "case": "dia:75-cavaleiro-de-ouros",
+      "unchanged": true,
+      "sha256": "a299bcc585a222a69d019adfd566e7f256d6d4a63832e5fe0fa1d3f3de457a40"
+    },
+    {
+      "case": "biblioteca:75-cavaleiro-de-ouros",
+      "unchanged": true,
+      "sha256": "31f77ed56320ece875f7caae120fbd1a4e63abb933161d4a55c07cc630e58356"
+    },
+    {
+      "case": "dia:76-rainha-de-ouros",
+      "unchanged": true,
+      "sha256": "b667ca1a1ec00d63e8e240463c5964e622cb1a3f3d823912411ef7597e6b3a6c"
+    },
+    {
+      "case": "biblioteca:76-rainha-de-ouros",
+      "unchanged": true,
+      "sha256": "f1ccf32f1a07339bdeb451cb8e058b61042afeb74ea28ef0d367b1a60f8ab74e"
+    },
+    {
+      "case": "dia:77-rei-de-ouros",
+      "unchanged": true,
+      "sha256": "eae714aeec8f7677612f0633a34c6cb6ab8ae0c6aa1f315944a0abba27444339"
+    },
+    {
+      "case": "biblioteca:77-rei-de-ouros",
+      "unchanged": true,
+      "sha256": "5466a373ce0e368a7e5b07f7bc304609f80f1388c8862618fa118f2e82efe0f2"
+    },
+    {
+      "case": "tiragem:conselho",
+      "unchanged": true,
+      "sha256": "006f3f82ff98a4f71eabdadd648d27a24eb0198b2e89402ba1c12968ca169d88"
+    },
+    {
+      "case": "tiragem:tres-tempos",
+      "unchanged": true,
+      "sha256": "58fa2cf761b631a17b80277dbdd421b010f46612abceac4a40e060055dae1c3b"
+    },
+    {
+      "case": "tiragem:dois-caminhos",
+      "unchanged": true,
+      "sha256": "f87b07f70824b0cea31f9a4b156db90f40152acda6a2415a950da3ccfe50df72"
+    },
+    {
+      "case": "tiragem:cruz-celta",
+      "unchanged": true,
+      "sha256": "ec4870733571b697fd01b773f75eb90e20c3b4f3195672968495f556dfb96719"
+    },
+    {
+      "case": "tiragem:mesa-real",
+      "unchanged": true,
+      "sha256": "3bfaae7490c557672bd32ef985da7ef0a80c9afdf050e190bf391f76d712a24e"
+    },
+    {
+      "case": "tiragem:amor-relacao",
+      "unchanged": true,
+      "sha256": "f5da9103c0ebdcdf775a4843117a0c38f3ed480ae66f3fb822a47c5d269634cd"
+    },
+    {
+      "case": "tiragem:vinculo-percepcoes",
+      "unchanged": true,
+      "sha256": "099b7224162af6be0136ef540eb221fdb6512b0aace1bbcba0e1badbfb15b899"
+    },
+    {
+      "case": "tiragem:trabalho-vocacao",
+      "unchanged": true,
+      "sha256": "24c892f84907b8c4c1bf301c7ecb2d730b9d943ed77e89987a7ad204c83c38db"
+    },
+    {
+      "case": "tiragem:dinheiro-recursos",
+      "unchanged": true,
+      "sha256": "84a4211d59d1b14e5889360a977cb7d76f6671be49c16c83ea86700f1a714327"
+    },
+    {
+      "case": "tiragem:sombra-integracao",
+      "unchanged": true,
+      "sha256": "13a782f5838d44e4a47009690ffadc84da183a0f41a7606995432bf63460bc13"
+    },
+    {
+      "case": "tiragem:ciclo-12-meses",
+      "unchanged": true,
+      "sha256": "d3822cc24f00e608f75de92493d45d359376888204c84ba4ae6452c68a4a7e19"
+    },
+    {
+      "case": "tiragem:mandala-ano",
+      "unchanged": true,
+      "sha256": "b8b4716554d5cbb2c2a980fcb7e6d03e40a904c2f00ea0e0734a2776f8261931"
+    },
+    {
+      "case": "tiragem:arvore-da-vida",
+      "unchanged": true,
+      "sha256": "06c1d1918dc12f9afb1c99dddd1645572ad790a11dc646ebbcb47fd2284fba46"
+    },
+    {
+      "case": "tiragem:proposito-caminho",
+      "unchanged": true,
+      "sha256": "d1e43febff7686977fc06c2f248827f40644ae791841262ee21bf53047f40b2d"
+    },
+    {
+      "case": "tiragem:cura-emocional",
+      "unchanged": true,
+      "sha256": "a51f65ef4d895957bdc64aef061dae8bace35716b06d267c7b5cff48b93a7f68"
+    },
+    {
+      "case": "sequencia:1",
+      "unchanged": true,
+      "sha256": "744877ef2754cf7be25f2333954bd744fa55fcd8e3034c766fa6e33fe5f9b8a7"
+    },
+    {
+      "case": "sequencia:3",
+      "unchanged": true,
+      "sha256": "e9d328e8dc1e601545c92d82c04da525160b4e93fe28f9079bf95ccb84a21568"
+    },
+    {
+      "case": "sequencia:10",
+      "unchanged": true,
+      "sha256": "04f18161940af87b1c77cb2e4a7fd7ff5c642ac0e3bae44d4932990eedd21507"
+    },
+    {
+      "case": "sequencia:78",
+      "unchanged": true,
+      "sha256": "ba778aaa992203d20bf9c22c2d1e74d4e8f1609902c765aa32e57a4e49d6c4b2"
+    }
+  ],
+  "preservedFiles": [
+    {
+      "name": "orb-engine-v68.js",
+      "sha256": "fd6598de5d0c24ef17d606c62258e6003772e3220c3e9fc6d963118d2d0fb46a",
+      "unchanged": true
+    },
+    {
+      "name": "experiencia-movel-v7.css",
+      "sha256": "d284aeaf0835e3d0d28b4fa185c77815ba3bb20c83749e2bdf2d79a58aeee67e",
+      "unchanged": true
+    },
+    {
+      "name": "interface-acessivel-v7.js",
+      "sha256": "b9eaef5a94bb7a0380968027960b673bfe5c7509ff7049474a7ee6b83ba878bf",
+      "unchanged": true
+    },
+    {
+      "name": "living-universe-core-v524.js",
+      "sha256": "ac575bcfacca3bb3b2ef15c449f6a07ffc8e547481ef1e55f2c41ad73f93136c",
+      "unchanged": true
+    },
+    {
+      "name": "living-universe-core-v524.css",
+      "sha256": "89a1008144a677cbf93129068849de34c76bae175fa4068c8ad17de12562e3a4",
+      "unchanged": true
+    },
+    {
+      "name": "styles.css",
+      "sha256": "1b8062722cf8807dda1357e39a35b65121afa1741f8b0634feafc0791104b217",
+      "unchanged": true
+    },
+    {
+      "name": "assets/orbe.webp",
+      "sha256": "eb11d79613119756454ca90be3599849c10650e482968ed19c17ef11e301f873",
+      "unchanged": true
+    },
+    {
+      "name": "divina-orb-thumb-v1.webp",
+      "sha256": "eb11d79613119756454ca90be3599849c10650e482968ed19c17ef11e301f873",
+      "unchanged": true
+    },
+    {
+      "name": "divina-universe-retina-v523.webp",
+      "sha256": "c2ac82f073966e80af1e2602958e78ddd40026c4c167de91d0bb408d893b29f9",
+      "unchanged": true
+    },
+    {
+      "name": "manifest.webmanifest",
+      "sha256": "9c5aea7b2becddc1f255c3ad11352f12686f5e259c0ad061155a9f27508f3a84",
+      "unchanged": true
+    },
+    {
+      "name": "icon-192.png",
+      "sha256": "8fa1054fdf5e7a4cd573a696788cffbbb599f37e34f42cdad06636d72f82ef3e",
+      "unchanged": true
+    },
+    {
+      "name": "icon-512.png",
+      "sha256": "e40646841be3b910353cab9a2bef9704cd2c0ab8d97de474a098d221d9df4f06",
+      "unchanged": true
+    },
+    {
+      "name": "icon-maskable-192.png",
+      "sha256": "e11718db7256ba4725068790bd9dd259760a0f0f7bb951a533d8f9f5e3749a02",
+      "unchanged": true
+    },
+    {
+      "name": "icon-maskable-512.png",
+      "sha256": "7ee320ebba27ef999e4413f6f94d8e3cea6fe8553978aa8b1d3f922b7bfc8b35",
+      "unchanged": true
+    },
+    {
+      "name": "icon-180.png",
+      "sha256": "ab30914b9889594aa578060329427f1a4053a9f94c59de9649f8cff872ed2d82",
+      "unchanged": true
+    },
+    {
+      "name": "icon-32.png",
+      "sha256": "133e0f244a196422f18449393dfb50f856eca6e2b2a2405a9c3ed624b5a0f693",
+      "unchanged": true
+    },
+    {
+      "name": "favicon.ico",
+      "sha256": "1857e436b84c53a7a014a4b242d4db09c026e128ec756765fdaa2a10282e2484",
+      "unchanged": true
+    },
+    {
+      "name": "routes.js",
+      "sha256": "ba22adb09e5db952d5763c58e8a70c500f11c4e0c8297b93cca3dae5b572c99b",
+      "unchanged": true
+    },
+    {
+      "name": "data/cards.js",
+      "sha256": "18e5a1a3bcecf27fdb9c14c44c964a61f6eacfadc2f52ccaa76f0cbf60ee7cc3",
+      "unchanged": true
+    },
+    {
+      "name": "lib/tarot-state.js",
+      "sha256": "7082db146e8bb73e50d086949c1e81fe4c4994c993407fbe02cc5217d39cb6e5",
+      "unchanged": true
+    },
+    {
+      "name": "lib/daily-card.js",
+      "sha256": "7df0232afc2c0553bb109482f43795ee9f4434dde28aeeb3d6c1513b2cc48256",
+      "unchanged": true
+    },
+    {
+      "name": "spread-state-v310.js",
+      "sha256": "66ee2bd54059be69584626f3115a720eac2d9a79b0474a566d01e013c49669b4",
+      "unchanged": true
+    },
+    {
+      "name": "premium-entitlement-v310.js",
+      "sha256": "bbc2f493b574c40ec60c0245e555cad28358ef73f24ed9b8bcea9aedf9d7c513",
+      "unchanged": true
+    },
+    {
+      "name": "whit-alma-divina-core-v1.js",
+      "sha256": "65e36dc67273d9a2d28eac9a8a8355863c7c88078a3754ad3f89da79b3578e98",
+      "unchanged": true
+    },
+    {
+      "name": "whit-alma-divina-voz-v1.js",
+      "sha256": "5b8c817d0fce625ab36d52fd1402dcf7d6f9afefe28c80fedbb911d62742413d",
+      "unchanged": true
+    },
+    {
+      "name": "whit-alma-divina-tiragens-v1.js",
+      "sha256": "65187aea635ab897513dfc39f7870e7bc8740c3f45ccf4c8d3836e00f35ff11f",
+      "unchanged": true
+    },
+    {
+      "name": "whit-carta-do-dia-conteudo-v1.js",
+      "sha256": "24fea5e953393ab450a05d96d9726f8d6f3ffd1ae688560dbe1580d470b27b08",
+      "unchanged": true
+    },
+    {
+      "name": "worlds/library.js",
+      "sha256": "3fa62ea2ca9ed9baf37545e465ae3fe618eb3f4e750e00e88bbe893cdd05487e",
+      "unchanged": true
+    },
+    {
+      "name": "worlds/journal.js",
+      "sha256": "4de87cdebbd8c8bca6ca26b3ad3b968dba13f9f3031efe6e960d254e3dd1472a",
+      "unchanged": true
+    },
+    {
+      "name": "worlds/account.js",
+      "sha256": "7dd6d1b64c9fd82bf9b574f56c879d96af5401f2618152e3e3173a98743152be",
+      "unchanged": true
+    },
+    {
+      "name": "private-storage-v6.js",
+      "sha256": "654a838df4e2dfa20d8d83cd25c1c156385c953901ebf36441dfdc92e7aec9db",
+      "unchanged": true
+    },
+    {
+      "name": "private-memory-panel-v6.js",
+      "sha256": "61bffac2a5bd44e5a2a9a9f7c780f8133c198beee980ea32e2a6a3fe231a1cee",
+      "unchanged": true
+    },
+    {
+      "name": "private-memory-v6.css",
+      "sha256": "29f93e9a02f0c274a672789b5e7ac6fea498cbeb14c6dd75a35dc2eb54532148",
+      "unchanged": true
+    },
+    {
+      "name": "journal-world-v6.js",
+      "sha256": "060c5ed9ab88aa5cb4c71ce699b295e99e9d9cb88fa27406af096a2368596a12",
+      "unchanged": true
+    },
+    {
+      "name": "account-world-v6.js",
+      "sha256": "68b66d94c60be376202fd8bbe2dc5e3d45d9c5f869f3ba14a620fe326ba0f210",
+      "unchanged": true
+    },
+    {
+      "name": "whit-world-v401.js",
+      "sha256": "aceba8a2f1f827fa07907bc5749f7d8fce3d30256109bb5925da819dde43dd19",
+      "unchanged": true
+    },
+    {
+      "name": "school-world-v322.js",
+      "sha256": "bda69403957c69d7f029380910b2d28330a40217224ef94bcc6de417c482d597",
+      "unchanged": true
+    },
+    {
+      "name": "whit-alma-divina-sessoes-v1.js",
+      "sha256": "7b37a25599b323253028ddee9f1a04930fefb90f882cccc8a46b9c487f40657d",
+      "unchanged": true
+    }
+  ],
+  "offlineCoreFiles": 59,
+  "offlineCoreExists": true,
+  "royalArchiveStress": {
+    "consultations": 8,
+    "bytes": 1975684,
+    "longestComplete": 11945,
+    "reloadExact": true
+  }
+}

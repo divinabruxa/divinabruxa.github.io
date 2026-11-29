@@ -1,0 +1,153 @@
+{
+  "environment": "Simulação do service worker real em Node, cache em memória e rede recusada. Não é modo avião em um aparelho.",
+  "cases": [
+    {
+      "case": "entrada",
+      "beforeUrl": "./app.js?v=orbe-macroetapa7-20261129",
+      "afterUrl": "./app.js?v=orbe-macroetapa8-20261129",
+      "before": {
+        "intercepted": true,
+        "status": 0,
+        "type": "error",
+        "bytes": 0
+      },
+      "after": {
+        "intercepted": true,
+        "status": 200,
+        "type": "default",
+        "bytes": 64169
+      }
+    },
+    {
+      "case": "estilos",
+      "beforeUrl": "./styles.css?v=4.2.1-acessibilidade-20261003",
+      "afterUrl": "./styles.css?v=4.2.1-acessibilidade-20261003",
+      "before": {
+        "intercepted": true,
+        "status": 0,
+        "type": "error",
+        "bytes": 0
+      },
+      "after": {
+        "intercepted": true,
+        "status": 200,
+        "type": "default",
+        "bytes": 128290
+      }
+    },
+    {
+      "case": "fotografia",
+      "beforeUrl": "./assets/orbe.webp",
+      "afterUrl": "./assets/orbe.webp",
+      "before": {
+        "intercepted": false
+      },
+      "after": {
+        "intercepted": true,
+        "status": 200,
+        "type": "default",
+        "bytes": 33042
+      }
+    },
+    {
+      "case": "thumbnail",
+      "beforeUrl": "./divina-orb-thumb-v1.webp?v=3.0.0",
+      "afterUrl": "./divina-orb-thumb-v1.webp?v=3.0.0",
+      "before": {
+        "intercepted": false
+      },
+      "after": {
+        "intercepted": true,
+        "status": 200,
+        "type": "default",
+        "bytes": 33042
+      }
+    },
+    {
+      "case": "textura",
+      "beforeUrl": "./divina-universe-retina-v523.webp",
+      "afterUrl": "./divina-universe-retina-v523.webp",
+      "before": {
+        "intercepted": false
+      },
+      "after": {
+        "intercepted": true,
+        "status": 200,
+        "type": "default",
+        "bytes": 280888
+      }
+    },
+    {
+      "case": "icone192",
+      "beforeUrl": "./icon-192.png?v=20261126",
+      "afterUrl": "./icon-192.png?v=20261126",
+      "before": {
+        "intercepted": false
+      },
+      "after": {
+        "intercepted": true,
+        "status": 200,
+        "type": "default",
+        "bytes": 23370
+      }
+    },
+    {
+      "case": "icone512",
+      "beforeUrl": "./icon-512.png?v=20261126",
+      "afterUrl": "./icon-512.png?v=20261126",
+      "before": {
+        "intercepted": false
+      },
+      "after": {
+        "intercepted": true,
+        "status": 200,
+        "type": "default",
+        "bytes": 134254
+      }
+    },
+    {
+      "case": "maskable192",
+      "beforeUrl": "./icon-maskable-192.png?v=20261126",
+      "afterUrl": "./icon-maskable-192.png?v=20261126",
+      "before": {
+        "intercepted": false
+      },
+      "after": {
+        "intercepted": true,
+        "status": 200,
+        "type": "default",
+        "bytes": 15155
+      }
+    },
+    {
+      "case": "maskable512",
+      "beforeUrl": "./icon-maskable-512.png?v=20261126",
+      "afterUrl": "./icon-maskable-512.png?v=20261126",
+      "before": {
+        "intercepted": false
+      },
+      "after": {
+        "intercepted": true,
+        "status": 200,
+        "type": "default",
+        "bytes": 88638
+      }
+    }
+  ],
+  "versionedEntries": {
+    "beforeKeys": [
+      "https://divinabruxa.com.br/app.js?v=1",
+      "https://divinabruxa.com.br/app.js?v=2"
+    ],
+    "afterKeys": [
+      "https://divinabruxa.com.br/app.js"
+    ],
+    "beforeCount": 2,
+    "afterCount": 1
+  },
+  "notes": [
+    "Não interceptado significa que o worker anterior não atendia esse recurso; o cache HTTP do navegador não é simulado.",
+    "Somente arquivos já presentes no núcleo de cada versão foram preparados.",
+    "Nenhum dado de cliente, token ou autorização real foi usado."
+  ]
+}

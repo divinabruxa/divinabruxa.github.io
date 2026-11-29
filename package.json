@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node site-testes-etapa7.mjs"
+    "test": "node site-testes-etapa7.mjs",
+    "validar:lancamento": "node orbe-validar-lancamento-v8.mjs"
   }
 }

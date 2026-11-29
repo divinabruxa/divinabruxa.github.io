@@ -1413,7 +1413,7 @@ applyRoute(normalizedRoute(location.hash), { push:false, focus:false, animate:fa
 if ('serviceWorker' in navigator) {
   addEventListener('load', async () => {
     try {
-      const registration = await navigator.serviceWorker.register('./sw.js?v=alma-divina-experiencia-1.0.0', { updateViaCache:'none' });
+      const registration = await navigator.serviceWorker.register('./sw.js?v=orbe-macroetapa8-20261129', { updateViaCache:'none' });
       await registration.update();
       if (registration.waiting) registration.waiting.postMessage({ type:'SKIP_WAITING' });
       registration.addEventListener('updatefound', () => {

@@ -1,0 +1,35 @@
+DIVINA BRUXA — MACROETAPA 8 DE 8 — CANDIDATA FINAL
+Base necessária: etapa 7 no repositório, main conferida 6d7629d.
+Validação técnica aprovada. Publicação e homologação física pendentes.
+
+1. Guarde uma cópia do estado atual do GitHub. Extraia o ZIP principal; os arquivos estão soltos, sem pastas.
+2. Envie juntos à RAIZ do mesmo repositório estes três arquivos de funcionamento, substituindo os existentes:
+
+app.js
+index.html
+sw.js
+
+3. Envie também à RAIZ estes três arquivos de validação:
+
+package.json
+orbe-validar-lancamento-v8.mjs
+whit-alma-divina-lancamento-etapa8.test.mjs
+
+4. Preserve todas as imagens, ícones, pastas, motores, arquivos e testes das etapas anteriores. Não há baralho novo nem mudança de layout. Os documentos ORBE-* são relatórios e instruções; não substituem o site. O ZIP de retorno não é um arquivo de funcionamento.
+5. Depois de confirmar a alteração e aguardar o GitHub Pages, abra o domínio com rede disponível para receber a nova versão. Entrada: app.js?v=orbe-macroetapa8-20261129. Registro: sw.js?v=orbe-macroetapa8-20261129. Cache: divina-bruxa-3-shell-20261129-validacao-8.
+6. Não apague dados do site para atualizar. Confirme Home, menu, Carta do Dia, releitura, tiragens, Diário e perfil. Em seguida, conclua ORBE-ETAPA8-ANTES-DO-LANCAMENTO.md e o roteiro físico da etapa 7.
+
+VERIFICAÇÃO LOCAL
+npm test
+npm run validar:lancamento
+
+O segundo comando lê o projeto, verifica os recursos e executa a suíte. Ele não publica ou acessa uma conta. Saída técnica registrada: 302 testes aprovados, zero falhas, 59 recursos do núcleo e 322 páginas. O relatório mantém readyToLaunch:false porque a homologação real não foi feita. Código de saída zero significa êxito técnico local, não lançamento aprovado.
+
+OFFLINE
+O núcleo público, incluindo ícones e imagens centrais da Orbe, é preparado pelo worker. Apenas a query pública v de caminhos declarados compartilha a mesma chave. Cartas e outros conteúdos não visitados não estão todos preparados automaticamente. Conta, autorização Premium e serviços externos continuam exigindo as condições reais desses serviços.
+
+RETORNO
+DIVINA-BRUXA-ETAPA8-RETORNO.zip restaura os quatro arquivos anteriores substituídos. Preserve a memória do navegador. Os dois arquivos novos de validação ficam sem uso no código anterior. O retorno devolve também o comportamento de cache da etapa 7 e não restaura dados apagados.
+
+SITUAÇÃO FINAL
+A assistente preparou a candidata e os arquivos para GitHub; não publicou esta etapa e não certificou iPhone/Safari real, VoiceOver, PWA instalado ou Premium real. As pendências pertencem ao fechamento das etapas 7 e 8; o plano continua com oito macroetapas.

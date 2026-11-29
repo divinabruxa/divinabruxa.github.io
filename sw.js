@@ -1,7 +1,8 @@
 /* Divina Bruxa 4.2.1 · Lançamento público. */
-const CACHE = 'divina-bruxa-3-shell-20261129-movel-7';
+const CACHE = 'divina-bruxa-3-shell-20261129-validacao-8';
 const PREFIX = 'divina-bruxa-';
 const CORE = [
+  './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './icon-180.png', './icon-32.png', './favicon.ico',
   './experiencia-movel-v7.css', './interface-acessivel-v7.js',
   './private-storage-v6.js', './private-memory-panel-v6.js', './private-memory-v6.css',
   './whit-carta-do-dia-conteudo-v1.js',
@@ -19,7 +20,7 @@ const CORE = [
 ];
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE.map(path=>new Request(new URL(path,self.location.href||self.location.origin+'/'),{cache:'reload'})))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', event => {
@@ -32,10 +33,27 @@ self.addEventListener('activate', event => {
 
 // Cache indisponível ou cheio não deve bloquear uma resposta válida da rede.
 async function openCache(){try{return await caches.open(CACHE);}catch{return null;}}
-async function cachedResponse(cache,request){try{return await cache?.match(request);}catch{return undefined;}}
+// Apenas caminhos do núcleo e somente o parâmetro público v compartilham a cópia.
+let coreURLs=null;
+function coreCacheKey(request){
+  try{
+    const base=self.location.href||self.location.origin+'/';
+    const url=new URL(typeof request==='string'?request:request.url,base);
+    if([...url.searchParams.keys()].some(key=>key!=='v'))return null;
+    url.search='';url.hash='';
+    if(!coreURLs)coreURLs=new Set(CORE.map(path=>new URL(path,base).href));
+    return coreURLs.has(url.href)?url.href:null;
+  }catch{return null;}
+}
+async function cachedResponse(cache,request){
+  try{
+    const exact=await cache?.match(request);if(exact)return exact;
+    const key=coreCacheKey(request);return key?await cache?.match(key):undefined;
+  }catch{return undefined;}
+}
 async function rememberResponse(cache,request,response){
   if(!cache||!response.ok||/\b(?:private|no-store)\b/i.test(response.headers.get('Cache-Control')||''))return;
-  try{await cache.put(request,response.clone());}catch{}
+  try{await cache.put(coreCacheKey(request)||request,response.clone());}catch{}
 }
 async function networkFirst(request) {
   const cache = await openCache();
@@ -71,7 +89,7 @@ self.addEventListener('fetch', event => {
   const code = request.mode === 'navigate' || /\.(?:html?|js|mjs|css|json|webmanifest)$/i.test(url.pathname);
   const onDemandAsset = /\/assets\/(?:cards|skins)\//.test(url.pathname);
   if (code) event.respondWith(networkFirst(request));
-  else if (onDemandAsset) event.respondWith(assetCache(request));
+  else if (onDemandAsset || coreCacheKey(request)) event.respondWith(assetCache(request));
 });
 
 self.addEventListener('message', event => {

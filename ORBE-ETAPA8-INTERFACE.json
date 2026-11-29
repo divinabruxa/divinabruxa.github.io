@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-29",
+  "environment": "Chrome remoto na prévia local; inspeção DOM, navegação com rede disponível.",
+  "entry": "app.js?v=orbe-macroetapa8-20261129",
+  "routes": [
+    {
+      "route": "tarot",
+      "activeWorlds": [
+        "tarot"
+      ],
+      "heading": [
+        "Tarot Livre"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "carta-do-dia",
+      "activeWorlds": [
+        "daily"
+      ],
+      "heading": [
+        "Carta do Dia"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "tiragens",
+      "activeWorlds": [
+        "spreads"
+      ],
+      "heading": [
+        "Tiragens"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "biblioteca",
+      "activeWorlds": [
+        "library"
+      ],
+      "heading": [
+        "Biblioteca"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "escola",
+      "activeWorlds": [
+        "school"
+      ],
+      "heading": [
+        "Escola do Tarot"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "diario",
+      "activeWorlds": [
+        "journal"
+      ],
+      "heading": [
+        "Diário"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "whit",
+      "activeWorlds": [
+        "whit"
+      ],
+      "heading": [
+        "Whit"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "consultas",
+      "activeWorlds": [
+        "consultations"
+      ],
+      "heading": [
+        "Consultas"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "loja",
+      "activeWorlds": [
+        "store"
+      ],
+      "heading": [
+        "Loja Mística"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "premium",
+      "activeWorlds": [
+        "premium"
+      ],
+      "heading": [
+        "Premium"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "conta",
+      "activeWorlds": [
+        "account"
+      ],
+      "heading": [
+        "Sua Conta"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "musica",
+      "activeWorlds": [
+        "music"
+      ],
+      "heading": [
+        "Música"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "videos",
+      "activeWorlds": [
+        "videos"
+      ],
+      "heading": [
+        "Vídeos & Memojis"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "skins",
+      "activeWorlds": [
+        "skins"
+      ],
+      "heading": [
+        "Skins"
+      ],
+      "orbCount": 1
+    },
+    {
+      "route": "home",
+      "activeWorlds": [
+        "home"
+      ],
+      "heading": [
+        "Divina Bruxa — Tarot online e Orbe das Realidades"
+      ],
+      "orbCount": 1
+    }
+  ],
+  "localApplicationErrorsObserved": [],
+  "dailyReread": {
+    "route": "carta-do-dia",
+    "card": "A Morte",
+    "characters": 3093,
+    "rereadSame": true
+  },
+  "menu": {
+    "opened": true,
+    "tarotGroupDestinations": [
+      "Tarot Livre",
+      "Carta do Dia",
+      "Tiragens",
+      "Biblioteca"
+    ]
+  },
+  "limits": [
+    "Abertura da seção não certifica formulários, compras, integrações ou mídias externas.",
+    "Não foram usadas credenciais reais nem testados Premium, PWA instalado ou modo avião reais.",
+    "Não substitui homologação física em iPhone/Safari ou VoiceOver."
+  ]
+}

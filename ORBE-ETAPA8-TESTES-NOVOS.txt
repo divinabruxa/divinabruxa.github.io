@@ -1,0 +1,25 @@
+✔ instalação prepara 59 recursos e só conclui após o cache (30.067296ms)
+✔ todos os recursos públicos precacheados respondem offline, inclusive imagens e ícones (79.349657ms)
+✔ todos os 59 caminhos com v usam a cópia instalada mesmo sem visita anterior (41.33061ms)
+✔ entrada app.js e estilos versionados não dependem de aquecer outra chave de cache (20.276264ms)
+✔ fotografia, textura e thumbnail da Orbe são recuperadas como arquivos completos (12.34276ms)
+✔ ícones do manifesto versionados participam do mesmo núcleo offline (16.422038ms)
+✔ parâmetro diferente de v não é removido para encontrar uma cópia (12.466543ms)
+✔ tokens e cabeçalho Authorization continuam fora do tratamento público (18.214772ms)
+✔ arquivos fora do núcleo não ganham cópia por semelhança do nome (10.284513ms)
+✔ cartas não visitadas continuam ausentes, sem fingir baralho inteiro offline (17.238587ms)
+✔ carta visitada é preservada para acesso posterior sem rede (19.815732ms)
+✔ versões públicas diferentes compartilham uma única chave do arquivo (3.182831ms)
+✔ canonicalização funciona quando o site está numa subpasta (19.634905ms)
+✔ vazio ou repetido, o parâmetro v continua sendo apenas versão pública (18.281181ms)
+✔ auditoria confere inventário, imports e recursos reais sem declarar homologação física (27.146463ms)
+✔ auditoria incompleta retorna pendências, nunca uma aprovação presumida (0.584836ms)
+✔ resumo reconhece saída TAP e spec sem inventar contagens ausentes (0.434223ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 443.67076

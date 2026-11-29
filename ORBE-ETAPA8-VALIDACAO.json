@@ -1,0 +1,318 @@
+{
+  "release": "orbe-macroetapa8-20261129",
+  "staticChecksPassed": true,
+  "publicPages": 322,
+  "offlineResources": 59,
+  "offlineBytes": 1346689,
+  "resources": [
+    {
+      "name": "icon-192.png",
+      "bytes": 23370,
+      "sha256": "8fa1054fdf5e7a4cd573a696788cffbbb599f37e34f42cdad06636d72f82ef3e"
+    },
+    {
+      "name": "icon-512.png",
+      "bytes": 134254,
+      "sha256": "e40646841be3b910353cab9a2bef9704cd2c0ab8d97de474a098d221d9df4f06"
+    },
+    {
+      "name": "icon-maskable-192.png",
+      "bytes": 15155,
+      "sha256": "e11718db7256ba4725068790bd9dd259760a0f0f7bb951a533d8f9f5e3749a02"
+    },
+    {
+      "name": "icon-maskable-512.png",
+      "bytes": 88638,
+      "sha256": "7ee320ebba27ef999e4413f6f94d8e3cea6fe8553978aa8b1d3f922b7bfc8b35"
+    },
+    {
+      "name": "icon-180.png",
+      "bytes": 20981,
+      "sha256": "ab30914b9889594aa578060329427f1a4053a9f94c59de9649f8cff872ed2d82"
+    },
+    {
+      "name": "icon-32.png",
+      "bytes": 1205,
+      "sha256": "133e0f244a196422f18449393dfb50f856eca6e2b2a2405a9c3ed624b5a0f693"
+    },
+    {
+      "name": "favicon.ico",
+      "bytes": 9300,
+      "sha256": "1857e436b84c53a7a014a4b242d4db09c026e128ec756765fdaa2a10282e2484"
+    },
+    {
+      "name": "experiencia-movel-v7.css",
+      "bytes": 4320,
+      "sha256": "d284aeaf0835e3d0d28b4fa185c77815ba3bb20c83749e2bdf2d79a58aeee67e"
+    },
+    {
+      "name": "interface-acessivel-v7.js",
+      "bytes": 844,
+      "sha256": "b9eaef5a94bb7a0380968027960b673bfe5c7509ff7049474a7ee6b83ba878bf"
+    },
+    {
+      "name": "private-storage-v6.js",
+      "bytes": 4611,
+      "sha256": "654a838df4e2dfa20d8d83cd25c1c156385c953901ebf36441dfdc92e7aec9db"
+    },
+    {
+      "name": "private-memory-panel-v6.js",
+      "bytes": 5688,
+      "sha256": "61bffac2a5bd44e5a2a9a9f7c780f8133c198beee980ea32e2a6a3fe231a1cee"
+    },
+    {
+      "name": "private-memory-v6.css",
+      "bytes": 989,
+      "sha256": "29f93e9a02f0c274a672789b5e7ac6fea498cbeb14c6dd75a35dc2eb54532148"
+    },
+    {
+      "name": "whit-carta-do-dia-conteudo-v1.js",
+      "bytes": 48736,
+      "sha256": "24fea5e953393ab450a05d96d9726f8d6f3ffd1ae688560dbe1580d470b27b08"
+    },
+    {
+      "name": "whit-alma-divina-experiencia-v1.css",
+      "bytes": 775,
+      "sha256": "e66cac79dce7b6049c49c33101cbed46aea170e62a905c526f5bc30c2052241b"
+    },
+    {
+      "name": "whit-alma-divina-tiragens-v1.js",
+      "bytes": 33036,
+      "sha256": "65187aea635ab897513dfc39f7870e7bc8740c3f45ccf4c8d3836e00f35ff11f"
+    },
+    {
+      "name": "whit-alma-divina-sessoes-v1.css",
+      "bytes": 851,
+      "sha256": "2f800f3fd18fcdd4d855308ed703f732c249b5b12bc18f50de28a7ef4fa1b6c2"
+    },
+    {
+      "name": "whit-alma-divina-sessoes-v1.js",
+      "bytes": 6543,
+      "sha256": "7b37a25599b323253028ddee9f1a04930fefb90f882cccc8a46b9c487f40657d"
+    },
+    {
+      "name": "whit-alma-divina-voz-v1.js",
+      "bytes": 31661,
+      "sha256": "5b8c817d0fce625ab36d52fd1402dcf7d6f9afefe28c80fedbb911d62742413d"
+    },
+    {
+      "name": "whit-alma-divina-utils-v1.js",
+      "bytes": 1302,
+      "sha256": "99728562d920a51d05572cf093f771c7e896d53319d19791973ce62245ef23cf"
+    },
+    {
+      "name": "whit-alma-divina-core-v1.js",
+      "bytes": 8853,
+      "sha256": "65e36dc67273d9a2d28eac9a8a8355863c7c88078a3754ad3f89da79b3578e98"
+    },
+    {
+      "name": "whit-alma-divina-base-v1.js",
+      "bytes": 35739,
+      "sha256": "64441f2953c95eea452f28a9482c9389fb51341a5a844e28b512f1ed201ec787"
+    },
+    {
+      "name": "whit-alma-divina-posicoes-v1.js",
+      "bytes": 7881,
+      "sha256": "5525a9af8e6a9477297baba6879b7175addcc5da5b6acbf14842a42c542e4bcb"
+    },
+    {
+      "name": "whit-alma-divina-relacoes-v1.js",
+      "bytes": 6930,
+      "sha256": "e97f67bbeb9e85981e5a1e3e2fa3826e20afed19ccf9b4572758ae4883b10f83"
+    },
+    {
+      "name": "index.html",
+      "bytes": 35368,
+      "sha256": "1cd245e2c280e053d004ac2d62725ac5af8a9540bab630bac4eef0b74e4632cd"
+    },
+    {
+      "name": "styles.css",
+      "bytes": 128290,
+      "sha256": "1b8062722cf8807dda1357e39a35b65121afa1741f8b0634feafc0791104b217"
+    },
+    {
+      "name": "app.js",
+      "bytes": 64169,
+      "sha256": "bce214dd604111bf7c8a9603c2e1bfa8b1883fd5fe63c37415c048ecc6a950cd"
+    },
+    {
+      "name": "manifest.webmanifest",
+      "bytes": 1627,
+      "sha256": "9c5aea7b2becddc1f255c3ad11352f12686f5e259c0ad061155a9f27508f3a84"
+    },
+    {
+      "name": "assets/orbe.webp",
+      "bytes": 33042,
+      "sha256": "eb11d79613119756454ca90be3599849c10650e482968ed19c17ef11e301f873"
+    },
+    {
+      "name": "orb-engine-v68.js",
+      "bytes": 28958,
+      "sha256": "fd6598de5d0c24ef17d606c62258e6003772e3220c3e9fc6d963118d2d0fb46a"
+    },
+    {
+      "name": "living-universe-core-v524.js",
+      "bytes": 87083,
+      "sha256": "ac575bcfacca3bb3b2ef15c449f6a07ffc8e547481ef1e55f2c41ad73f93136c"
+    },
+    {
+      "name": "living-universe-core-v524.css",
+      "bytes": 7909,
+      "sha256": "89a1008144a677cbf93129068849de34c76bae175fa4068c8ad17de12562e3a4"
+    },
+    {
+      "name": "skins-world-v301.js",
+      "bytes": 5699,
+      "sha256": "a3d13940a18f9a705d2caba741b1cc62a752c1d0c2f22c8952e6b773a1280216"
+    },
+    {
+      "name": "divina-orb-thumb-v1.webp",
+      "bytes": 33042,
+      "sha256": "eb11d79613119756454ca90be3599849c10650e482968ed19c17ef11e301f873"
+    },
+    {
+      "name": "divina-universe-retina-v523.webp",
+      "bytes": 280888,
+      "sha256": "c2ac82f073966e80af1e2602958e78ddd40026c4c167de91d0bb408d893b29f9"
+    },
+    {
+      "name": "whit-world-v401.js",
+      "bytes": 10408,
+      "sha256": "aceba8a2f1f827fa07907bc5749f7d8fce3d30256109bb5925da819dde43dd19"
+    },
+    {
+      "name": "data/cards.js",
+      "bytes": 7459,
+      "sha256": "18e5a1a3bcecf27fdb9c14c44c964a61f6eacfadc2f52ccaa76f0cbf60ee7cc3"
+    },
+    {
+      "name": "data/config.js",
+      "bytes": 680,
+      "sha256": "4293458a67ce2892d42e8bc4311ef5aee5b348f4ab7a04d29df03dc729b786b6"
+    },
+    {
+      "name": "data/consultations.js",
+      "bytes": 1987,
+      "sha256": "1cb90618e73347454e247320e1af05e5ba5739b5df22dc607122e1887e430432"
+    },
+    {
+      "name": "data/library.js",
+      "bytes": 2453,
+      "sha256": "aafde6cfbba93242347bd114f7f9db34fa434abe265b674c341617712a0bbe22"
+    },
+    {
+      "name": "data/media.js",
+      "bytes": 590,
+      "sha256": "408a528762bb1a9009939a2d4c29872e69f0e9b4dd39a9accddcbea0afe6929a"
+    },
+    {
+      "name": "data/plans.js",
+      "bytes": 987,
+      "sha256": "91a1141d5640ef4036df7e8419138f87de6f2edb579afeb2c36ee8aa1a2b5f2d"
+    },
+    {
+      "name": "school-data-v322.js",
+      "bytes": 13372,
+      "sha256": "9b5ed69078fbe9a8aab96fbd207f5437622ecd5343abbaa6b5fdf448ad321252"
+    },
+    {
+      "name": "data/skins.js",
+      "bytes": 3273,
+      "sha256": "e02cfe35f48944eb1df48e6b1c9f97e89041f336bc7154a7f50c8ef1619385ff"
+    },
+    {
+      "name": "data/store.js",
+      "bytes": 4522,
+      "sha256": "a1a4b6c429ab90978694b3078b2d6fdef38accc2223b7fce33575d5c032b91fd"
+    },
+    {
+      "name": "data/worlds.js",
+      "bytes": 3673,
+      "sha256": "d9a337b51082b4e0a837874ef2225896df7eb512ae7980cd261077f5ea861767"
+    },
+    {
+      "name": "routes.js",
+      "bytes": 550,
+      "sha256": "ba22adb09e5db952d5763c58e8a70c500f11c4e0c8297b93cca3dae5b572c99b"
+    },
+    {
+      "name": "lib/daily-card.js",
+      "bytes": 1037,
+      "sha256": "7df0232afc2c0553bb109482f43795ee9f4434dde28aeeb3d6c1513b2cc48256"
+    },
+    {
+      "name": "lib/tarot-state.js",
+      "bytes": 2071,
+      "sha256": "7082db146e8bb73e50d086949c1e81fe4c4994c993407fbe02cc5217d39cb6e5"
+    },
+    {
+      "name": "premium-entitlement-v310.js",
+      "bytes": 1886,
+      "sha256": "bbc2f493b574c40ec60c0245e555cad28358ef73f24ed9b8bcea9aedf9d7c513"
+    },
+    {
+      "name": "spread-state-v310.js",
+      "bytes": 9920,
+      "sha256": "66ee2bd54059be69584626f3115a720eac2d9a79b0474a566d01e013c49669b4"
+    },
+    {
+      "name": "account-world-v6.js",
+      "bytes": 16382,
+      "sha256": "68b66d94c60be376202fd8bbe2dc5e3d45d9c5f869f3ba14a620fe326ba0f210"
+    },
+    {
+      "name": "worlds/consultations.js",
+      "bytes": 21298,
+      "sha256": "851b7410c6d64b723fb1f6b2d3e69ea309b4439e7ff1196c6ed21ce20147c373"
+    },
+    {
+      "name": "journal-world-v6.js",
+      "bytes": 9923,
+      "sha256": "060c5ed9ab88aa5cb4c71ce699b295e99e9d9cb88fa27406af096a2368596a12"
+    },
+    {
+      "name": "worlds/library.js",
+      "bytes": 3940,
+      "sha256": "3fa62ea2ca9ed9baf37545e465ae3fe618eb3f4e750e00e88bbe893cdd05487e"
+    },
+    {
+      "name": "worlds/music.js",
+      "bytes": 2601,
+      "sha256": "3c283f22baf31ec68f8827c660dbb35fedd5a8df64679cf7878956aaf663280c"
+    },
+    {
+      "name": "premium-world-v310.js",
+      "bytes": 9862,
+      "sha256": "a63a45a36f83dc551a54bc9aba681748368f4a48565639c35a1ed212313a32dd"
+    },
+    {
+      "name": "school-world-v322.js",
+      "bytes": 8046,
+      "sha256": "bda69403957c69d7f029380910b2d28330a40217224ef94bcc6de417c482d597"
+    },
+    {
+      "name": "worlds/store.js",
+      "bytes": 4555,
+      "sha256": "e0c9190a1fa405e540e287336d47341c07ef0ddcf533e3cc39b381e96f17955c"
+    },
+    {
+      "name": "videos-world-v311.js",
+      "bytes": 7477,
+      "sha256": "9185f3f06d7c2ff7bb0be76db4b669994d74281c8c6aab3369ab90fc100e3214"
+    }
+  ],
+  "problems": [],
+  "physicalValidation": "not_verified",
+  "readyToLaunch": false,
+  "note": "Resultados locais não certificam iPhone/Safari, PWA instalado, VoiceOver ou Premium real.",
+  "automatedChecksPassed": true,
+  "tests": {
+    "tests": 302,
+    "passed": 302,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "testOutput": "✔ a Home preserva uma única Orbe com seu canvas decorativo aprovado (8.747288ms)\n✔ não há IDs HTML duplicados (2.224403ms)\n✔ os recursos iniciais são locais e existem (11.864723ms)\n✔ as 78 cartas canônicas possuem uma imagem otimizada (16.645279ms)\n✔ movimento reduzido e safe areas fazem parte da fundação (4.865992ms)\n✔ o novo service worker remove caches legados e mantém o chão offline leve (3.271503ms)\n✔ a Home publica metadados canônicos e uma política de conteúdo explícita (0.941684ms)\n✔ o corte público preserva as 322 páginas inventariadas e o domínio oficial (9.615643ms)\n✔ toda referência local declarada pelas páginas públicas existe (1000.028484ms)\n✔ folhas de estilo e módulos não apontam para arquivos removidos (30.911416ms)\n✔ as páginas SEO e o aplicativo compartilham uma única coleção leve de 78 cartas (2.666257ms)\n✔ a ponte PWA pública não reabre a cadeia de módulos legados (0.703341ms)\n✔ o repositório preserva somente as funções ativas sem segredos incorporados (2.35785ms)\n✔ manifesto e chão offline usam somente arquivos existentes (1.644124ms)\n✔ contato manual inclui protocolo e serviço, sem código privado ou dados da cliente (1.240416ms)\n✔ contato sem recibo ou com protocolo inválido permite pedir atendimento sem simular registro (3.145326ms)\n✔ a virada diária obedece à meia-noite de Brasília (13.906925ms)\n✔ a mesma data sempre produz a mesma carta direta (0.314735ms)\n✔ datas e tamanhos inválidos são rejeitados (0.620218ms)\n✔ a chave de persistência é isolada por ciclo (0.141229ms)\n✔ Encontro e Criações possuem sete seções reais e controladores ligados (6.755901ms)\n✔ a Consulta preserva quatro serviços e os quatro valores oficiais (0.802148ms)\n✔ a Consulta reserva um horário real antes de criar o protocolo (1.289408ms)\n✔ Premium não abre cobrança real e mantém os valores canônicos (0.306874ms)\n✔ a Loja possui 21 escolhas únicas e links afiliados transparentes (0.326834ms)\n✔ Música contém somente os dois álbuns oficiais verificados (0.12891ms)\n✔ as 30 skins têm identidade única e miniaturas leves (3.682281ms)\n✔ Conta guarda sessão apenas na aba e nenhum segredo de servidor entra no cliente (2.293394ms)\n✔ Vídeos exige gesto, limita o player e possui estúdio de publicação (0.882837ms)\n✔ links publicados antes do roteador atual entram na realidade correta (208.135027ms)\n✔ todas as 78 cartas produzem essência, tendência, conselho e aprofundamento (144.284303ms)\n✔ carta, ordem, posição e pergunta mudam a leitura com a mesma semente (22.284626ms)\n✔ a Mesa Real considera as 78 cartas e entrega síntese antes do aprofundamento (43.129051ms)\n✔ sinais dos motores mudam o conteúdo interpretado, não apenas metadados (1.076564ms)\n✔ o chão offline inclui recursivamente as dependências da Whit e do roteador (57.0928ms)\n✔ a Home apresenta identidade estruturada e caminhos sem JavaScript (3.354065ms)\n✔ a Biblioteca possui quatorze guias editoriais únicos (1.274827ms)\n✔ as 78 cartas apontam para 78 páginas públicas distintas (0.66893ms)\n✔ conexão travada é abortada e retorna a cópia local (12.750664ms)\n✔ rede disponível atualiza a cópia e libera o temporizador (3.143042ms)\n✔ falha sem cópia retorna erro sem inventar um arquivo (2.332373ms)\n✔ a Escola possui dezessete módulos ordenados e únicos (4.40515ms)\n✔ cada módulo da Escola possui conteúdo real (0.684704ms)\n✔ os módulos de cartas cobrem os Maiores, os quatro naipes e a Corte (0.917458ms)\n✔ sitemaps públicos não incluem duplicatas, páginas ausentes ou bloqueadas (221.117935ms)\n✔ robots permite o rastreamento e declara o sitemap oficial (0.940913ms)\n✔ as cinco tiragens possuem o número correto de posições (0.707627ms)\n✔ uma tiragem revela somente cartas únicas até completar (0.336939ms)\n✔ a Mesa Real usa as 78 cartas em treze por seis (0.231413ms)\n✔ estados corrompidos são recusados e a intenção é limitada (0.195329ms)\n✔ cria um círculo com 78 cartas únicas (0.908986ms)\n✔ revela as 78 cartas sem repetição e termina com segurança (0.349047ms)\n✔ embaralha somente as cartas ocultas e não muda as reveladas (0.860854ms)\n✔ a função de embaralhar não altera a lista recebida (0.135831ms)\n✔ aceita apenas estados íntegros e limita o cursor (0.31741ms)\n✔ as quatro realidades de Sabedoria possuem seções próprias e são ativadas pelo roteador (11.081373ms)\n✔ Diário e Whit permanecem locais e não chamam APIs remotas (1.367924ms)\n✔ ações destrutivas locais exigem confirmação em dois toques (1.221418ms)\n✔ a Biblioteca preserva a ponte para páginas públicas sem duplicar a Orbe (1.70962ms)\n✔ o mapa vivo contém as quinze realidades previstas (1.490997ms)\n✔ toda realidade tem identidade, descrição, sigilo e cor válidos (0.680567ms)\n✔ cada ponta do pentagrama possui ao menos um destino (0.213176ms)\n✔ a reconstrução declara os quatorze destinos como mundos funcionais (0.235889ms)\n✔ as 78 identidades existentes preservam ordem, elemento e orientação (1.261768ms)\n✔ cada carta tem conteúdo editorial próprio e quatro dimensões (0.702801ms)\n✔ a base distingue dor, perda e ruptura de celebração (0.19587ms)\n✔ identificadores desconhecidos e orientação invertida não são reinterpretados silenciosamente (0.712505ms)\n✔ dados editoriais e perfis são imutáveis em profundidade (0.307765ms)\n✔ todas as 15 tiragens existentes têm posições e acesso preservados (1.070033ms)\n✔ a mesma carta em obstáculo e conselho desempenha funções diferentes (0.461654ms)\n✔ inverter posições de Três Tempos altera o papel narrativo (0.846934ms)\n✔ relações são direcionais e identificam esperança, ruptura e clareza (0.360053ms)\n✔ Duas alternativas não viram uma sequência entre os caminhos A e B (3.846389ms)\n✔ Mesa Real tem 6 linhas por 13 casas e não atravessa bordas (4.364381ms)\n✔ tiragem parcial só relaciona posições efetivamente presentes (0.232524ms)\n✔ Mandala liga o centro às casas, sem inventar ordem causal entre elas (0.256199ms)\n✔ naipes, números repetidos, Maiores e corte são contexto correto (2.079418ms)\n✔ entradas incoerentes são recusadas sem criar uma leitura (0.387464ms)\n✔ Carta do Dia não interpreta a data como posição tarológica (0.176231ms)\n✔ novos módulos não importam motores narrativos antigos ou APIs externas (13.408018ms)\n✔ 78 cartas geram textos distintos com história, atitude e aviso simbólico (12.026381ms)\n✔ mesmas entradas preservam texto e seed sem regeneração acidental (2.096223ms)\n✔ carta, posição, pergunta e intenção alteram o conteúdo (1.125035ms)\n✔ todas as tiragens existentes usam o novo núcleo e cobrem suas cartas (17.527616ms)\n✔ Mesa Real mantém 78 cartas e relações espaciais, com capítulos acessíveis (11.279356ms)\n✔ adaptadores aceitam posição atual do Tarot Livre, data diária e Biblioteca (0.949125ms)\n✔ entradas inválidas e idiomas não implementados não acionam fallback (0.41913ms)\n✔ área Whit pede uma mesa antes de inventar detalhes pessoais (0.861835ms)\n✔ área Whit reconhece cartas nomeadas em ordem e evita sorteio implícito (0.68221ms)\n✔ pedido explícito sorteia uma carta e acompanhamento conserva a mesa (0.814576ms)\n✔ nova carta nomeada substitui contexto antigo de forma explícita (0.383998ms)\n✔ acompanhamento no amor muda o enquadramento sem mudar as cartas (0.552208ms)\n✔ pedido explícito de dano imediato interrompe a ficção (0.286564ms)\n✔ pergunta tem assunto e intenção distintos (0.086368ms)\n✔ todos os pontos ativos importam o novo núcleo e utilidades neutras (17.774932ms)\n✔ 78 cartas recebem meditação, título, gesto e pergunta próprios, sem lacunas (29.831147ms)\n✔ conteúdo editorial e entradas são imutáveis e não alteram as cartas (11.454955ms)\n✔ rever o dia convida observação sem exigir confirmação da carta (7.041743ms)\n✔ Morte, Torre, Diabo e Lua mantêm cuidados específicos sem previsão literal (4.626298ms)\n✔ conteúdo diário não aparece nas outras modalidades nem na Biblioteca (0.438088ms)\n✔ snapshot novo guarda metadado editorial e sobrevive a recarga sem regeneração (3.085277ms)\n✔ snapshot anterior válido continua intacto mesmo sem metadado diário (0.543254ms)\n✔ snapshot vazio ou com botão sem conteúdo é reconstruído para a mesma carta (1.367303ms)\n✔ gerador inválido não grava um snapshot incompleto (0.720887ms)\n✔ a meia-noite de Brasília muda o ciclo em viradas de mês e de ano (24.274462ms)\n✔ índice diário permanece determinístico e direto por um ano completo (66.589998ms)\n✔ revelar, reler e renderizar preservam carta, leitura e uma única geração (7.793436ms)\n✔ reler exatamente após a virada limpa a leitura anterior e aguarda o toque do novo dia (7.177695ms)\n✔ o salvamento indisponível é informado na tela e a leitura permanece na aba (2.520722ms)\n✔ um dia previamente revelado em outra sessão é renderizado após a virada (4.420523ms)\n✔ contexto de conversa 1.3.0 continua válido depois de atualizar o gateway (5.423028ms)\n✔ o service worker inclui o conteúdo diário e a versão nova, com atualização ao retomar a aba (14.847317ms)\n✔ o grafo ativo da aplicação não importa nenhum motor antigo (55.737244ms)\n✔ o cache inicial não inclui os 23 módulos aposentados (9.11365ms)\n✔ geradores de Arbítrio foram desativados; utilidade de hash continua disponível (0.591125ms)\n✔ as duas fontes de Arbítrio não conservam bancos de histórias ou motor do Amor (1.204783ms)\n✔ o acesso contextual à Whit não muda as cinco intenções do menu (6.754629ms)\n✔ o primeiro controle é a história completa, com grupos recolhidos para dimensões e capítulos (1.592518ms)\n✔ o clique abre o conteúdo correto e marca só o botão escolhido (1.284742ms)\n✔ re-renderizar a mesma leitura conserva os elementos e o aprofundamento aberto (1.343779ms)\n✔ quando o texto muda, o renderer substitui os controles e fecha a resposta anterior (1.352742ms)\n✔ uma leitura sem aprofundamento não deixa botões vazios (1.420813ms)\n✔ o CSS local define tamanho de toque, coluna móvel e quebra de texto (12.944611ms)\n✔ a essência da Cruz Celta muda ao trocar situação e obstáculo (8.99206ms)\n✔ a essência da Cruz Celta considera o papel das posições, não só o conjunto (4.646828ms)\n✔ 40 cenários de tiragens e temas têm saída íntegra, sem textos vazios (54.913735ms)\n✔ o conselho e a história não prometem resultado certo ou revelam fatos privados (4.226236ms)\n✔ instalação prepara 59 recursos e só conclui após o cache (40.871229ms)\n✔ todos os recursos públicos precacheados respondem offline, inclusive imagens e ícones (126.728262ms)\n✔ todos os 59 caminhos com v usam a cópia instalada mesmo sem visita anterior (79.536943ms)\n✔ entrada app.js e estilos versionados não dependem de aquecer outra chave de cache (17.462809ms)\n✔ fotografia, textura e thumbnail da Orbe são recuperadas como arquivos completos (11.391051ms)\n✔ ícones do manifesto versionados participam do mesmo núcleo offline (13.656475ms)\n✔ parâmetro diferente de v não é removido para encontrar uma cópia (9.351953ms)\n✔ tokens e cabeçalho Authorization continuam fora do tratamento público (8.106369ms)\n✔ arquivos fora do núcleo não ganham cópia por semelhança do nome (10.301538ms)\n✔ cartas não visitadas continuam ausentes, sem fingir baralho inteiro offline (22.437252ms)\n✔ carta visitada é preservada para acesso posterior sem rede (42.598395ms)\n✔ versões públicas diferentes compartilham uma única chave do arquivo (7.473923ms)\n✔ canonicalização funciona quando o site está numa subpasta (30.653595ms)\n✔ vazio ou repetido, o parâmetro v continua sendo apenas versão pública (37.58864ms)\n✔ auditoria confere inventário, imports e recursos reais sem declarar homologação física (23.850444ms)\n✔ auditoria incompleta retorna pendências, nunca uma aprovação presumida (3.482945ms)\n✔ resumo reconhece saída TAP e spec sem inventar contagens ausentes (0.472088ms)\n✔ as dez casas da Cruz Celta contribuem à síntese, conselho e capítulo (14.188652ms)\n✔ a Cruz Celta relaciona as nove ligações reais sem perder a divisão das dez funções (1.323219ms)\n✔ trocar base e passado conserva as cartas e muda o papel simbólico nas raízes (1.461644ms)\n✔ ambiente e expectativas não são tratados como conhecimento da vida alheia (0.690372ms)\n✔ a Cruz Celta parcial não antecipa direção ou capítulos ocultos (0.440893ms)\n✔ somente a direção revelada continua parcial e não fabrica uma base (0.847404ms)\n✔ as seis linhas cobrem 78 cartas e 72 pares horizontais reais (10.502326ms)\n✔ o capítulo entre linhas percorre 65 pares e todas as 13 colunas (18.91657ms)\n✔ 72 horizontais e 65 verticais cobrem exatamente as 137 vizinhanças (14.497851ms)\n✔ cada uma das 78 posições altera o corpo integrado e o capítulo de sua linha (625.291527ms)\n✔ trocar cartas intermediárias preservando as pontas muda relações horizontais e verticais (13.949889ms)\n✔ reposicionar linhas muda a síntese espacial mesmo com o mesmo baralho completo (14.113972ms)\n✔ o centro considera apenas as duas casas geométricas reveladas (7.504859ms)\n✔ a Mesa Real esparsa não inventa cartas, linhas ou conexões através de lacunas (0.541722ms)\n✔ uma carta sem vizinhas oferece observação sem conselho espacial inventado (0.314094ms)\n✔ destaques e atitudes citam pares existentes sem transformar um deles em autoridade (9.099088ms)\n✔ 24 ordens conservam textos completos e todos os capítulos abaixo de 18 mil caracteres (176.839663ms)\n✔ a releitura espacial é determinística, imutável e não altera a ordem recebida (14.336812ms)\n✔ contexto 1.5.0 conserva todas as cartas ao pedir aprofundamento (1.895947ms)\n✔ o controlador de aprofundamento entrega o texto vertical inteiro sem cortá-lo (26.076289ms)\n✔ as quinze modalidades têm guias, perguntas e acesso preservados (1.635731ms)\n✔ cada guia entrega síntese, sentido da modalidade e atitude integrados ao texto (28.701424ms)\n✔ grupos específicos cobrem todas as posições das treze modalidades sem capítulos espaciais (2.260626ms)\n✔ mudar qualquer carta altera a interpretação do método nas treze modalidades (24.178289ms)\n✔ duas alternativas mantêm potência e custo próprios, sem vencedor automático (0.535002ms)\n✔ mudar potência de A altera sua seção, preservando a seção específica de B (0.413071ms)\n✔ Dois Caminhos parcial não inventa a potência ou o desafio de B (2.078507ms)\n✔ Vínculo distingue percepção, evidência e informação desconhecida (0.304231ms)\n✔ Amor não transforma a casa da outra presença em acesso a sentimentos privados (0.509564ms)\n✔ Trabalho aproxima desafio e recurso em vez de prometer oportunidade (0.402506ms)\n✔ Recursos pedem verificar condições reais, sem previsão de ganho (0.563654ms)\n✔ Sombra e Cura respeitam apoio humano e não diagnosticam causas ocultas (0.706455ms)\n✔ ciclo usa meses simbólicos e não cria pontes por cima de posições ocultas (0.258713ms)\n✔ mandala conserva relações com o centro e não cria causalidade entre casas laterais (0.423547ms)\n✔ Árvore e Propósito não fixam missão nem identidade predestinada (0.413573ms)\n✔ a rede de cada método contém somente posições válidas e não tem pares duplicados (0.275628ms)\n✔ todas as modalidades parciais preservam apenas posições presentes (1.546439ms)\n✔ quinze métodos em oito ordens mantêm texto íntegro, determinismo e limite de conversa (179.240101ms)\n✔ Carta do Dia, Biblioteca e Tarot Livre não recebem o guia de modalidade (0.911609ms)\n✔ contexto 1.4.0 conserva mesa e o cache recebe a revisão das tiragens (12.30201ms)\n✔ cache cheio não descarta uma resposta nova de código (8.042826ms)\n✔ CacheStorage negado não bloqueia rede disponível (1.922846ms)\n✔ cache de imagem cheio ainda entrega a imagem recebida (3.608081ms)\n✔ falha ao ler imagem do cache tenta a rede (1.926091ms)\n✔ erro temporário 503 usa cópia preservada quando existe (2.373343ms)\n✔ 503 sem cópia preserva a resposta de erro do servidor (1.816239ms)\n✔ 404 e 403 não viram respostas antigas de sucesso (2.802107ms)\n✔ rede indisponível e cache negado resultam em erro explícito (1.676462ms)\n✔ respostas privadas ou no-store não são gravadas no cache (3.372412ms)\n✔ requisições autenticadas, externas, POST e endpoints privados não são interceptados (2.112307ms)\n✔ arquivo público comum continua elegível para cache (1.480451ms)\n✔ lista de foco inclui link e exclui nós ocultos, inertes ou desabilitados (1.017486ms)\n✔ Tab da última opção volta ao primeiro link do diálogo (0.273976ms)\n✔ Shift+Tab do primeiro link volta ao último destino (0.374203ms)\n✔ foco que escapou do diálogo é recolhido sem ativar uma opção (0.191854ms)\n✔ teclas comuns e diálogos sem controles não são capturados (0.16862ms)\n✔ resolver preserva arquivo e remove fragmento e versão da URL (1.173777ms)\n✔ verificações substitutas mantêm todos os grupos das duas fontes anteriores (30.048308ms)\n✔ executor inclui todos os outros testes antigos e os novos testes da Whit (1.82378ms)\n✔ primeiro toque logo após iniciar não é confundido com toque duplo (1.340755ms)\n✔ dois toques próximos acionam abertura uma única vez e cancelam toque simples (4.705345ms)\n✔ Orbe não agenda pintura em aba oculta, fora da vista ou destruída (0.616122ms)\n✔ fallback preserva fotografia e encerra pintura sem retirar interação da Orbe (0.601871ms)\n✔ CSP permanece igual à base e a leitura não desativa zoom (8.031027ms)\n✔ menu captura rolagem antes de fixar a página e restaura sem rolagem suave (1.72291ms)\n✔ mesmas cartas e assunto afetivo distinguem confiança, retorno, data e sentimento privado (11.488225ms)\n✔ espiritualidade acolhe significado sem confirmar telepatia nem vínculo recíproco (1.124785ms)\n✔ saúde não produz diagnóstico nem manda suspender tratamento (3.454033ms)\n✔ luto e cansaço recebem acolhimento e gestos diferentes (0.678194ms)\n✔ cada posição das mesas de 2 a 13 cartas contribui ao texto, inclusive cartas intermediárias (42.83169ms)\n✔ trocar funções de posições altera sentido com o mesmo conjunto (0.51978ms)\n✔ Dois Caminhos não cria relação causal entre as alternativas (0.960532ms)\n✔ acompanhamento muda foco sem mudar cartas, posições e semente, incluindo contexto 1.2.0 (2.578657ms)\n✔ snapshot diário anterior não é reescrito pela nova voz (1.652186ms)\n✔ todas as modalidades em quatro ordens conservam capítulos, completude e limite de conversa (63.455148ms)\n✔ pergunta com marcação não é reproduzida como texto de saída nem vira instrução do motor (0.462825ms)\n✔ cache recebeu versão própria para atualizar os módulos, mantendo o mesmo núcleo (13.837893ms)\n✔ identidade desconhecida recolhe dados e impede gravação (1.626938ms)\n✔ legado pertence ao visitante; A, B e visitante permanecem separados (0.299674ms)\n✔ remover rascunho de visitante não ressuscita o legado (0.192234ms)\n✔ cópia explícita preserva conflitos, visitante e dados de outra conta (1.031607ms)\n✔ exportação permite memória e exclui tokens, senha e chaves de terceiros (0.762379ms)\n✔ apagamento remove só o perfil atual; apagar visitante remove legado e versões novas (0.327685ms)\n✔ falhas de gravação e exclusão são informadas e não misturam perfis (0.254957ms)\n✔ envelope corrompido e nomes inválidos não executam nem exportam conteúdo estranho (0.223962ms)\n✔ diário, chat, Escola, dia, tiragens e sequências usam chaves permitidas (0.199686ms)\n✔ todas as 15 tiragens completas preservam a leitura integral após recarregar (105.438042ms)\n✔ Celta e Mesa Real preservam todos os capítulos e a contribuição das cartas (54.104136ms)\n✔ tiragem parcial, carta repetida e contexto inválido não entram no arquivo (0.480651ms)\n✔ pergunta, ordem e semente distinguem consultas; as oito mais recentes são preservadas (110.076288ms)\n✔ caches de sessões recriados não transportam leituras da conta A para B (3.44511ms)\n✔ quota insuficiente mantém a tiragem temporária e informa persisted false (15.454857ms)\n✔ arquivo inválido não é interpretado como consulta válida (0.247546ms)\n✔ Whit cancela uma resposta pendente quando o perfil muda (10.659718ms)\n✔ Diário troca entradas e rascunho sem sobrescrever o texto anterior (18.000025ms)\n✔ Escola preserva progresso por conta e abre o módulo da carta (2.892592ms)\n✔ uma sessão armazenada não libera identidade antes da verificação remota (2.415947ms)\n✔ saída limpa a identidade imediatamente e resposta antiga não reabre conta (1.483897ms)\n✔ login B vence restauração A atrasada sem revelar dados A (1.49325ms)\n✔ servidor recusando a sessão recolhe identidade e descarta tokens (2.683903ms)\n✔ integração ativa injeta armazenamento em todos os controladores privados (1.026729ms)\n✔ foco repetido não duplica restauração nem consome duas vezes o refresh token (1.41891ms)\n✔ refresh token atrasado depois da saída não recria uma sessão (1.352943ms)\n✔ erro de quota no Diário preserva texto e repetir salvamento não duplica a entrada (1.49336ms)\n✔ reflexão aguarda identidade confirmada antes de escrever um rascunho (1.117594ms)\n✔ tentativa de trocar conta não deixa token antigo reaparecer após falha de login (1.414304ms)\n✔ Whit mantém aviso visível de quota mesmo após a resposta da consulta (1.204553ms)\n✔ reler o dia não chama novamente o gerador (4.793926ms)\n✔ atualizar o motor ou recarregar preserva a história diária já guardada (1.105948ms)\n✔ um novo ciclo tem chave e leitura próprias (2.190974ms)\n✔ o limite do ciclo é a meia-noite de Brasília (11.817473ms)\n✔ JSON diário corrompido é recuperado sem inventar uma carta (13.012672ms)\n✔ armazenamento negado mantém a história durante a sessão e informa limitação (1.899522ms)\n✔ a sequência inteira conserva a ordem de todas as cartas (1.014332ms)\n✔ reabrir a mesma sequência não duplica o histórico nem chama o motor (0.801847ms)\n✔ adicionar carta cria outra leitura sem apagar a anterior (1.39826ms)\n✔ nova pergunta preserva cartas e cria uma leitura identificável (0.970036ms)\n✔ histórico é limitado a oito leituras e sobrevive ao recarregamento (7.719135ms)\n✔ a identidade da sequência depende da ordem e não do cursor da interface (0.118726ms)\n✔ leituras não alteram o conjunto recebido nem criam cartas repetidas (0.583794ms)\n✔ novos controles e leitura diária usam as sessões sem regeneração automática (10.351773ms)\n✔ a história anterior é marcada como anterior quando a mesa ou pergunta muda (0.521983ms)\n✔ o cache offline inclui o novo módulo (2.981824ms)\n✔ Cruz Celta tem três capítulos que cobrem as dez posições (10.064828ms)\n✔ as raízes distinguem intenção, base, passado e futuro sem listar nomes de cartas (4.188129ms)\n✔ a direção integra postura, ambiente, expectativas e gesto (4.065248ms)\n✔ trocar base e passado altera a história e o capítulo das raízes (1.389487ms)\n✔ Mesa Real possui seis linhas, centro e relações verticais (14.487846ms)\n✔ os seis capítulos de linha cobrem todas as 78 identidades sem repetição (10.041864ms)\n✔ centro geométrico usa somente as duas casas centrais (16.131493ms)\n✔ um capítulo vertical conecta casas separadas por 13, sem salto de borda (12.943149ms)\n✔ uma mudança numa linha altera seu capítulo, mantendo as outras linhas (24.263605ms)\n✔ tiragens parciais não criam capítulos com cartas ocultas (1.19525ms)\n✔ Cruz Celta parcial não inventa o capítulo final (0.441414ms)\n✔ cada botão de capítulo abre um texto real e o aprofundamento continua separado (8.588353ms)\n✔ mesmas cartas, posições e seed conservam os capítulos (14.652468ms)\n✔ outras experiências continuam com a mesma voz sem capítulos extras (0.566308ms)\n✔ profundidade completa cabe no limite da conversa da Whit (7.378392ms)\n✔ cache e núcleo incluem o adaptador novo (6.490037ms)\n✔ reler uma tiragem não renova a semente narrativa (0.784591ms)\n✔ a voz produz narrativa extensa e essência separada para as 78 cartas (14.742112ms)\n✔ a história preserva seis ou mais parágrafos sem repetir parágrafos inteiros (3.241287ms)\n✔ a narrativa principal não lista nomes e definições das cartas (0.475694ms)\n✔ a relação Estrela, Torre e Sol conserva tensão e clareza, sem positividade forçada (0.431409ms)\n✔ troca de carta, pergunta, intenção e posição muda a história (1.013229ms)\n✔ as variações de seed mudam a voz sem mudar o conselho ou tema (2.438269ms)\n✔ amor, mente e espiritualidade mudam conforme a carta e não são só metadados (0.402926ms)\n✔ cada aprofundamento pertence ao conteúdo da história principal (0.308056ms)\n✔ o conselho concretiza a direção sem prometer resultados (0.333093ms)\n✔ tema amor aborda reciprocidade sem declarar pensamentos privados (0.875246ms)\n✔ a transparência simbólica abre o texto completo sem virar sua biografia (0.40534ms)\n✔ reflexões finais não são sempre iguais entre cartas (3.745495ms)\n✔ o gateway preserva a determinabilidade mesmo com voz variada (1.229119ms)\n✔ a conversa continua uma mesa da versão anterior sem sortear outra carta (1.541582ms)\n✔ uma intenção nova no acompanhamento é incorporada à pergunta original (0.74335ms)\n✔ textos da Whit cabem no limite de mensagem ampliado e não são cortados em quatro mil caracteres (22.837706ms)\n✔ núcleo e cache carregam a voz nova sem importar o compositor antigo (1.28323ms)\n✔ fragmentos de junção não expõem construções de artigo quebradas (6.290301ms)\nℹ tests 302\nℹ suites 0\nℹ pass 302\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1574.650233\n",
+  "testErrorOutput": "",
+  "runtime": "v24.22.3"
+}

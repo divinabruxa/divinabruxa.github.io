@@ -1,0 +1,142 @@
+{
+  "stage": 8,
+  "totalStages": 8,
+  "date": "2026-11-29",
+  "baseCommit": "6d7629d310cb28e3753c484d3cb6695749773215",
+  "branch": "work/verdade-da-orbe-etapa-8",
+  "status": "Candidata preparada; validação técnica aprovada; homologação real e publicação pendentes.",
+  "publishedByAssistant": false,
+  "readyToLaunch": false,
+  "physicalValidation": "not_verified",
+  "implementationAndTestFiles": [
+    {
+      "name": "app.js",
+      "bytes": 64169,
+      "sha256": "bce214dd604111bf7c8a9603c2e1bfa8b1883fd5fe63c37415c048ecc6a950cd",
+      "syntaxPassed": true,
+      "action": "replace"
+    },
+    {
+      "name": "index.html",
+      "bytes": 35368,
+      "sha256": "1cd245e2c280e053d004ac2d62725ac5af8a9540bab630bac4eef0b74e4632cd",
+      "syntaxPassed": null,
+      "action": "replace"
+    },
+    {
+      "name": "sw.js",
+      "bytes": 5307,
+      "sha256": "4cab3df6b1b2d41a410411bd6c64a5d0ec03827d5aa418f9b0182b1e2dfb416c",
+      "syntaxPassed": true,
+      "action": "replace"
+    },
+    {
+      "name": "package.json",
+      "bytes": 227,
+      "sha256": "2894909830089d23020180d05a43fadda9dd1018e64e1c5dcf56bc39145d6993",
+      "syntaxPassed": null,
+      "action": "replace"
+    },
+    {
+      "name": "orbe-validar-lancamento-v8.mjs",
+      "bytes": 4484,
+      "sha256": "691bd4d72d6a6a5ed2da4d6099d5ead0348f308048404dfb11640d809f327687",
+      "syntaxPassed": true,
+      "action": "add"
+    },
+    {
+      "name": "whit-alma-divina-lancamento-etapa8.test.mjs",
+      "bytes": 7323,
+      "sha256": "300fb10e5e89b1b65f54a6902fd973718cbc2bc81ebc669ddf9b5c9f6379e3a1",
+      "syntaxPassed": true,
+      "action": "add"
+    }
+  ],
+  "documents": [
+    {
+      "name": "DIVINA-BRUXA-ETAPA8-RETORNO.zip",
+      "bytes": 27906,
+      "sha256": "72b86f72b3a24b5a4818c9ca0eb81483a84a6bb729c2fd872f3580bd21be2ca5"
+    },
+    {
+      "name": "ORBE-ETAPA8-ANTES-DO-LANCAMENTO.md",
+      "bytes": 2276,
+      "sha256": "b820f7b350afb0b49242eab04f178dcf9cdee2b74743ae7c4b3ea52d2e6625b1"
+    },
+    {
+      "name": "ORBE-ETAPA8-CACHE.json",
+      "bytes": 3822,
+      "sha256": "ca89331bf0834b9bf4e051d7fcaa7ddbe2dd2838a11e3a9fa4e5ab3a440d526d"
+    },
+    {
+      "name": "ORBE-ETAPA8-COMPARACOES.json",
+      "bytes": 78237,
+      "sha256": "e0509ee1611676ae242ea446febd38233b7999c36aa1acb630a0374aebe638f6"
+    },
+    {
+      "name": "ORBE-ETAPA8-INTERFACE.json",
+      "bytes": 3208,
+      "sha256": "cfac9f3c300301b4658e4163311a7a5dc3cd04c929e54160336f3b69bbaab160"
+    },
+    {
+      "name": "ORBE-ETAPA8-TESTES-BASE.txt",
+      "bytes": 24754,
+      "sha256": "6190a569ea4c86340db4a969cb77820862db03f958b0fa4cecbfbf1ab3b066c1"
+    },
+    {
+      "name": "ORBE-ETAPA8-TESTES-GERAIS.txt",
+      "bytes": 26079,
+      "sha256": "b5d2cfb69b86d2bd11227d5b51c9fa4bd9c1a870332fa7fee869df0bd3c71f7b"
+    },
+    {
+      "name": "ORBE-ETAPA8-TESTES-NOVOS.txt",
+      "bytes": 1659,
+      "sha256": "b4ff15885ab1b70b38a734565f67065415f35b1f069271b8d306d275d01cb958"
+    },
+    {
+      "name": "ORBE-ETAPA8-VALIDACAO.json",
+      "bytes": 36105,
+      "sha256": "a1d5cb393164f148557533d44a8ef6626e6f1a165db443b9d26df77cd8f959fd"
+    },
+    {
+      "name": "ORBE-INSTALAR-ETAPA8.txt",
+      "bytes": 2745,
+      "sha256": "dfe0f3865fea86e07f83e0a2b49ab822886177b0ef6198d92eddb07fde647a40"
+    },
+    {
+      "name": "ORBE-MACROETAPA-8.md",
+      "bytes": 8816,
+      "sha256": "7334eaa8c0a24433eaf97ff00d53c76c436b6e1a028eec80ada2a7708a794d8c"
+    }
+  ],
+  "checks": {
+    "general": {
+      "tests": 302,
+      "passed": 302,
+      "failed": 0,
+      "exitCode": 0
+    },
+    "newTests": 17,
+    "baseline": {
+      "tests": 285,
+      "passed": 285,
+      "failed": 0
+    },
+    "staticChecksPassed": true,
+    "offlineResources": 59,
+    "offlineBytes": 1346689,
+    "publicPages": 322,
+    "narrativeComparisons": 175,
+    "unchangedCriticalFiles": 38,
+    "unchangedPublicHtml": 321,
+    "orbUnchangedFromStage7": true,
+    "diffWhitespacePassed": true
+  },
+  "limitations": [
+    "Testes offline em Node não substituem modo avião real.",
+    "Sem iPhone/Safari, VoiceOver ou PWA instalado reais.",
+    "Sem login ou autorização Premium reais.",
+    "Sem métricas reais de FPS/Lighthouse ou auditoria externa.",
+    "Memória permanece local sem criptografia e sem sincronização em nuvem."
+  ]
+}
