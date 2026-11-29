@@ -1,0 +1,187 @@
+{
+  "baseline": "cd907c2",
+  "gateway": "alma-divina-1.4.0",
+  "voice": "1.3.0",
+  "dailyContent": "1.0.0",
+  "files": [
+    {
+      "name": "app.js",
+      "bytes": 58985,
+      "sha256": "1832dd33408067ca17de9ff824612de0768340790bf2ec01b52edc43a6260e99",
+      "syntaxPassed": true
+    },
+    {
+      "name": "sw.js",
+      "bytes": 3338,
+      "sha256": "c24157b410a101720d572a98ec7da439f0a4ac120663602ebae5c60c884e44d6",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-core-v1.js",
+      "bytes": 8791,
+      "sha256": "0008f9011f26714132e32826af034c79be27729d9a86f064decb1be7fee867ba",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-voz-v1.js",
+      "bytes": 31649,
+      "sha256": "3c8401c391565350ecbe2b340c497a16fddb6a7aaa88facc26aeef47045039f2",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-sessoes-v1.js",
+      "bytes": 4725,
+      "sha256": "0e8c4bb19c291526de54b3d1fb7df19d2c5c8534ad09ef6d520c8c82a63aa9bd",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-carta-do-dia-conteudo-v1.js",
+      "bytes": 48736,
+      "sha256": "24fea5e953393ab450a05d96d9726f8d6f3ffd1ae688560dbe1580d470b27b08",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-voz.test.mjs",
+      "bytes": 5819,
+      "sha256": "7212ba2148c8a8bb3c65850056aa0844d62a65c76079d23c27dbae182361f5ea",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-tiragens.test.mjs",
+      "bytes": 5338,
+      "sha256": "0f9d894b97966a09f9b26ccc239ce270a06318e046bc57d60120f5440516e9c3",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-orbe-etapa2.test.mjs",
+      "bytes": 6898,
+      "sha256": "32e6421d0294f2e3d2fb6c559020fafe1aa31b87a546485ae69ec347c34093a5",
+      "syntaxPassed": true
+    },
+    {
+      "name": "whit-alma-divina-dia-etapa3.test.mjs",
+      "bytes": 10912,
+      "sha256": "697d53b9cb8ce389919d4f95bc4bdb7e45ee2fdd6f19b173b496408af8b7757a",
+      "syntaxPassed": true
+    }
+  ],
+  "cards": 78,
+  "minimumStoryWords": 528,
+  "maximumCompleteCharacters": 3591,
+  "nonDailyRegression": [
+    {
+      "id": "conselho",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "tres-tempos",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "dois-caminhos",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "cruz-celta",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "mesa-real",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "amor-relacao",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "vinculo-percepcoes",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "trabalho-vocacao",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "dinheiro-recursos",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "sombra-integracao",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "ciclo-12-meses",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "mandala-ano",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "arvore-da-vida",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "proposito-caminho",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    },
+    {
+      "id": "cura-emocional",
+      "sameStory": true,
+      "sameEssence": true,
+      "sameCounsel": true
+    }
+  ],
+  "specificTests": {
+    "total": 127,
+    "pass": 127,
+    "fail": 0
+  },
+  "generalTests": {
+    "total": 190,
+    "pass": 186,
+    "fail": 4,
+    "failuresPreexisting": true
+  },
+  "browserQA": {
+    "oldSnapshotPreserved": true,
+    "newReadingObserved": true,
+    "eveningReflectionOpened": true,
+    "rereadObserved": true,
+    "reloadPreserved": true,
+    "storageNamespaceFixture": true
+  },
+  "limitations": [
+    "Chrome remoto e prévia local, sem publicação.",
+    "Virada de mês/ano e falha de armazenamento verificadas em modelo de controlador, não com relógio de iPhone real.",
+    "Memória permanece local e não isolada por conta; integração é a etapa 6."
+  ]
+}

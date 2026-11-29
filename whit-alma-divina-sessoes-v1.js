@@ -3,13 +3,14 @@ import { whitCard } from './whit-alma-divina-base-v1.js';
 import { whitHash } from './whit-alma-divina-utils-v1.js';
 const DAILY_PREFIX='divina-bruxa.whit.daily.snapshot.v1.';
 const ARCHIVE_KEY='divina-bruxa.whit.tarot.sequence.history.v1';
-const FIELDS=['title','essence','paragraphs','story','closing','heartline','whisper','tendencyText','counselText','depthOptions','depthResponses','signature','version','scope','spreadId','topic','intent','seed','consultationContext','symbolicNotice','provenance','engineProfile'];
+const FIELDS=['title','essence','paragraphs','story','closing','heartline','whisper','tendencyText','counselText','depthOptions','depthResponses','signature','version','scope','spreadId','topic','intent','seed','consultationContext','symbolicNotice','provenance','engineProfile','dailyProfile'];
 const freeze=v=>{if(v&&typeof v==='object'&&!Object.isFrozen(v)){Object.values(v).forEach(freeze);Object.freeze(v);}return v;};
 function compact(reading){
   if(!reading?.title||!reading?.essence||!reading?.depthResponses?.complete)throw new TypeError('Leitura incompleta.');
   return freeze(JSON.parse(JSON.stringify(Object.fromEntries(FIELDS.filter(k=>reading[k]!==undefined).map(k=>[k,reading[k]])))));
 }
-function validReading(reading,ids){return reading&&typeof reading.title==='string'&&typeof reading.essence==='string'&&typeof reading.story==='string'&&Array.isArray(reading.depthOptions)&&reading.depthOptions.every(o=>typeof o.key==='string'&&typeof o.label==='string')&&typeof reading.depthResponses?.complete==='string'&&Array.isArray(reading.consultationContext?.canonicalIds)&&JSON.stringify(reading.consultationContext.canonicalIds)===JSON.stringify(ids);}
+const nonempty=v=>typeof v==='string'&&v.trim().length>0;
+function validReading(reading,ids){return reading&&['title','essence','story'].every(key=>nonempty(reading[key]))&&Array.isArray(reading.depthOptions)&&reading.depthOptions.every(o=>o&&nonempty(o.key)&&nonempty(o.label)&&nonempty(reading.depthResponses?.[o.key]))&&nonempty(reading.depthResponses?.complete)&&Array.isArray(reading.consultationContext?.canonicalIds)&&JSON.stringify(reading.consultationContext.canonicalIds)===JSON.stringify(ids);}
 function canonical(cards){
   if(!Array.isArray(cards)||cards.length<1||cards.length>78)throw new TypeError('Revele de 1 a 78 cartas.');
   const ids=cards.map(c=>{const card=whitCard(c);if(!card)throw new TypeError('Carta inválida.');return card.canonicalId;});
@@ -37,6 +38,7 @@ export function createWhitSessions(storage){
       const saved=parse(key,150000);
       if(saved?.dateKey===dateKey&&saved.canonicalId===id&&validReading(saved.reading,[id]))return freeze({...saved,persisted:durable.get(key)??true});
       const reading=compact(generate({cards:[card],scope:'carta-do-dia',positions:[dateKey],seed:seed||whitHash(dateKey+':'+id).toString(16)}));
+      if(!validReading(reading,[id]))throw new TypeError('Conteúdo diário inválido.');
       const record={dateKey,canonicalId:id,reading};const persisted=write(key,JSON.stringify(record));
       return freeze({...record,persisted});
     },

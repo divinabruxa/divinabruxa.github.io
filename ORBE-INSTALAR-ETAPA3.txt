@@ -1,0 +1,39 @@
+DIVINA BRUXA — A VERDADE DA ORBE — MACROETAPA 3 DE 8
+
+Base: repositório divinabruxa/divinabruxa.github.io com a etapa 2 já instalada (cd907c2).
+Extraia o ZIP. Todos os arquivos estão soltos, sem pastas.
+
+Envie juntos à raiz do mesmo repositório:
+NOVOS:
+- whit-carta-do-dia-conteudo-v1.js
+- whit-alma-divina-dia-etapa3.test.mjs
+SUBSTITUIÇÕES:
+- app.js
+- sw.js
+- whit-alma-divina-core-v1.js
+- whit-alma-divina-voz-v1.js
+- whit-alma-divina-sessoes-v1.js
+- whit-alma-divina-voz.test.mjs
+- whit-alma-divina-tiragens.test.mjs
+- whit-alma-divina-orbe-etapa2.test.mjs
+
+Não altere index.html. Não adicione os testes como scripts da página.
+Os arquivos ORBE-* são documentação e evidências que também podem ficar na raiz.
+
+Aguarde o GitHub Pages concluir a publicação e reabra o site online para atualizar os arquivos. Uma aba já carregada pode precisar ser fechada e reaberta.
+
+IMPORTANTE: a leitura de hoje já salva permanece igual. Esse comportamento protege sua consulta e não indica falha da instalação. O novo texto aparecerá em ciclos ainda não salvos. Não apague dados do navegador: isso pode apagar Diário, preferências e histórico locais.
+
+Verifique:
+1. Carta do Dia -> toque na Orbe.
+2. Abra a consulta completa e Dimensões da reflexão.
+3. Em leituras novas, confira Rever meu dia.
+4. Releia e recarregue: carta e leitura devem permanecer iguais nesse ciclo.
+5. O aviso deve dizer se a leitura foi salva ou se está mantida somente na aba.
+
+Testes com Node 20+:
+node --test whit-alma-divina-*.test.mjs
+npm test
+Resultado desta entrega: 127 específicos aprovados; suíte geral com 186 aprovados e as mesmas quatro falhas anteriores documentadas, em 190 testes.
+
+A implementação foi testada em prévia Chrome e em testes automatizados. Não foi publicada pela assistente nem testada em iPhone real nesta etapa. O lançamento geral continua previsto para a etapa 8.

@@ -1,7 +1,8 @@
 /** Voz editorial de Whit: imagens declaradamente fictícias, sustentadas pela análise do Tarot. */
 import { SYMBOLIC_NOTICE, WHIT_THEME_AXES } from './whit-alma-divina-base-v1.js';
 import { whitHash, normalizeWhitText } from './whit-alma-divina-utils-v1.js';
-export const WHIT_VOICE_VERSION='1.2.0';
+import { DAILY_CARD_CONTENT, DAILY_CONTENT_VERSION } from './whit-carta-do-dia-conteudo-v1.js';
+export const WHIT_VOICE_VERSION='1.3.0';
 const lower=s=>s.charAt(0).toLocaleLowerCase('pt-BR')+s.slice(1);
 const sentence=s=>/[.!?]$/.test(s)?s:s+'.';
 const unique=list=>[...new Set(list.filter(Boolean))];
@@ -112,6 +113,8 @@ export function writeWhitNarrative({layout,topic='general',intent='understanding
   if(!layout?.contexts?.length)throw new TypeError('A voz precisa de uma análise válida.');
   const ordered=[...layout.contexts].sort((a,b)=>a.position.index-b.position.index);
   const opening=ordered[0];
+  const daily=layout.spreadId==='carta-do-dia'?DAILY_CARD_CONTENT[opening.card.name]:null;
+  if(layout.spreadId==='carta-do-dia'&&!daily)throw new Error('Carta sem conteúdo diário.');
   const tension=ordered.find(c=>['challenge','cost','hopeFear'].includes(c.position.role))||ordered.find(c=>c.card.themes.some(t=>['ruptura','conflito','dor','incerteza','apego'].includes(t)))||opening;
   const direction=ordered.find(c=>['synthesis','counsel'].includes(c.position.role))||ordered.at(-1);
   const frame=TOPICS[topic]||TOPICS.general;
@@ -122,7 +125,7 @@ export function writeWhitNarrative({layout,topic='general',intent='understanding
   const orderedLinks=layout.links.filter(l=>l.kind==='transition');
   const relations=unique([primary?.narrative,...orderedLinks.map(l=>l.narrative)]).slice(0,ordered.length>5?4:2);
   const scenePrefix=pick(['Imagine','Como cena simbólica, imagine','A história pode ser vista assim: imagine'],seed,'scene');
-  const intro=`${scenePrefix} ${motif.place}. Nessa paisagem, ${lower(opening.card.scene)}. ${role} ${motif.image.charAt(0).toLocaleUpperCase('pt-BR')+motif.image.slice(1)}. A força que dá início à passagem é ${opening.card.strength}; ela precisa encontrar uma forma que possa ser vivida, não apenas desejada.`;
+  const intro=daily?`${scenePrefix} ${motif.place}. ${daily.meditation}`:`${scenePrefix} ${motif.place}. Nessa paisagem, ${lower(opening.card.scene)}. ${role} ${motif.image.charAt(0).toLocaleUpperCase('pt-BR')+motif.image.slice(1)}. A força que dá início à passagem é ${opening.card.strength}; ela precisa encontrar uma forma que possa ser vivida, não apenas desejada.`;
   const shadowPrefix=pick(['O contraste aparece no risco de','A parte delicada desta imagem é','O fio pode se apertar ao'],seed,'shadow');
   const shadow=`${shadowPrefix} ${tension.card.tension}. É nesse ponto que a imagem muda de tom: a força de ${tension.card.strength} também pede medida. ${INTENT[intent]||INTENT.understanding} Reconhecer duas necessidades diferentes pode ser mais fértil que tentar fazer uma delas desaparecer.`;
   const linkText=relations.length?relations.join(' '):`A força de ${opening.card.strength} encontra o risco de ${opening.card.tension}. A mesma imagem pode abrir uma possibilidade e mostrar o cuidado necessário para que ela não se transforme em excesso.`;
@@ -133,23 +136,25 @@ export function writeWhitNarrative({layout,topic='general',intent='understanding
   const spiritual=opening.card.canonicalId===direction.card.canonicalId
     ? `Espiritualmente, a imagem evoca ${opening.card.symbol}. O símbolo convida a ${joinNatural(themes)}. Essa dimensão não precisa se afastar do cotidiano: pode existir numa pausa, num cuidado ou numa conversa que aproxime intenção e atitude. O sagrado, nesta história, é uma forma poética de reconhecer o valor do que está sendo vivido.`
     : `Espiritualmente, a passagem coloca lado a lado duas imagens: ${opening.card.symbol}; ${direction.card.symbol}. Entre elas, o sentido convida a ${joinNatural(themes)}. Essa é uma linguagem para propósito, transformação e presença. Ela ganha corpo quando encontra um cuidado ou uma atitude que faça sentido para você.`;
-  const counsel=sentence(direction.card.action);
+  const counsel=daily?daily.practice:sentence(direction.card.action);
   const directionText=direction.position.role==='challenge'||direction.position.role==='cost'
     ? `O movimento pede reconhecer o risco de ${direction.card.tension}, em vez de ampliá-lo.`
     : `A direção da história encontra apoio em ${direction.card.strength}, sem garantir um resultado.`;
-  const closing=focus?.reflection||pick([frame.question,`Onde você encontra espaço para ${WHIT_THEME_AXES[direction.card.themes[0]]||'um próximo passo'} sem ignorar o limite que apareceu?`],seed,'question');
-  const practice=focus?.practice||`Escolha uma situação concreta em que possa ${lower(direction.card.action)}. Observe o que muda e o que continua difícil, antes de ampliar esse gesto.`;
+  const closing=daily?.question||focus?.reflection||pick([frame.question,`Onde você encontra espaço para ${WHIT_THEME_AXES[direction.card.themes[0]]||'um próximo passo'} sem ignorar o limite que apareceu?`],seed,'question');
+  const practice=daily?'Ao longo do dia, observe se o gesto cabe nas suas condições. Ele pode ser adaptado, adiado ou deixado de lado quando não fizer sentido; a carta não é uma obrigação.':focus?.practice||`Escolha uma situação concreta em que possa ${lower(direction.card.action)}. Observe o que muda e o que continua difícil, antes de ampliar esse gesto.`;
   const final=`${counsel} ${directionText} ${practice} A tensão de ${tension.card.tension} não desaparece só porque existe uma direção; ela ajuda a ajustar o tamanho e o ritmo do passo. A história termina com uma abertura: ${lower(closing)}`;
   const base=ordered.length>5?ordered.find(c=>c.position.role==='foundation')||ordered[Math.floor(ordered.length/2)]:null;
   const support=base?`Sob a passagem principal, há outra imagem a considerar: ${lower(base.card.scene)}. Ela introduz ${base.card.strength} e pede cuidado com ${base.card.tension}. Esse fio não precisa anular o anterior. Pode mostrar por que uma mudança pede sustentação e por que uma esperança também precisa de um limite reconhecido.`:null;
   const woven=wovenPositions(layout,ordered);
-  const paragraphs=unique([intro,shadow,movement,...woven,relational,mental,support,spiritual,final]);
+  const evening=daily?`Ao rever seu dia, não procure encaixar cada acontecimento na carta. Retome esta pergunta: ${daily.question} Se quiser escrever, registre uma observação concreta, como você a interpretou e o cuidado que deseja levar adiante. Se a imagem não encontrou eco, essa também é uma resposta válida; o dia não precisa provar a leitura.`:null;
+  const paragraphs=unique([intro,shadow,movement,...woven,relational,mental,support,spiritual,final,evening]);
   const lead=`${opening.functionText} O ponto delicado é ${tension.card.tension}.`;
-  const essence=['Ficção simbólica para reflexão.',lead,primary?.narrative,focus?.presence,`Para ${frame.label}, ${lower(INTENT[intent]||INTENT.understanding)}`,directionText,counsel].filter(Boolean).join(' ');
+  const essence=daily?`Leitura simbólica para reflexão. ${daily.meditation} ${daily.practice}`:['Ficção simbólica para reflexão.',lead,primary?.narrative,focus?.presence,`Para ${frame.label}, ${lower(INTENT[intent]||INTENT.understanding)}`,directionText,counsel].filter(Boolean).join(' ');
   const complete=[SYMBOLIC_NOTICE,...paragraphs].join('\n\n');
-  return {title:pick(motif.titles,seed,opening.card.canonicalId+topic),essence,paragraphs,story:paragraphs.join('\n\n'),heartline:lead,whisper:essence,closing,tendencyText:directionText,counselText:counsel,
-    depthOptions:[{key:'complete',label:'Ler a história completa'},{key:'love',label:'Explorar os vínculos'},{key:'mind',label:'Entender a tensão'},{key:'action',label:'Ver atitudes possíveis'},{key:'spirit',label:'Explorar o sentido espiritual'},{key:'positions',label:'Entender as relações da mesa'}],
-    depthResponses:{complete,love:relational,mind:mental,action:final,spirit:spiritual,positions:ordered.map(c=>`${c.position.label}: ${c.functionText}`).join('\n\n')},
+  return {title:daily?.title||pick(motif.titles,seed,opening.card.canonicalId+topic),essence,paragraphs,story:paragraphs.join('\n\n'),heartline:lead,whisper:essence,closing,tendencyText:directionText,counselText:counsel,
+    depthOptions:[{key:'complete',label:'Ler a história completa'},{key:'love',label:'Explorar os vínculos'},{key:'mind',label:'Entender a tensão'},{key:'action',label:'Ver atitudes possíveis'},{key:'spirit',label:'Explorar o sentido espiritual'},{key:'positions',label:'Entender as relações da mesa'},...(daily?[{key:'evening',label:'Rever meu dia'}]:[])],
+    depthResponses:{complete,love:relational,mind:mental,action:final,spirit:spiritual,positions:ordered.map(c=>`${c.position.label}: ${c.functionText}`).join('\n\n'),...(daily?{evening}: {})},
+    ...(daily?{dailyProfile:{version:DAILY_CONTENT_VERSION,canonicalId:opening.card.canonicalId}}:{}),
     provenance:ordered.map(c=>({canonicalId:c.card.canonicalId,position:c.position.label,role:c.position.role})),
     voiceProfile:{version:WHIT_VOICE_VERSION,topic,intent,questionFocus:focus?.id||'open',images:ordered.length,selectedRelations:relations.length,wovenPositions:woven.length?ordered.length:0},
     _parts:{opening:opening.card.canonicalId,tension:tension.card.canonicalId,direction:direction.card.canonicalId}

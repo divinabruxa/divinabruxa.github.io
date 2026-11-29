@@ -1,7 +1,8 @@
 /* Divina Bruxa 4.2.1 · Lançamento público. */
-const CACHE = 'divina-bruxa-3-shell-20261129-whit-voz-2';
+const CACHE = 'divina-bruxa-3-shell-20261129-carta-do-dia-3';
 const PREFIX = 'divina-bruxa-';
 const CORE = [
+  './whit-carta-do-dia-conteudo-v1.js',
   './whit-alma-divina-experiencia-v1.css', './whit-alma-divina-tiragens-v1.js', './whit-alma-divina-sessoes-v1.css', './whit-alma-divina-sessoes-v1.js', './whit-alma-divina-voz-v1.js', './whit-alma-divina-utils-v1.js', './whit-alma-divina-core-v1.js', './whit-alma-divina-base-v1.js', './whit-alma-divina-posicoes-v1.js', './whit-alma-divina-relacoes-v1.js',
   './index.html', './styles.css', './app.js', './manifest.webmanifest', './assets/orbe.webp',
   './orb-engine-v68.js', './living-universe-core-v524.js', './living-universe-core-v524.css', './skins-world-v301.js',

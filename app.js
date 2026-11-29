@@ -220,7 +220,6 @@ function applyRoute(route, { push = true, focus = true, animate = true } = {}) {
     body.style.setProperty('--world', world.color);
     setActiveWorld(next);
     if (next === 'tarot') tarot.render();
-    if (next === 'carta-do-dia') daily.render();
     if (next === 'tiragens') spreads.activate();
     if (next === 'escola') school.activate();
     if (next === 'biblioteca') library.activate();
@@ -245,6 +244,7 @@ function applyRoute(route, { push = true, focus = true, animate = true } = {}) {
     ];
     orb.setAttribute('aria-label', orbLabel);
     orbCue.textContent = cue;
+    if (next === 'carta-do-dia') daily.render();
     routeLinks.forEach(link => link.setAttribute('aria-current', link.dataset.routeLink === next ? 'page' : 'false'));
     const titleIds = {
       home:'homeTitle',
@@ -817,13 +817,19 @@ const daily = {
     return arbitrioHash(`${this.dateKey}:${this.card.canonicalId}`).toString(16);
   },
 
-  creation() {
-    return whitSessions.daily({ dateKey:this.dateKey, card:this.card, seed:this.arbitrioSeed(), generate:whitTarotReading }).reading;
+  record() {
+    return whitSessions.daily({ dateKey:this.dateKey, card:this.card, seed:this.arbitrioSeed(), generate:whitTarotReading });
   },
+
+  creation() { return this.record().reading; },
 
   renewFiction() {
     this.syncDateKey();
-    if (!this.revealed) return;
+    if (!this.revealed) {
+      this.render();
+      announce('Este ciclo ainda não foi revelado. Toque na Orbe para abrir a Carta do Dia.');
+      return;
+    }
     this.render();
     this.nodes.depth.open = true;
     announce('A mesma leitura de hoje foi reaberta, sem mudar a carta ou a história.');
@@ -838,6 +844,7 @@ const daily = {
   reveal() {
     this.syncDateKey();
     if (this.revealed) {
+      this.render();
       announce(`${this.card.name}. Esta é a sua Carta do Dia até a próxima meia-noite em Brasília.`);
       return;
     }
@@ -891,7 +898,8 @@ const daily = {
     this.nodes.name.textContent = card.name;
     this.nodes.position.textContent = 'SÍMBOLO DE HOJE';
     this.nodes.meta.textContent = 'Uma carta · uma presença · uma direção';
-    const creation = this.creation();
+    const dailyRecord = this.record();
+    const creation = dailyRecord.reading;
     this.nodes.messageTitle.textContent = creation.title;
     this.nodes.message.textContent = creationPresence(creation);
     this.nodes.depthMessage.textContent = creationStory(creation);
@@ -899,8 +907,10 @@ const daily = {
     renderLivingDepth(this.nodes.depthChoices, this.nodes.depthResponse, creation);
     this.nodes.signature.textContent = creationSignature(creation);
     this.nodes.depth.hidden = false;
-    this.nodes.state.textContent = 'Carta e leitura de hoje permanecem iguais ao reler. Salvamento local quando disponível.';
-    if (currentRoute === 'carta-do-dia') orbCue.textContent = 'Carta guardada';
+    this.nodes.state.textContent = dailyRecord.persisted
+      ? 'Carta e leitura de hoje salvas neste aparelho. Permanecem iguais ao reler, até a meia-noite de Brasília.'
+      : 'Leitura mantida somente nesta aba: não foi possível salvar neste aparelho. Ao fechar, ela poderá não ser preservada.';
+    if (currentRoute === 'carta-do-dia') orbCue.textContent = dailyRecord.persisted ? 'Carta guardada' : 'Carta revelada';
   }
 };
 

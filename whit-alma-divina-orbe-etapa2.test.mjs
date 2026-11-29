@@ -72,5 +72,5 @@ test('pergunta com marcação não é reproduzida como texto de saída nem vira 
  assert.equal(b.depthResponses.action,a.depthResponses.action);assert.doesNotMatch(b.story,/<img|onerror|resultado garantido/);
 });
 test('cache recebeu versão própria para atualizar os módulos, mantendo o mesmo núcleo',async()=>{
- const source=await readFile(new URL('sw.js',import.meta.url),'utf8');assert.match(source,/20261129-whit-voz-2/);assert.ok(source.includes('./whit-alma-divina-voz-v1.js'));
+ const source=await readFile(new URL('sw.js',import.meta.url),'utf8');assert.match(source,/20261129-(?:whit-voz-2|carta-do-dia-3)/);assert.ok(source.includes('./whit-alma-divina-voz-v1.js'));
 });
