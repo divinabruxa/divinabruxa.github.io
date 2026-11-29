@@ -1,0 +1,977 @@
+{
+  "base": "7d0a8b67911ec3e9f442e335f205e57fa809a04c",
+  "date": "2026-11-29",
+  "narrativeComparisons": 175,
+  "results": [
+    {
+      "case": "dia:00-o-louco",
+      "unchanged": true,
+      "sha256": "68df2221717cdef2bb7c7b581e9fe61603ed8a4312583fe7d9f1b48d94fb236d"
+    },
+    {
+      "case": "biblioteca:00-o-louco",
+      "unchanged": true,
+      "sha256": "25ce9c84ed0981405b90a9cef26f5411ac3e7b08980e4e73766ba3d58c81f516"
+    },
+    {
+      "case": "dia:01-o-mago",
+      "unchanged": true,
+      "sha256": "fc4d5cd5b7dca72058cd198de22bf2fb45a02ad11af1c56208ba8819c2daf620"
+    },
+    {
+      "case": "biblioteca:01-o-mago",
+      "unchanged": true,
+      "sha256": "4436244c7e69bf719c99435c7dd303d18415c824854bbbd5fc503ccf202940dd"
+    },
+    {
+      "case": "dia:02-a-sacerdotisa",
+      "unchanged": true,
+      "sha256": "27cbf3caaa6fd4af18655a2294d1ae19574367099c8af2b362c3dc80484a54fe"
+    },
+    {
+      "case": "biblioteca:02-a-sacerdotisa",
+      "unchanged": true,
+      "sha256": "81927e4818a000eb6cfc48d5c55f1c499c302cc37a5e13d0a1c409fdf811499e"
+    },
+    {
+      "case": "dia:03-a-imperatriz",
+      "unchanged": true,
+      "sha256": "f42b64221085886a96070c85a74134e524ee2cb56b653d3d6560d2bee104943b"
+    },
+    {
+      "case": "biblioteca:03-a-imperatriz",
+      "unchanged": true,
+      "sha256": "a80e327129548e42a3b785e6ac9db4360c03c6ccd5b0bafebc63fd4c1795f585"
+    },
+    {
+      "case": "dia:04-o-imperador",
+      "unchanged": true,
+      "sha256": "a84204f51421be09657f2734703487c8133737a7f6d785e2237fa75ac39a731d"
+    },
+    {
+      "case": "biblioteca:04-o-imperador",
+      "unchanged": true,
+      "sha256": "69dec56f1d3e87ee27f63aae251b727dd9786b942ec0f86a8f694492db2cf7f6"
+    },
+    {
+      "case": "dia:05-o-hierofante",
+      "unchanged": true,
+      "sha256": "c1ce87381a1f32f68b191e4df3afaa2cdd93eac1161cab05df4f4429dae960b9"
+    },
+    {
+      "case": "biblioteca:05-o-hierofante",
+      "unchanged": true,
+      "sha256": "7ad3647f616d9faa1230708c375945ebccb50b4f32164d8ed40b0ff31b0070ae"
+    },
+    {
+      "case": "dia:06-os-enamorados",
+      "unchanged": true,
+      "sha256": "5908978428b9a792c0121686f859cb64c8b1ee83f6d81fcdb7003a50f6822220"
+    },
+    {
+      "case": "biblioteca:06-os-enamorados",
+      "unchanged": true,
+      "sha256": "bc867993d2499313f5d7d58a07c9c15e142e6b9caa09c398808b5218b30d8c65"
+    },
+    {
+      "case": "dia:07-o-carro",
+      "unchanged": true,
+      "sha256": "a107e0983064b50180f390026a045d4d56550e4c3e2bf649916a47f9e8b51572"
+    },
+    {
+      "case": "biblioteca:07-o-carro",
+      "unchanged": true,
+      "sha256": "30bd488a76b5771907d6822b484e28cfd0fd3765f4a02f666bb52044dcfbe5bf"
+    },
+    {
+      "case": "dia:08-a-forca",
+      "unchanged": true,
+      "sha256": "a4545c609779c3c065674b6edeba9f5a6a339b8da9443df694f76e43d2f1a4e1"
+    },
+    {
+      "case": "biblioteca:08-a-forca",
+      "unchanged": true,
+      "sha256": "940353e2ade125ccaee6a407d81d41b5feac10f69f949fc02171514152e9264c"
+    },
+    {
+      "case": "dia:09-o-eremita",
+      "unchanged": true,
+      "sha256": "c0c50b2c5faa17956b5c820761b344a778d2a9937df717a1ad917d33b358f6e5"
+    },
+    {
+      "case": "biblioteca:09-o-eremita",
+      "unchanged": true,
+      "sha256": "9656f30787b1e0de449298ff69d96a31af5c524218bbf2a99c3a918117722c54"
+    },
+    {
+      "case": "dia:10-a-roda-da-fortuna",
+      "unchanged": true,
+      "sha256": "b273ff83d283c5e4b019a714a4833b00c751ac3f283184a88aa2b6d9b2ce74ce"
+    },
+    {
+      "case": "biblioteca:10-a-roda-da-fortuna",
+      "unchanged": true,
+      "sha256": "052be67dd2b47ef6398dd431e7d75342d56dd41b7663fa2720f6ef405c10e066"
+    },
+    {
+      "case": "dia:11-a-justica",
+      "unchanged": true,
+      "sha256": "dba8fd19252f39b34e8a81ac9ad563ec8f7d0fd0650e67e90c8848dae10f222e"
+    },
+    {
+      "case": "biblioteca:11-a-justica",
+      "unchanged": true,
+      "sha256": "c5df9e67382953f8c7b3b1ccb1bc2ac81764547a586ec8d2e0a701611ffbdc8c"
+    },
+    {
+      "case": "dia:12-o-pendurado",
+      "unchanged": true,
+      "sha256": "f3f079a97a9305c84a837f0e7657e42b939743262362946782519a54a7ab0896"
+    },
+    {
+      "case": "biblioteca:12-o-pendurado",
+      "unchanged": true,
+      "sha256": "59671b3375fa5cb053e1582229e52c8d7590a4f1fabb693f2076ed72a6454525"
+    },
+    {
+      "case": "dia:13-a-morte",
+      "unchanged": true,
+      "sha256": "9f0783a842834659372ae3f45abc9ed408016acdf29af8d59658850006f90ae6"
+    },
+    {
+      "case": "biblioteca:13-a-morte",
+      "unchanged": true,
+      "sha256": "d5bcbf2a446f319d607d5acb4d1549287045d46beef47e9c5a29f514de62f59a"
+    },
+    {
+      "case": "dia:14-a-temperanca",
+      "unchanged": true,
+      "sha256": "6cfa4fc74411f3b1e8469b4596db619c6dc99ce39dd8b440db471794ec827918"
+    },
+    {
+      "case": "biblioteca:14-a-temperanca",
+      "unchanged": true,
+      "sha256": "3c4792ef51cb48664aea60286a8a9f152e8629eb3c70bec7480afa8ebe0fb22b"
+    },
+    {
+      "case": "dia:15-o-diabo",
+      "unchanged": true,
+      "sha256": "e797e6981c4a384158850e881f29a07c36f7d2d482da1fc260eee14caeee5c75"
+    },
+    {
+      "case": "biblioteca:15-o-diabo",
+      "unchanged": true,
+      "sha256": "9ab02e943bf4f6ac3bb462299794c5425ecdaeb3abf4fb0fa5f76d9059507ed9"
+    },
+    {
+      "case": "dia:16-a-torre",
+      "unchanged": true,
+      "sha256": "3c0649c493c2fcd41b1e0882e488923fe8183af079668db2e00f68286ea7abac"
+    },
+    {
+      "case": "biblioteca:16-a-torre",
+      "unchanged": true,
+      "sha256": "8cb7697de0ba69bf357a6907f6a3910d4664e6f1dc3907db2e9b14c2e297da5c"
+    },
+    {
+      "case": "dia:17-a-estrela",
+      "unchanged": true,
+      "sha256": "402a59405d4bf0427f3598f230335710a8d2e25d20a01db2be5c6ae354cd620c"
+    },
+    {
+      "case": "biblioteca:17-a-estrela",
+      "unchanged": true,
+      "sha256": "08be18511e256f6b09ab300360f9ec9c9304ce3a5533315ce2391d22f0963eeb"
+    },
+    {
+      "case": "dia:18-a-lua",
+      "unchanged": true,
+      "sha256": "4822048738246f7f933fa671cb8a1121a229d2520e27e5ad9e8694b89eabe485"
+    },
+    {
+      "case": "biblioteca:18-a-lua",
+      "unchanged": true,
+      "sha256": "7179652c49961c6a13c9b823c9fa4ace941e14727b44a286ddc0a764156502b5"
+    },
+    {
+      "case": "dia:19-o-sol",
+      "unchanged": true,
+      "sha256": "3f1c25de7d1b33ff4e624633bd6eab366ab9ea946e81eecfdda13e4417706605"
+    },
+    {
+      "case": "biblioteca:19-o-sol",
+      "unchanged": true,
+      "sha256": "3325be16d7af4298a9b0d94c6809eb1fa8e1411e16773a8a5c32b4e8f8b27815"
+    },
+    {
+      "case": "dia:20-o-julgamento",
+      "unchanged": true,
+      "sha256": "8babb02a559f19f8deb60e2ef91794d0af5eb6df4d36ab3ea36bed2d022b7d38"
+    },
+    {
+      "case": "biblioteca:20-o-julgamento",
+      "unchanged": true,
+      "sha256": "967472f816ffe475c6e3ec935c1fc0f5f31fd850a2b75e57ac44728e3512821b"
+    },
+    {
+      "case": "dia:21-o-mundo",
+      "unchanged": true,
+      "sha256": "d98b52ee480a735e5b01fa3648d3766ac7b2584dcebe566b08e4b7f8c30a340c"
+    },
+    {
+      "case": "biblioteca:21-o-mundo",
+      "unchanged": true,
+      "sha256": "4758fac34b6589d2112f000d97e49f60b516c51afe9445dbb4d3b568eea6fb19"
+    },
+    {
+      "case": "dia:22-as-de-copas",
+      "unchanged": true,
+      "sha256": "4fb40dac86ec1afe38069dd4d4cfa763ffbee8591cc592502f7b3258c6bc07fc"
+    },
+    {
+      "case": "biblioteca:22-as-de-copas",
+      "unchanged": true,
+      "sha256": "a1ff7ad9c4e935411cbdbd96398e20ae9cbf8e80d3ec8c6faf2530640019d983"
+    },
+    {
+      "case": "dia:23-2-de-copas",
+      "unchanged": true,
+      "sha256": "365e7dd923a4c2b9082aa180519eb89fb0e8ea4806c97c74af066b4a70f48163"
+    },
+    {
+      "case": "biblioteca:23-2-de-copas",
+      "unchanged": true,
+      "sha256": "352b03478a0818a67ba3745ab7a6dbd8ae60b4f90c727a9899a2d11146d3971e"
+    },
+    {
+      "case": "dia:24-3-de-copas",
+      "unchanged": true,
+      "sha256": "cb29fcd941b05517074467ad13c93a5477b71d692da85772e0b4faafdc85a1b3"
+    },
+    {
+      "case": "biblioteca:24-3-de-copas",
+      "unchanged": true,
+      "sha256": "61d3d267206c84504c0bd245a8ea263b2990791de92a4547da2c48528d7c7dee"
+    },
+    {
+      "case": "dia:25-4-de-copas",
+      "unchanged": true,
+      "sha256": "6efee58f76dc9797972c3b91a9e90b50ad0975353d36b72f0b7234f9b5f024a9"
+    },
+    {
+      "case": "biblioteca:25-4-de-copas",
+      "unchanged": true,
+      "sha256": "7efa0164c9d52119012ac83a5e2236b4fb68ba8fe7a71bae5be19a862e082236"
+    },
+    {
+      "case": "dia:26-5-de-copas",
+      "unchanged": true,
+      "sha256": "58667f024ca8024a5462d56b0ee84450652540d41f2d77f10da822e896b28189"
+    },
+    {
+      "case": "biblioteca:26-5-de-copas",
+      "unchanged": true,
+      "sha256": "07ccfb5daf7a27d54fbeaf30b57e1426d2829002ef8e681c23d31a2ef8cdcb36"
+    },
+    {
+      "case": "dia:27-6-de-copas",
+      "unchanged": true,
+      "sha256": "1364c984bc659a9e95e242f408cb366613211ac18ad52bd03366f23e7535e839"
+    },
+    {
+      "case": "biblioteca:27-6-de-copas",
+      "unchanged": true,
+      "sha256": "b550f360bdfe8261a1542bfd443f7f6c0f911e786846f750558d16c77085c88e"
+    },
+    {
+      "case": "dia:28-7-de-copas",
+      "unchanged": true,
+      "sha256": "27667f951652d9fc4acdcaa6a715e38e82638352694687cba95490f7bee63eb3"
+    },
+    {
+      "case": "biblioteca:28-7-de-copas",
+      "unchanged": true,
+      "sha256": "7b083852620fc395d76c681e46f73ed7bf4112d470b599259de101164ae7346e"
+    },
+    {
+      "case": "dia:29-8-de-copas",
+      "unchanged": true,
+      "sha256": "fb148f8e8c2fb9ec62e7b2dc09d96213967c7f61e0af02b7f1c45d63da815ef7"
+    },
+    {
+      "case": "biblioteca:29-8-de-copas",
+      "unchanged": true,
+      "sha256": "cf137e1ad9d66d16c7cba8cbf3ea541a2e3dbab3e920eb8e41f7156715b0b6b2"
+    },
+    {
+      "case": "dia:30-9-de-copas",
+      "unchanged": true,
+      "sha256": "ce4f9e2a0f9eeff232501f6a49567f5e6c23dcdba541c52361ef62fea88864c7"
+    },
+    {
+      "case": "biblioteca:30-9-de-copas",
+      "unchanged": true,
+      "sha256": "30a5e8b871f3fe02dbb10742a53439efd5e1c3850f9c34c4591b0c106897800b"
+    },
+    {
+      "case": "dia:31-10-de-copas",
+      "unchanged": true,
+      "sha256": "edc81bf84486f312b4aaad5107c80d92c3e7ed11c587757b446254b42d6c7a1b"
+    },
+    {
+      "case": "biblioteca:31-10-de-copas",
+      "unchanged": true,
+      "sha256": "0720f1df1fe2ea6652d9c96f70ec3eba80a912bc55417ef79a96a647fa3d14aa"
+    },
+    {
+      "case": "dia:32-pajem-de-copas",
+      "unchanged": true,
+      "sha256": "5b41006b393019da84496f77b1459a6170a8ee2f22a65cddedc1601500ce83b6"
+    },
+    {
+      "case": "biblioteca:32-pajem-de-copas",
+      "unchanged": true,
+      "sha256": "abbc28823c06032cf45d46606cdd4261fa3dea2ce2b4290076fad4f9e5b46ed8"
+    },
+    {
+      "case": "dia:33-cavaleiro-de-copas",
+      "unchanged": true,
+      "sha256": "1bbed5cc2f6c413c7ecaa22897642dd67bd50e826cdf40d4940d2dcd2bdd504f"
+    },
+    {
+      "case": "biblioteca:33-cavaleiro-de-copas",
+      "unchanged": true,
+      "sha256": "e960653f834980ae91f754776a984b2a00fb250fbf949903b520c650f1c11345"
+    },
+    {
+      "case": "dia:34-rainha-de-copas",
+      "unchanged": true,
+      "sha256": "155eb96381578e1820d79248b6efd3feda08bd910ff14b0da713ee7b346e5750"
+    },
+    {
+      "case": "biblioteca:34-rainha-de-copas",
+      "unchanged": true,
+      "sha256": "d918fbde227e2513ce06febdcfa4759da305beefdb55b6c7e61244d805421821"
+    },
+    {
+      "case": "dia:35-rei-de-copas",
+      "unchanged": true,
+      "sha256": "4d96fc320d59d9b7dd17e9bda2e9994b7e6e5bb31c4216eb883b87a4f61fd05d"
+    },
+    {
+      "case": "biblioteca:35-rei-de-copas",
+      "unchanged": true,
+      "sha256": "b3660ec389f81538f375f81de44020b96b567fd31f81390e4ae1a64dfe4bb022"
+    },
+    {
+      "case": "dia:36-as-de-espadas",
+      "unchanged": true,
+      "sha256": "abcc203faba34953a93368585ff8c4ba7fbcc1fb1eda1654d422d51a78691d88"
+    },
+    {
+      "case": "biblioteca:36-as-de-espadas",
+      "unchanged": true,
+      "sha256": "25ead995d950335be7c7bdc1dfa91c59fc9d8bb05db660107cbefaa69decb1ea"
+    },
+    {
+      "case": "dia:37-2-de-espadas",
+      "unchanged": true,
+      "sha256": "060a8e32e961ed2b97e41413618be638259e39e18ac25ffed4fe6ce3f393aa8c"
+    },
+    {
+      "case": "biblioteca:37-2-de-espadas",
+      "unchanged": true,
+      "sha256": "25b749cc503e98e34d9c51a8389692685764d1f8a5be01025fe5a095a7afdaa4"
+    },
+    {
+      "case": "dia:38-3-de-espadas",
+      "unchanged": true,
+      "sha256": "3dad34ba4f67e1780ffbea69b7995173d0d7eaa50a8b3611389905a24112efb5"
+    },
+    {
+      "case": "biblioteca:38-3-de-espadas",
+      "unchanged": true,
+      "sha256": "0d3b6a41a4fc48e530f871bb96dc3ba65f6455ff625f7db48967df2cb21446fc"
+    },
+    {
+      "case": "dia:39-4-de-espadas",
+      "unchanged": true,
+      "sha256": "ffa754c29e27884859aa559ff4a2cd3e600ffc08da03bdd4dbaa82f7bab0f5d9"
+    },
+    {
+      "case": "biblioteca:39-4-de-espadas",
+      "unchanged": true,
+      "sha256": "283b560b1f8c5164921fe3140ac9559e149faa5c29ac13e790424950ed25508d"
+    },
+    {
+      "case": "dia:40-5-de-espadas",
+      "unchanged": true,
+      "sha256": "8b239d2742a760d1440979f77e1e64b7dac4ac552f2eb0ad5dd602bd5c70b68e"
+    },
+    {
+      "case": "biblioteca:40-5-de-espadas",
+      "unchanged": true,
+      "sha256": "55aa45f4b064850cf0709701accbb52e21b5eeee23630835d41e70e9f5dcb47d"
+    },
+    {
+      "case": "dia:41-6-de-espadas",
+      "unchanged": true,
+      "sha256": "cfb556d91a72f2a4ae31c9b107e67115a5b8cc4c6ef3817756ef068a16407716"
+    },
+    {
+      "case": "biblioteca:41-6-de-espadas",
+      "unchanged": true,
+      "sha256": "86c4aab1bb8a60a52f651960b782b0366b29d4ae9727fb81c6fd18808b9ba1bd"
+    },
+    {
+      "case": "dia:42-7-de-espadas",
+      "unchanged": true,
+      "sha256": "f6a4611c98e1258a473b988b43cb2fa2216f11b164d419e694fe3e765b861af5"
+    },
+    {
+      "case": "biblioteca:42-7-de-espadas",
+      "unchanged": true,
+      "sha256": "ca105613cafffeb2122befcff99ec2013282e04803096bc71304ce157980dd55"
+    },
+    {
+      "case": "dia:43-8-de-espadas",
+      "unchanged": true,
+      "sha256": "d16cf3212b896a73ddf1bc4446bd5b3e8aa62315032caad7ab8743a2d85a06a0"
+    },
+    {
+      "case": "biblioteca:43-8-de-espadas",
+      "unchanged": true,
+      "sha256": "80035e926267717c02dac0b4c4038fb99d202a0dc79060effaea8302a7685e06"
+    },
+    {
+      "case": "dia:44-9-de-espadas",
+      "unchanged": true,
+      "sha256": "1ca70d3ed7e7bc06cac5d48794cbc659bec238eea0881ce54b96ba4b44ac57f2"
+    },
+    {
+      "case": "biblioteca:44-9-de-espadas",
+      "unchanged": true,
+      "sha256": "5a7e02756f8c932deaf182bb4171ba44782404da3b896099d586109fe4510e6b"
+    },
+    {
+      "case": "dia:45-10-de-espadas",
+      "unchanged": true,
+      "sha256": "a7dda8c31485d3c682c46c267c173c79a05937ba4222b8cb73debc006fbedfdc"
+    },
+    {
+      "case": "biblioteca:45-10-de-espadas",
+      "unchanged": true,
+      "sha256": "f5937207bf51817bf6d71952ff80b206476dfb6b7728cfbf262f304ee1aed129"
+    },
+    {
+      "case": "dia:46-pajem-de-espadas",
+      "unchanged": true,
+      "sha256": "119c1d73c06b0137890c23c058fa83f40db7608f065db64748a1adea2cd69987"
+    },
+    {
+      "case": "biblioteca:46-pajem-de-espadas",
+      "unchanged": true,
+      "sha256": "98a23bd9679f864bd7e175d0eeda499a3dbaa20f1d48490c37ca8916b771f473"
+    },
+    {
+      "case": "dia:47-cavaleiro-de-espadas",
+      "unchanged": true,
+      "sha256": "684c9b7dd2f5798f5abd19f5e60a37a9e23f0d2a91ad0d1de37dd710eef0a32b"
+    },
+    {
+      "case": "biblioteca:47-cavaleiro-de-espadas",
+      "unchanged": true,
+      "sha256": "83ecd2c9b404b4e0a3260f1c8b2da812a609990d4495fc77901eb79c2c530ea5"
+    },
+    {
+      "case": "dia:48-rainha-de-espadas",
+      "unchanged": true,
+      "sha256": "8e2f425dcbad591155bb684c185029c54bdd3dce5e684ce4652c3bc2ad16dce2"
+    },
+    {
+      "case": "biblioteca:48-rainha-de-espadas",
+      "unchanged": true,
+      "sha256": "d83f85fe360736a7c8dd4bcb797fafde83d06a89c5b0ab86f5677780cbff9ebd"
+    },
+    {
+      "case": "dia:49-rei-de-espadas",
+      "unchanged": true,
+      "sha256": "90432416f02783ef438e9b310e716cac9c2798940095189f45d83524b265731f"
+    },
+    {
+      "case": "biblioteca:49-rei-de-espadas",
+      "unchanged": true,
+      "sha256": "99e158cd2ecbf5498fe3ae0949a82c7521fc2a4b3e80b61c8b1fecd4fb25f988"
+    },
+    {
+      "case": "dia:50-as-de-paus",
+      "unchanged": true,
+      "sha256": "14f871a51bb34905ff7b3b37c9e7c6c2a9b85921144c4509529c22d0f5a4b5ae"
+    },
+    {
+      "case": "biblioteca:50-as-de-paus",
+      "unchanged": true,
+      "sha256": "dbd031d3ffa88ac318b6191d66e2d6a7dbca3384842c11f3b2a77013b856b49a"
+    },
+    {
+      "case": "dia:51-2-de-paus",
+      "unchanged": true,
+      "sha256": "47a7136671d53bbb0a4edbc209e12ee165708f8286bc9549a6c2d51a44660282"
+    },
+    {
+      "case": "biblioteca:51-2-de-paus",
+      "unchanged": true,
+      "sha256": "4fcf750a5f5138ddd904b19881eadb67b9c41320c1bb0f1aea4b778e977bd0c9"
+    },
+    {
+      "case": "dia:52-3-de-paus",
+      "unchanged": true,
+      "sha256": "dafe6798741973a937cc85fb5c53c22641f97aadbe6ec60053c606e3c2935dbd"
+    },
+    {
+      "case": "biblioteca:52-3-de-paus",
+      "unchanged": true,
+      "sha256": "e9782343852391d59e9a3ce3686d5f18e8c495eb0e465b9a54d86066232639c1"
+    },
+    {
+      "case": "dia:53-4-de-paus",
+      "unchanged": true,
+      "sha256": "ec66887e32bd7219709be74c1783e6bdd381e39d7cfa12007a751ab300a379d9"
+    },
+    {
+      "case": "biblioteca:53-4-de-paus",
+      "unchanged": true,
+      "sha256": "62f763a222ede29f25c63d9d871cdf9d394a77acb25fd0b267cfc5ebabbe149b"
+    },
+    {
+      "case": "dia:54-5-de-paus",
+      "unchanged": true,
+      "sha256": "c60fbe6837e942d8253716a0d4179641bc1315c23123d153f1b7b4b63a221670"
+    },
+    {
+      "case": "biblioteca:54-5-de-paus",
+      "unchanged": true,
+      "sha256": "6c2a0b0dc0356cd9ef78bd1bc986fc52c6d5d3eb483744f252b9741734f1bc95"
+    },
+    {
+      "case": "dia:55-6-de-paus",
+      "unchanged": true,
+      "sha256": "dbdc7c537ccdbd6dde17d8b826e1067c33027953d3eb1a0c6f7f6a366a71d615"
+    },
+    {
+      "case": "biblioteca:55-6-de-paus",
+      "unchanged": true,
+      "sha256": "27df0a9b6543630edbe682157873167c8bcef0c156d4f76bebe0445abe7be303"
+    },
+    {
+      "case": "dia:56-7-de-paus",
+      "unchanged": true,
+      "sha256": "e156736a336550fc048b7bd2d4d852a1f80bd809e772ebf7fcfe2cbc5028f5bc"
+    },
+    {
+      "case": "biblioteca:56-7-de-paus",
+      "unchanged": true,
+      "sha256": "bf91263d7fb1714de4e2754343eaf904ae662d62c6fd6c869c0baba473c9d945"
+    },
+    {
+      "case": "dia:57-8-de-paus",
+      "unchanged": true,
+      "sha256": "497d7d55efbfde810153eb838082e0a56187f45e1f811707411b7f8131c3985f"
+    },
+    {
+      "case": "biblioteca:57-8-de-paus",
+      "unchanged": true,
+      "sha256": "61012a21eecfcb5986ae81f64cacd1c4f0440f706b024f5ee936a5b46790a3b0"
+    },
+    {
+      "case": "dia:58-9-de-paus",
+      "unchanged": true,
+      "sha256": "d0e95cba08aecf949305f21e72f007c758fbe6019c88dcc493d9bd07d2e50e31"
+    },
+    {
+      "case": "biblioteca:58-9-de-paus",
+      "unchanged": true,
+      "sha256": "ac8d4d3635bd1d848094a4b08c30ea3ea61a020c141c00e2e93c46fef697830d"
+    },
+    {
+      "case": "dia:59-10-de-paus",
+      "unchanged": true,
+      "sha256": "5c0adb3adc39dceff726a3f1c26caad0d52b5f7826496f36f30214afc9b58376"
+    },
+    {
+      "case": "biblioteca:59-10-de-paus",
+      "unchanged": true,
+      "sha256": "73beb104057cf3e6f8d9d228d73c6b640c0c161157883525e0932727cb420d50"
+    },
+    {
+      "case": "dia:60-pajem-de-paus",
+      "unchanged": true,
+      "sha256": "214a3f48d1c6d50a5fb59e3c8e3d926b6d7fd7e3fb04ccb21b940d2cf1806256"
+    },
+    {
+      "case": "biblioteca:60-pajem-de-paus",
+      "unchanged": true,
+      "sha256": "b6fc00d9f1cec685625200ffcefa4e839d9065fb6d23aa69bd628cc079a49349"
+    },
+    {
+      "case": "dia:61-cavaleiro-de-paus",
+      "unchanged": true,
+      "sha256": "f33651bc2a1dbee85e42cc9d0cfeafa8d8018335d37e61fd5afec58ea2428b49"
+    },
+    {
+      "case": "biblioteca:61-cavaleiro-de-paus",
+      "unchanged": true,
+      "sha256": "079fa30b78a51f818fab5cf61fe2bdd47e776303da1914c22270712d291f5053"
+    },
+    {
+      "case": "dia:62-rainha-de-paus",
+      "unchanged": true,
+      "sha256": "755143cdc66c8e4d1908fd73985f4dfe61fce51deca31eed8df914a7215dc57c"
+    },
+    {
+      "case": "biblioteca:62-rainha-de-paus",
+      "unchanged": true,
+      "sha256": "d2860b486f51b67cf3b7b420beb7d9d06b236311e621f71ea6d65376fec0b814"
+    },
+    {
+      "case": "dia:63-rei-de-paus",
+      "unchanged": true,
+      "sha256": "94f818f9b808217307fc8138e9db560b15cf29af80003839e73ba0b2a8e57f80"
+    },
+    {
+      "case": "biblioteca:63-rei-de-paus",
+      "unchanged": true,
+      "sha256": "ad04fa902b58cd83ceba95090500cd9858e9d6b925158d3c04ca13dd32dcce87"
+    },
+    {
+      "case": "dia:64-as-de-ouros",
+      "unchanged": true,
+      "sha256": "89d2c37a4c4d6da408f50fa54d1fbce943412fb11661a7b50783c8335b8a2656"
+    },
+    {
+      "case": "biblioteca:64-as-de-ouros",
+      "unchanged": true,
+      "sha256": "1d27b7b64a267880c61041e4b8c59e8f4a385e4b8480983cee701b8bea476512"
+    },
+    {
+      "case": "dia:65-2-de-ouros",
+      "unchanged": true,
+      "sha256": "2b0f2afe2443db71fb0a4e9b3916675fe96500d99faea2a13fb087aa73ff34f4"
+    },
+    {
+      "case": "biblioteca:65-2-de-ouros",
+      "unchanged": true,
+      "sha256": "3342d45b6d876582cd1b85e143c1b5a8bc21e292650d0c11dd0aae66a6b990bd"
+    },
+    {
+      "case": "dia:66-3-de-ouros",
+      "unchanged": true,
+      "sha256": "6fcc8514903659a86be000b7409e2d7f5344ca690f595735361c95fd6b87abe8"
+    },
+    {
+      "case": "biblioteca:66-3-de-ouros",
+      "unchanged": true,
+      "sha256": "807ecb5fd0faaaebd25bb212956f12823075a23249c1038d015163f3403fca1c"
+    },
+    {
+      "case": "dia:67-4-de-ouros",
+      "unchanged": true,
+      "sha256": "a5562773852bdb17e0c1d05b96a3c293b04e321a918a1239b02bc32235e53cb0"
+    },
+    {
+      "case": "biblioteca:67-4-de-ouros",
+      "unchanged": true,
+      "sha256": "aa97e9b050e68df98a3c5524e4d9378250875eec40fb6dbceb3dad39e62caa61"
+    },
+    {
+      "case": "dia:68-5-de-ouros",
+      "unchanged": true,
+      "sha256": "b5fb5081770e7986751dff8eb1b2ba4973ece66e6dbc476705f658a580f1733c"
+    },
+    {
+      "case": "biblioteca:68-5-de-ouros",
+      "unchanged": true,
+      "sha256": "a5dfd4fd178539d2f9e7443b60feb23b1a380418f539e03fda3424d5bd379f3a"
+    },
+    {
+      "case": "dia:69-6-de-ouros",
+      "unchanged": true,
+      "sha256": "d4a3aae4cf2bf938a3f6879b676e52b8666f0b8c28001c9c2eb6b206993f367a"
+    },
+    {
+      "case": "biblioteca:69-6-de-ouros",
+      "unchanged": true,
+      "sha256": "0aff859241e968618bbe5b0f0e9055e7f1f45875473903987109d9989bae7311"
+    },
+    {
+      "case": "dia:70-7-de-ouros",
+      "unchanged": true,
+      "sha256": "8ab7f218cb48aaba80edaa73d9c79e2158ec5b066b775e10fbdab70368e48d69"
+    },
+    {
+      "case": "biblioteca:70-7-de-ouros",
+      "unchanged": true,
+      "sha256": "bea963cd6d923730a7b176c4092a67d945a6610d66412dbb1170850386477dc4"
+    },
+    {
+      "case": "dia:71-8-de-ouros",
+      "unchanged": true,
+      "sha256": "a19aed955b89613b52cfe3addba15261ca1b5a17f8d74fb7d82e1549dc8b6d49"
+    },
+    {
+      "case": "biblioteca:71-8-de-ouros",
+      "unchanged": true,
+      "sha256": "ad4673f93353d6df08d1c4bf4dd4a6a84d14689ac2e6a9ff4794c148f6f71695"
+    },
+    {
+      "case": "dia:72-9-de-ouros",
+      "unchanged": true,
+      "sha256": "d0539f183f4523900c892e9c58df4174574f9f21b1be5b69a2b0997e9fd96237"
+    },
+    {
+      "case": "biblioteca:72-9-de-ouros",
+      "unchanged": true,
+      "sha256": "fd26f5e28e7d681fc701b3ba32b6a1e5e590e737b0e7c613b676114174cc9149"
+    },
+    {
+      "case": "dia:73-10-de-ouros",
+      "unchanged": true,
+      "sha256": "4328a30b103b965a42f2f52785b5c0614956856b99f8889919dfd81a48d8c84d"
+    },
+    {
+      "case": "biblioteca:73-10-de-ouros",
+      "unchanged": true,
+      "sha256": "d2be686f6af34f3f3ad2cae71243459f97d1832f5dfa62c6056e3046292e1477"
+    },
+    {
+      "case": "dia:74-pajem-de-ouros",
+      "unchanged": true,
+      "sha256": "08d04d4c697f34d8377b946a27cd9ce70bd37a186e19532122f5b4d37a34206d"
+    },
+    {
+      "case": "biblioteca:74-pajem-de-ouros",
+      "unchanged": true,
+      "sha256": "8bc2eb6016c3218d2e60b627694db321dac72c69059a624516580c70515427fb"
+    },
+    {
+      "case": "dia:75-cavaleiro-de-ouros",
+      "unchanged": true,
+      "sha256": "db032d0c1ccae395fa87467ad4b91c79f595850bf39f077d1667cd47aa41f9f0"
+    },
+    {
+      "case": "biblioteca:75-cavaleiro-de-ouros",
+      "unchanged": true,
+      "sha256": "eee3fc2719403c3759a94c4f515af44f6dc28d9bb51367f9257c164329013e94"
+    },
+    {
+      "case": "dia:76-rainha-de-ouros",
+      "unchanged": true,
+      "sha256": "0a3679ff02b09cceb3dd6320208ec14381aaf29bff514ad44b372adf2d09a86e"
+    },
+    {
+      "case": "biblioteca:76-rainha-de-ouros",
+      "unchanged": true,
+      "sha256": "462ae38249d6c8db44bf31622756225d6c39f6239246fea065a2d71c1513e300"
+    },
+    {
+      "case": "dia:77-rei-de-ouros",
+      "unchanged": true,
+      "sha256": "2886abf3e731d61a11c3363f866ecd1d7d3017fcb772c974f1594633ee444f1f"
+    },
+    {
+      "case": "biblioteca:77-rei-de-ouros",
+      "unchanged": true,
+      "sha256": "08fa63887838adada85069e3ce584553f7a902d8982338e1923b65c1cc99bb03"
+    },
+    {
+      "case": "tiragem:conselho",
+      "unchanged": true,
+      "sha256": "23f2e4307a620a221dec0195b99f8164e1bc45a3452755c8758475a49e8df7af"
+    },
+    {
+      "case": "tiragem:tres-tempos",
+      "unchanged": true,
+      "sha256": "5e1699914edd81654a669f49ec1f3cc459900a5e5c3a389e0b67436cef1cdf96"
+    },
+    {
+      "case": "tiragem:dois-caminhos",
+      "unchanged": true,
+      "sha256": "99e87c8230ae933ce0bba029583b4e48693aa086651015cb9200770ee774c37e"
+    },
+    {
+      "case": "tiragem:cruz-celta",
+      "unchanged": true,
+      "sha256": "80b152fa2bb452cff5ecabf67a87d6bf31e09984b10496cd6122d9c0bc3690b9"
+    },
+    {
+      "case": "tiragem:mesa-real",
+      "unchanged": true,
+      "sha256": "9deb4437265b06fa7b1cde6da20bed5e16009519d0efdabdb9d557c006cb413a"
+    },
+    {
+      "case": "tiragem:amor-relacao",
+      "unchanged": true,
+      "sha256": "16c9e8dfdeeeaa8bd9bc48782631fee51644da94d32df77bd67d30e7d238fca3"
+    },
+    {
+      "case": "tiragem:vinculo-percepcoes",
+      "unchanged": true,
+      "sha256": "23809e805931f1e341256cdd94f75a7e14ae4b917079c9b1d36cea0ad9644749"
+    },
+    {
+      "case": "tiragem:trabalho-vocacao",
+      "unchanged": true,
+      "sha256": "b2d9e024978e6de2cada8ed77fd2611562393303a87e647f0aaba7744a903631"
+    },
+    {
+      "case": "tiragem:dinheiro-recursos",
+      "unchanged": true,
+      "sha256": "52b130db2c7335fb346901fa898b446deb19d7b32799d377c78024208d49e03c"
+    },
+    {
+      "case": "tiragem:sombra-integracao",
+      "unchanged": true,
+      "sha256": "bb6819f111eb4072ee8099d3d03a4e1df123d2e3d5a97d8fb0f7ec3b0536313a"
+    },
+    {
+      "case": "tiragem:ciclo-12-meses",
+      "unchanged": true,
+      "sha256": "394c5311c5cc07bfcd75f3d3e33c89b3092a3680ac683b8dfd5ba95746d8bcc5"
+    },
+    {
+      "case": "tiragem:mandala-ano",
+      "unchanged": true,
+      "sha256": "b077ddef083e97fa59976275a83a5524af686531926640e30c347daadb92f6d6"
+    },
+    {
+      "case": "tiragem:arvore-da-vida",
+      "unchanged": true,
+      "sha256": "9f45ea475c178a415996a27e525f352117018c2ccebd4d5f94b3da196f23e2f6"
+    },
+    {
+      "case": "tiragem:proposito-caminho",
+      "unchanged": true,
+      "sha256": "ea55c761d2729dd25cbcac28eb36950c787d6d5150a5d71a8b9535e9eba01702"
+    },
+    {
+      "case": "tiragem:cura-emocional",
+      "unchanged": true,
+      "sha256": "24398bdd4d3f8aa9b10410108508f80e73dc89943ac5e7190e58dbf76a10ea06"
+    },
+    {
+      "case": "sequencia:1",
+      "unchanged": true,
+      "sha256": "212b56e494c87a64293d54ddf8e0391c8a2326a81d2c13313e4e66c97fd80496"
+    },
+    {
+      "case": "sequencia:3",
+      "unchanged": true,
+      "sha256": "ef192c5ca1100609f0d6836815ee89656b8a9606e1bf67459ee1096479bb71ce"
+    },
+    {
+      "case": "sequencia:10",
+      "unchanged": true,
+      "sha256": "57206524db96cc105eb741edfa83aadaf7332da8f7fced951caf8c2270114f27"
+    },
+    {
+      "case": "sequencia:78",
+      "unchanged": true,
+      "sha256": "0b196b33d77fbaa8e399bf3733cae23907ec098a098ccf101f05b41feed1d6da"
+    }
+  ],
+  "preservedFiles": [
+    {
+      "name": "orb-engine-v68.js",
+      "sha256": "c9b521fd86a846ed6a3429e0902c32676cf9048f2be03fb985f27513af95a15b",
+      "unchanged": true
+    },
+    {
+      "name": "living-universe-core-v524.js",
+      "sha256": "ac575bcfacca3bb3b2ef15c449f6a07ffc8e547481ef1e55f2c41ad73f93136c",
+      "unchanged": true
+    },
+    {
+      "name": "living-universe-core-v524.css",
+      "sha256": "89a1008144a677cbf93129068849de34c76bae175fa4068c8ad17de12562e3a4",
+      "unchanged": true
+    },
+    {
+      "name": "styles.css",
+      "sha256": "1b8062722cf8807dda1357e39a35b65121afa1741f8b0634feafc0791104b217",
+      "unchanged": true
+    },
+    {
+      "name": "routes.js",
+      "sha256": "ba22adb09e5db952d5763c58e8a70c500f11c4e0c8297b93cca3dae5b572c99b",
+      "unchanged": true
+    },
+    {
+      "name": "data/cards.js",
+      "sha256": "18e5a1a3bcecf27fdb9c14c44c964a61f6eacfadc2f52ccaa76f0cbf60ee7cc3",
+      "unchanged": true
+    },
+    {
+      "name": "lib/tarot-state.js",
+      "sha256": "7082db146e8bb73e50d086949c1e81fe4c4994c993407fbe02cc5217d39cb6e5",
+      "unchanged": true
+    },
+    {
+      "name": "lib/daily-card.js",
+      "sha256": "7df0232afc2c0553bb109482f43795ee9f4434dde28aeeb3d6c1513b2cc48256",
+      "unchanged": true
+    },
+    {
+      "name": "spread-state-v310.js",
+      "sha256": "66ee2bd54059be69584626f3115a720eac2d9a79b0474a566d01e013c49669b4",
+      "unchanged": true
+    },
+    {
+      "name": "premium-entitlement-v310.js",
+      "sha256": "bbc2f493b574c40ec60c0245e555cad28358ef73f24ed9b8bcea9aedf9d7c513",
+      "unchanged": true
+    },
+    {
+      "name": "whit-alma-divina-core-v1.js",
+      "sha256": "65e36dc67273d9a2d28eac9a8a8355863c7c88078a3754ad3f89da79b3578e98",
+      "unchanged": true
+    },
+    {
+      "name": "whit-alma-divina-voz-v1.js",
+      "sha256": "5b8c817d0fce625ab36d52fd1402dcf7d6f9afefe28c80fedbb911d62742413d",
+      "unchanged": true
+    },
+    {
+      "name": "whit-alma-divina-tiragens-v1.js",
+      "sha256": "65187aea635ab897513dfc39f7870e7bc8740c3f45ccf4c8d3836e00f35ff11f",
+      "unchanged": true
+    },
+    {
+      "name": "whit-carta-do-dia-conteudo-v1.js",
+      "sha256": "24fea5e953393ab450a05d96d9726f8d6f3ffd1ae688560dbe1580d470b27b08",
+      "unchanged": true
+    },
+    {
+      "name": "worlds/library.js",
+      "sha256": "3fa62ea2ca9ed9baf37545e465ae3fe618eb3f4e750e00e88bbe893cdd05487e",
+      "unchanged": true
+    },
+    {
+      "name": "worlds/journal.js",
+      "sha256": "4de87cdebbd8c8bca6ca26b3ad3b968dba13f9f3031efe6e960d254e3dd1472a",
+      "unchanged": true
+    },
+    {
+      "name": "worlds/account.js",
+      "sha256": "7dd6d1b64c9fd82bf9b574f56c879d96af5401f2618152e3e3173a98743152be",
+      "unchanged": true
+    }
+  ],
+  "offlineCoreFiles": 50,
+  "offlineCoreExists": true,
+  "royalArchiveStress": {
+    "consultations": 8,
+    "bytes": 1975684,
+    "longestComplete": 11945,
+    "reloadExact": true
+  }
+}

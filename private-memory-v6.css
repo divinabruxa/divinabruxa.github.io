@@ -1,0 +1,5 @@
+.private-memory{margin:1.4rem 0;padding:clamp(1rem,3vw,1.8rem);border:1px solid rgba(218,183,112,.28);border-radius:1.25rem;background:rgba(16,8,32,.45);overflow-wrap:anywhere}
+.private-memory h2{font-size:1.3rem;margin-top:0}.private-memory p{line-height:1.7}.private-memory__actions{display:flex;flex-wrap:wrap;gap:.7rem}.private-memory button{white-space:normal;max-width:100%;padding:.8rem 1rem}.private-memory details{margin:1rem 0;padding:.8rem;border:1px solid rgba(218,183,112,.2);border-radius:.7rem}.private-memory summary{cursor:pointer;line-height:1.6}.private-memory__reading{white-space:pre-wrap}.card-memory-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}.card-memory-actions button{padding:.8rem;white-space:normal}
+@media(max-width:480px){.private-memory__actions button{width:100%}.private-memory details{padding:.65rem}.private-memory{padding:.9rem}}
+
+.whit-memory-state{font-size:.85rem;line-height:1.6;opacity:.85;margin:.8rem 0;overflow-wrap:anywhere}

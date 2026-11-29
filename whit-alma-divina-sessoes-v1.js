@@ -1,9 +1,11 @@
 /** Leituras estáveis por dia e histórico local de sequências. Não sorteia cartas. */
+import { SPREADS } from './spread-state-v310.js';
 import { whitCard } from './whit-alma-divina-base-v1.js';
 import { whitHash } from './whit-alma-divina-utils-v1.js';
 const DAILY_PREFIX='divina-bruxa.whit.daily.snapshot.v1.';
+const CONSULTATIONS_KEY='divina-bruxa.whit.consultations.history.v1';
 const ARCHIVE_KEY='divina-bruxa.whit.tarot.sequence.history.v1';
-const FIELDS=['title','essence','paragraphs','story','closing','heartline','whisper','tendencyText','counselText','depthOptions','depthResponses','signature','version','scope','spreadId','topic','intent','seed','consultationContext','symbolicNotice','provenance','engineProfile','dailyProfile'];
+const FIELDS=['title','essence','paragraphs','story','closing','heartline','whisper','tendencyText','counselText','depthOptions','depthResponses','signature','version','scope','spreadId','topic','intent','seed','consultationContext','symbolicNotice','provenance','engineProfile','dailyProfile','chapters','spatialProfile','methodProfile'];
 const freeze=v=>{if(v&&typeof v==='object'&&!Object.isFrozen(v)){Object.values(v).forEach(freeze);Object.freeze(v);}return v;};
 function compact(reading){
   if(!reading?.title||!reading?.essence||!reading?.depthResponses?.complete)throw new TypeError('Leitura incompleta.');
@@ -20,6 +22,12 @@ export function sequenceIdentity(cards,question=''){
   if(typeof question!=='string'||question.length>700)throw new TypeError('Pergunta inválida.');
   return JSON.stringify({cards:canonical(cards),question:question.trim()});
 }
+export function consultationIdentity({cards,spreadId,question='',seed=''}){
+  const definition=SPREADS[spreadId];
+  if(!definition||cards.length!==definition.positions.length)throw new TypeError('A tiragem precisa estar completa.');
+  if(typeof question!=='string'||question.length>700||typeof seed!=='string'||seed.length>200)throw new TypeError('Contexto inválido.');
+  return JSON.stringify({spreadId,cards:canonical(cards),question:question.trim(),seed});
+}
 export function createWhitSessions(storage){
   const memory=new Map(),durable=new Map(),parsed=new Map();
   function read(key){if(memory.has(key))return memory.get(key);try{const raw=storage?.getItem(key)||null;if(raw)memory.set(key,raw);return raw;}catch{return null;}}
@@ -31,7 +39,21 @@ export function createWhitSessions(storage){
       try{return Array.isArray(e?.canonicalIds)&&e.id===sequenceIdentity(e.canonicalIds,e.question)&&validReading(e.reading,e.canonicalIds);}catch{return false;}
     }).slice(-8).map(e=>({...e,persisted:durable.get(ARCHIVE_KEY)??true})):[];
   }
+  function consultations(){
+    const entries=parse(CONSULTATIONS_KEY,4000000);
+    return Array.isArray(entries)?entries.filter(e=>{try{return e.id===consultationIdentity({cards:e.canonicalIds,spreadId:e.spreadId,question:e.question,seed:e.seed})&&validReading(e.reading,e.canonicalIds);}catch{return false;}}).slice(-8).map(e=>({...e,persisted:durable.get(CONSULTATIONS_KEY)??true})):[];
+  }
   return Object.freeze({
+    consultation({cards,spreadId,question='',seed='',generate}){
+      const id=consultationIdentity({cards,spreadId,question,seed}),entries=consultations(),existing=entries.find(e=>e.id===id);
+      if(existing)return freeze(existing);
+      const ids=canonical(cards),reading=compact(generate({cards,positions:SPREADS[spreadId].positions,scope:`tiragem-${spreadId}`,question:question.trim(),seed}));
+      if(!validReading(reading,ids))throw new TypeError('Tiragem inválida.');
+      const record={id,spreadId,canonicalIds:ids,question:question.trim(),seed,createdAt:new Date().toISOString(),reading};
+      const persisted=write(CONSULTATIONS_KEY,JSON.stringify([...entries,record].slice(-8)));
+      return freeze({...record,persisted});
+    },
+    consultations:()=>freeze(consultations()),
     daily({dateKey,card,seed,generate}){
       if(!/^\d{4}-\d{2}-\d{2}$/.test(dateKey))throw new TypeError('Data inválida.');
       const id=canonical([card])[0],key=DAILY_PREFIX+dateKey;

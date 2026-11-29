@@ -7,11 +7,11 @@ import { dailyCardIndex, dailyStorageKey, dateKeyInTimeZone } from './lib/daily-
 import { createSpreadState, revealSpreadPosition, SPREAD_LIST, SPREADS, spreadStorageKey, validateSpreadState } from './spread-state-v310.js';
 import { checkPremiumEntitlement } from './premium-entitlement-v310.js';
 import { createTarotState, revealNext, shuffleWaiting, validateTarotState } from './lib/tarot-state.js';
-import { createJournalWorld } from './worlds/journal.js';
+import { createJournalWorld } from './journal-world-v6.js';
 import { createLibraryWorld } from './worlds/library.js';
 import { createSchoolWorld } from './school-world-v322.js';
 import { createWhitWorld } from './whit-world-v401.js';
-import { createAccountWorld } from './worlds/account.js';
+import { createAccountWorld } from './account-world-v6.js';
 import { createConsultationsWorld } from './worlds/consultations.js';
 import { createMusicWorld } from './worlds/music.js';
 import { createPremiumWorld } from './premium-world-v310.js';
@@ -23,7 +23,12 @@ import { createLivingUniverseV524 } from './living-universe-core-v524.js';
 import { whitHash as arbitrioHash, secureWhitSeed as secureArbitrioSeed } from './whit-alma-divina-utils-v1.js';
 import { whitTarotReading } from './whit-alma-divina-core-v1.js';
 import { createWhitSessions } from './whit-alma-divina-sessoes-v1.js';
-const whitSessions = createWhitSessions({ getItem:key=>localStorage.getItem(key), setItem:(key,value)=>localStorage.setItem(key,value) });
+import { createPrivateStorage } from './private-storage-v6.js';
+import { createPrivateMemoryPanel } from './private-memory-panel-v6.js';
+// Somente dados pessoais locais passam por esta fachada. A sessão de conta permanece em sessionStorage.
+const localStorage = createPrivateStorage({getItem:key=>globalThis.localStorage.getItem(key),setItem:(key,value)=>globalThis.localStorage.setItem(key,value),removeItem:key=>globalThis.localStorage.removeItem(key),key:index=>globalThis.localStorage.key(index),get length(){return globalThis.localStorage.length;}});
+let privateViewsReady=false;
+let whitSessions = createWhitSessions({ getItem:key=>localStorage.getItem(key), setItem:(key,value)=>localStorage.setItem(key,value) });
 
 const REDUCED_MOTION = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const TAROT_KEY = 'divina-bruxa-3.tarot-livre.v1';
@@ -106,7 +111,8 @@ function unlockJourneyViewport() {
 
 function announce(message) {
   announcer.textContent = '';
-  requestAnimationFrame(() => { announcer.textContent = message; });
+  const revision=localStorage.revision();
+  requestAnimationFrame(() => { if(revision===localStorage.revision())announcer.textContent = message; });
 }
 
 function creationStory(creation) {
@@ -224,6 +230,7 @@ function applyRoute(route, { push = true, focus = true, animate = true } = {}) {
     if (next === 'escola') school.activate();
     if (next === 'biblioteca') library.activate();
     if (next === 'diario') journal.activate();
+    if (next === 'diario') memoryPanel.render();
     if (next === 'whit') whit.activate();
     if (next === 'consultas') consultations.activate();
     if (next === 'premium') premium.activate();
@@ -711,8 +718,11 @@ const dialogArbitrioSignature = document.querySelector('#dialogArbitrioSignature
 const dialogArbitrioAction = document.querySelector('#dialogArbitrioAction');
 const dialogArbitrioNote = document.querySelector('#dialogArbitrioNote');
 let dialogArbitrioContext = null;
+let dialogCurrentCard=null;
+let dialogCreation=null;
 
 function renderDialogArbitrio(creation) {
+  dialogCreation=creation;
   dialogArbitrio.hidden = !creation;
   dialogCardOracle.hidden = !creation;
   if (!creation) {
@@ -729,6 +739,7 @@ function renderDialogArbitrio(creation) {
 }
 
 function showCardDialog(card, position, publicHref = '', oracleText = '', options = {}) {
+  dialogCurrentCard=card;
   const arbitrioEnabled = options.arbitrio !== false;
   dialogCardImage.src = `assets/cards/${card.image}`;
   dialogCardImage.alt = card.name;
@@ -1127,7 +1138,8 @@ const spreads = {
     }
     const cards = this.state.order.slice(0, revealed).map(cardId => CARD_BY_ID.get(cardId));
     const seed = this.arbitrioSeed();
-    const synthesis = whitTarotReading({
+    const snapshot = revealed===total ? whitSessions.consultation({cards,spreadId:this.state.spreadId,question:this.state.intention,seed,generate:whitTarotReading}) : null;
+    const synthesis = snapshot?.reading || whitTarotReading({
       cards,
       positions:this.definition.positions.slice(0, revealed),
       seed,
@@ -1141,7 +1153,7 @@ const spreads = {
     }
     this.synthesis = synthesis;
     this.nodes.synthesisTitle.textContent = synthesis.title;
-    this.nodes.synthesisPrompt.textContent = 'Essência da Tiragem';
+    this.nodes.synthesisPrompt.textContent = snapshot?.persisted===false ? 'Essência da Tiragem · memória temporária nesta aba' : 'Essência da Tiragem';
     this.nodes.synthesisStory.textContent = synthesis.essence;
     this.nodes.synthesisClosing.textContent = '';
     renderLivingDepth(this.nodes.depthChoices, this.nodes.depthResponse, synthesis);
@@ -1302,6 +1314,7 @@ spreads.nodes.premiumAction.addEventListener('click', () => {
 });
 
 const school = createSchoolWorld({
+  storage:localStorage,
   cards:CARDS,
   showCard:(card, position, publicHref = '', text = '') => showCardDialog(card, position, publicHref, text, { arbitrio:false }),
   announce
@@ -1313,9 +1326,10 @@ const library = createLibraryWorld({
     scope:'biblioteca'
   })
 });
-const journal = createJournalWorld({ announce });
+const journal = createJournalWorld({ announce, storage:localStorage });
 const navigate = route => applyRoute(route);
 const whit = createWhitWorld({
+  storage:localStorage,
   announce,
   navigate,
   cards:CARDS,
@@ -1323,7 +1337,7 @@ const whit = createWhitWorld({
   guides:LIBRARY_GUIDES
 });
 const consultations = createConsultationsWorld({ announce });
-const account = createAccountWorld({ announce });
+const account = createAccountWorld({ announce, onIdentityChange(userId){if(localStorage.setOwner(userId)&&privateViewsReady)resetPrivateViews();} });
 const premium = createPremiumWorld({
   navigate,
   announce,
@@ -1333,6 +1347,50 @@ const store = createStoreWorld({ announce });
 const music = createMusicWorld({ announce });
 const videos = createVideosWorld({ announce });
 const skins = createSkinsWorld({ navigate, announce });
+
+// A mudança de perfil descarta caches, rascunhos visíveis e pedidos antigos de acesso.
+function resetPrivateViews(){
+  announcer.textContent='';
+  whitSessions=createWhitSessions(localStorage);
+  clearTimeout(tarot.resetTimer);tarot.resetArmed=false;tarot.nodes.reset.textContent='Novo círculo';
+  tarot.state=loadTarotState();tarot.arbitrioByPosition.clear();tarot.sequenceReading=null;tarot.nodes.sequenceQuestion.value='';
+  for(const key of ['sequenceTitle','sequenceStatus','sequenceEssence'])tarot.nodes[key].textContent='';
+  renderLivingDepth(tarot.nodes.sequenceChoices,tarot.nodes.sequenceResponse,null);
+  for(const key of ['arbitrioTitle','arbitrioWhisper','arbitrioStory','arbitrioClosing','arbitrioSignature'])tarot.nodes[key].textContent='';
+  tarot.render();
+  daily.revealedInMemory.clear();daily.render();
+  spreads.entitlementRequest++;spreads.premiumAccess={active:false,status:'unknown',entitlementKey:null};spreads.disarmReset();
+  spreads.state=loadSpreadState(rememberedSpreadId());
+  for(const key of ['synthesisTitle','synthesisPrompt','synthesisStory','synthesisClosing','synthesisSignature'])spreads.nodes[key].textContent='';
+  spreads.render();
+  school.resetScope();journal.resetScope();whit.resetScope();
+  if(cardDialog.open)cardDialog.close();dialogArbitrioContext=null;dialogCurrentCard=null;renderDialogArbitrio(null);
+  for(const node of [dialogCardName,dialogCardPosition,dialogCardOracle,dialogReferenceText,dialogArbitrioTitle,dialogArbitrioClosing,dialogArbitrioSignature])node.textContent='';
+  dialogCardImage.removeAttribute('src');dialogCardImage.alt='';dialogPublicLink.removeAttribute('href');
+  for(const section of [tarotWorld,dailyWorld,spreadsWorld,schoolWorld,journalWorld,whitWorld])section.inert=localStorage.scope()==='locked';
+  memoryPanel.render();
+  if(currentRoute==='tiragens'&&localStorage.scope()!=='locked')spreads.verifyPremium();
+}
+function memoryRecords(){
+  const named=record=>({...record,cardNames:record.canonicalIds.map(id=>CARDS.find(card=>card.canonicalId===id)?.name||id)});
+  const records=[...whitSessions.history().map(r=>({...r,label:'Tarot Livre'})),...whitSessions.consultations().map(r=>({...r,label:SPREADS[r.spreadId].name}))];
+  try{for(const [key,value] of Object.entries(localStorage.exportCurrent().records).filter(([key])=>key.startsWith('divina-bruxa.whit.daily.snapshot.v1.')).slice(-8)){
+    const r=JSON.parse(value);if(CARDS.some(c=>c.canonicalId===r.canonicalId)&&r.reading?.title&&r.reading?.essence&&typeof r.reading?.depthResponses?.complete==='string')records.push({...r,canonicalIds:[r.canonicalId],label:'Carta do Dia · '+r.dateKey});
+  }}catch{}
+  return records.map(named);
+}
+const memoryPanel=createPrivateMemoryPanel({storage:localStorage,getRecords:memoryRecords,compose:value=>journal.compose(value),onDataChange:resetPrivateViews,announce});
+const cardMemoryActions=document.createElement('div');cardMemoryActions.className='card-memory-actions';
+for(const [label,action] of [
+  ['Estudar na Escola',()=>{if(!dialogCurrentCard)return;school.openCard(dialogCurrentCard);cardDialog.close();applyRoute('escola');}],
+  ['Refletir no Diário',()=>{if(!dialogCurrentCard)return;const card=dialogCurrentCard;const reading=dialogCreation;cardDialog.close();applyRoute('diario');journal.compose({title:card.name,body:[card.name,reading?.essence||'', 'Minha reflexão:'].filter(Boolean).join('\n\n'),tags:['tarot',card.name]});}]
+]){const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',action);cardMemoryActions.append(b);}
+dialogPublicLink.after(cardMemoryActions);
+privateViewsReady=true;
+resetPrivateViews();
+account.restoreIdentity();
+addEventListener('focus',()=>account.recheckIdentity());
+addEventListener('storage',event=>{if(event.key===null||event.key?.startsWith('divina-bruxa.private.v6.')||event.key?.startsWith('divina-bruxa-3.diario.')||event.key?.startsWith('divina-bruxa.whit.'))resetPrivateViews();});
 
 document.querySelector('#closeCardDialog').addEventListener('click', () => cardDialog.close());
 cardDialog.addEventListener('click', event => {

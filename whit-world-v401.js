@@ -17,18 +17,18 @@ const PAGE_PATTERN = /^[a-z0-9][a-z0-9-]*\.html$/;
 
 const clean = (value, limit = 4000) => String(value ?? '').replaceAll('\0', '').trim().slice(0, limit);
 
-function storedPreference() {
+function storedPreference(storage) {
   try {
-    const value = JSON.parse(localStorage.getItem(PROFILE_KEY) || 'null');
+    const value = JSON.parse(storage.getItem(PROFILE_KEY) || 'null');
     return normalizePreferredName(value?.preferredName);
   } catch {
     return '';
   }
 }
 
-function storedSpiritMode() {
+function storedSpiritMode(storage) {
   try {
-    const value = clean(localStorage.getItem(SPIRIT_MODE_KEY), 30);
+    const value = clean(storage.getItem(SPIRIT_MODE_KEY), 30);
     return ['livre', 'jesus', 'cacurucaia', 'duas-vozes'].includes(value) ? value : 'livre';
   } catch {
     return 'livre';
@@ -69,9 +69,9 @@ function validMessage(item) {
   };
 }
 
-function loadMessages() {
+function loadMessages(storage) {
   try {
-    const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    const parsed = JSON.parse(storage.getItem(STORAGE_KEY) || '[]');
     if (!Array.isArray(parsed)) return [];
     return parsed.map(validMessage).filter(Boolean).slice(-MAX_MESSAGES);
   } catch {
@@ -79,7 +79,7 @@ function loadMessages() {
   }
 }
 
-export function createWhitWorld({ announce, navigate, cards = [], worlds = {}, guides = [] }) {
+export function createWhitWorld({ announce, navigate, cards = [], worlds = {}, guides = [], storage = globalThis.localStorage }) {
   const nodes = {
     chamber:document.querySelector('.whit-chamber'),
     conversation:document.querySelector('#whitConversation'),
@@ -88,16 +88,20 @@ export function createWhitWorld({ announce, navigate, cards = [], worlds = {}, g
     clear:document.querySelector('#whitClear')
   };
   nodes.submit = nodes.form.querySelector('button[type="submit"]');
+  nodes.persistence=document.createElement('p');nodes.persistence.className='whit-memory-state';nodes.persistence.setAttribute('role','status');nodes.persistence.textContent='Conversa local neste navegador, sem sincronização.';nodes.form.after(nodes.persistence);
 
-  const preferredName = storedPreference();
-  const spiritMode = storedSpiritMode();
-  let messages = loadMessages();
+  let preferredName = storedPreference(storage);
+  let spiritMode = storedSpiritMode(storage);
+  let messages = loadMessages(storage);
   let consultationContext = null;
   let thinking = false;
   let clearTimer = 0;
+  let scopeRevision=0;
+  let saveFailed=false;
 
   function save() {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(messages.slice(-MAX_MESSAGES))); } catch {}
+    try { storage.setItem(STORAGE_KEY, JSON.stringify(messages.slice(-MAX_MESSAGES))); saveFailed=false; } catch { saveFailed=true; announce?.('A conversa continua nesta aba, mas não pôde ser salva no aparelho.'); }
+    nodes.persistence.textContent=saveFailed?'A conversa continua apenas nesta aba; não foi possível salvar no aparelho. Exporte a memória antes de fechar.':'Conversa salva neste perfil local, sem sincronização.';
   }
 
   function renderAction(action) {
@@ -184,7 +188,9 @@ export function createWhitWorld({ announce, navigate, cards = [], worlds = {}, g
     render();
     setThinking(true);
 
+    const revision=scopeRevision;
     requestAnimationFrame(() => {
+      if(revision!==scopeRevision)return;
       try {
         const creation = storyResponse(input, {
           mode:'integracao',
@@ -250,9 +256,9 @@ export function createWhitWorld({ announce, navigate, cards = [], worlds = {}, g
     nodes.clear.textContent = 'Limpar conversa';
     save();
     render();
-    announce?.('A conversa local foi limpa.');
+    announce?.(saveFailed?'A limpeza não pôde ser confirmada no aparelho.':'A conversa deste perfil local foi limpa.');
   });
 
   render();
-  return Object.freeze({ activate:render, version:STORY_ENGINE_VERSION });
+  return Object.freeze({ activate:render, version:STORY_ENGINE_VERSION, resetScope(){scopeRevision++;clearTimeout(clearTimer);nodes.clear.dataset.armed='false';nodes.clear.textContent='Limpar conversa';preferredName=storedPreference(storage);spiritMode=storedSpiritMode(storage);messages=loadMessages(storage);consultationContext=null;nodes.input.value='';saveFailed=false;nodes.persistence.textContent='Conversa local neste navegador, sem sincronização.';setThinking(false);render();} });
 }

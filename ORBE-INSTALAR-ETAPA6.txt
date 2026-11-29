@@ -1,0 +1,37 @@
+DIVINA BRUXA — MACROETAPA 6 DE 8
+Base necessária: etapa 5 no mesmo repositório divinabruxa/divinabruxa.github.io.
+
+1. Guarde uma cópia do estado atual do GitHub. Baixe o pacote principal e extraia os arquivos.
+2. Envie para a RAIZ do mesmo repositório os onze arquivos de funcionamento abaixo, juntos na mesma alteração. Substitua os nomes existentes e adicione os novos. Não crie pastas e não envie o ZIP como se fosse o site.
+
+app.js
+index.html
+school-world-v322.js
+sw.js
+whit-alma-divina-sessoes-v1.js
+whit-world-v401.js
+account-world-v6.js
+journal-world-v6.js
+private-memory-panel-v6.js
+private-memory-v6.css
+private-storage-v6.js
+
+3. Adicione também whit-alma-divina-privacidade-etapa6.test.mjs na raiz para conservar os testes. Os relatórios ORBE-* são documentação e podem acompanhar a entrega. O ZIP de retorno não é um arquivo de funcionamento do site.
+4. Não apague assets, data, lib, worlds, testes anteriores ou qualquer arquivo antigo. Os novos controladores de conta e Diário ficam na raiz; os dois controladores antigos são preservados, mas deixam de ser os imports ativos do app.
+5. Confirme o commit e aguarde a publicação do GitHub Pages. Abra o site novamente. O cache desta entrega é divina-bruxa-3-shell-20261129-memoria-6. Evite limpar dados do site para forçar atualização: essa ação pode remover seu Diário.
+6. Abra Diário: confira o perfil e o aviso de memória local. Registros antigos aparecem no visitante. Ao entrar em uma conta, eles não são copiados automaticamente. Se desejar, use “Copiar registros do visitante para esta conta”; conflitos são mantidos na conta e os originais ficam no visitante.
+7. Teste uma carta na Biblioteca, abra o estudo e prepare uma reflexão. Revise antes de guardar. Complete uma tiragem disponível e reabra no painel do Diário. Exporte a memória antes de qualquer limpeza deliberada.
+
+VERIFICAÇÃO LOCAL
+node --test whit-alma-divina-*.test.mjs
+npm test
+
+Resultado desta entrega: 197 testes Whit aprovados; suíte geral 260 testes, 256 aprovados e quatro falhas herdadas, detalhadas no relatório. Não significa que login em produção, iPhone, Premium, PWA ou offline tenham sido certificados.
+
+PRIVACIDADE
+Os registros permanecem neste navegador, sem criptografia e sem sincronização em nuvem. Separação por perfil não é um cofre. Exportações contêm texto pessoal. Fechar a aba ou sair não apaga o arquivo local; o apagamento da memória é separado e exige confirmação. A exportação é JSON legível, sem restauração automática nesta etapa.
+
+RETORNO
+Use DIVINA-BRUXA-ETAPA6-RETORNO.zip apenas para voltar ao código da etapa 5. Exporte antes. As chaves novas não são removidas pelo retorno e o código antigo não lê os perfis novos; isso pode tornar registros recentes invisíveis até reinstalar a etapa 6. O retorno de código não restaura dados deliberadamente apagados.
+
+Próxima: etapa 7 (visual, tecnologia, segurança e iPhone). Depois: etapa 8 (validação e lançamento).

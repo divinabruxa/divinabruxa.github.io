@@ -1,0 +1,265 @@
+{
+  "stage": 6,
+  "totalStages": 8,
+  "date": "2026-11-29",
+  "baseCommit": "7d0a8b67911ec3e9f442e335f205e57fa809a04c",
+  "branch": "work/verdade-da-orbe-etapa-6",
+  "publishedByAssistant": false,
+  "implementationAndTestFiles": [
+    {
+      "name": "app.js",
+      "bytes": 64237,
+      "sha256": "1a61106e04461d9a9bfcb467489c36701937e7a89133d427db8fd8498d5a779b",
+      "syntaxPassed": true,
+      "action": "replace"
+    },
+    {
+      "name": "index.html",
+      "bytes": 35286,
+      "sha256": "cc6340d57e359355f56eb5a302c055b000cca1e3b0a5cb739d27fd88ed6cc607",
+      "syntaxPassed": null,
+      "action": "replace"
+    },
+    {
+      "name": "school-world-v322.js",
+      "bytes": 8046,
+      "sha256": "bda69403957c69d7f029380910b2d28330a40217224ef94bcc6de417c482d597",
+      "syntaxPassed": true,
+      "action": "replace"
+    },
+    {
+      "name": "sw.js",
+      "bytes": 3425,
+      "sha256": "10155dc4fdc8a034954dd21b65633ac623037f904cb5f58ceb93c233fa673780",
+      "syntaxPassed": true,
+      "action": "replace"
+    },
+    {
+      "name": "whit-alma-divina-sessoes-v1.js",
+      "bytes": 6543,
+      "sha256": "7b37a25599b323253028ddee9f1a04930fefb90f882cccc8a46b9c487f40657d",
+      "syntaxPassed": true,
+      "action": "replace"
+    },
+    {
+      "name": "whit-world-v401.js",
+      "bytes": 10408,
+      "sha256": "aceba8a2f1f827fa07907bc5749f7d8fce3d30256109bb5925da819dde43dd19",
+      "syntaxPassed": true,
+      "action": "replace"
+    },
+    {
+      "name": "account-world-v6.js",
+      "bytes": 16382,
+      "sha256": "68b66d94c60be376202fd8bbe2dc5e3d45d9c5f869f3ba14a620fe326ba0f210",
+      "syntaxPassed": true,
+      "action": "add"
+    },
+    {
+      "name": "journal-world-v6.js",
+      "bytes": 9923,
+      "sha256": "060c5ed9ab88aa5cb4c71ce699b295e99e9d9cb88fa27406af096a2368596a12",
+      "syntaxPassed": true,
+      "action": "add"
+    },
+    {
+      "name": "private-memory-panel-v6.js",
+      "bytes": 5688,
+      "sha256": "61bffac2a5bd44e5a2a9a9f7c780f8133c198beee980ea32e2a6a3fe231a1cee",
+      "syntaxPassed": true,
+      "action": "add"
+    },
+    {
+      "name": "private-memory-v6.css",
+      "bytes": 989,
+      "sha256": "29f93e9a02f0c274a672789b5e7ac6fea498cbeb14c6dd75a35dc2eb54532148",
+      "syntaxPassed": null,
+      "action": "add"
+    },
+    {
+      "name": "private-storage-v6.js",
+      "bytes": 4611,
+      "sha256": "654a838df4e2dfa20d8d83cd25c1c156385c953901ebf36441dfdc92e7aec9db",
+      "syntaxPassed": true,
+      "action": "add"
+    },
+    {
+      "name": "whit-alma-divina-privacidade-etapa6.test.mjs",
+      "bytes": 20379,
+      "sha256": "e0af15c1c2e8ef70693ea0fd0528a7bf2df70d9f4f085fa2ae2f64b5362246a1",
+      "syntaxPassed": true,
+      "action": "add"
+    }
+  ],
+  "documents": [
+    {
+      "name": "DIVINA-BRUXA-ETAPA6-RETORNO.zip",
+      "bytes": 33259,
+      "sha256": "e976a0a4e2f3c7ad267b5e1ce5858d3e0f468f904c41bdda6f8f3e421e4765d3"
+    },
+    {
+      "name": "ORBE-ETAPA6-COMPARACOES.json",
+      "bytes": 31117,
+      "sha256": "303942d0626c464214421ffd964718e89463684b41b4cc0df726bae8697326b1"
+    },
+    {
+      "name": "ORBE-ETAPA6-PRIVACIDADE.md",
+      "bytes": 2346,
+      "sha256": "6cf297dbe8be9c070fdab3868e5ed3f627b8f500a2f47383da19ac672efb6c16"
+    },
+    {
+      "name": "ORBE-ETAPA6-TESTES-BASE.txt",
+      "bytes": 45029,
+      "sha256": "b3e2a0567cd3472b6953dd7bdaf0cac978576a107eefbae7ae7e8bbdc57e8e89"
+    },
+    {
+      "name": "ORBE-ETAPA6-TESTES-GERAIS.txt",
+      "bytes": 47661,
+      "sha256": "8784d32bb724bb2d7af9359abb27f43799691c4be058171fe223fd29f7df3a73"
+    },
+    {
+      "name": "ORBE-ETAPA6-TESTES-WHIT.txt",
+      "bytes": 17482,
+      "sha256": "566b0918ba612e2885e4e88acf7c0790c85cce82ced88582d96efdc7665d11d5"
+    },
+    {
+      "name": "ORBE-ETAPA6-VERIFICACAO-INTERFACE.md",
+      "bytes": 2565,
+      "sha256": "6a683546e190fdfded3cd911aadc00f43cc1b767fcc34b8eb023b0a69af96419"
+    },
+    {
+      "name": "ORBE-INSTALAR-ETAPA6.txt",
+      "bytes": 3009,
+      "sha256": "2f68ba3db39b6bc8e3b569e8d79e564c7ec4a0abb8baaebfcd43d5a343cdacb2"
+    },
+    {
+      "name": "ORBE-MACROETAPA-6.md",
+      "bytes": 8681,
+      "sha256": "93c1de921fe03e082a5bb729871df1a861e13f8fc495d2a69522f3bb65fb89e5"
+    }
+  ],
+  "checks": {
+    "whit": {
+      "tests": 197,
+      "pass": 197,
+      "fail": 0
+    },
+    "general": {
+      "tests": 260,
+      "pass": 256,
+      "fail": 4
+    },
+    "baselineGeneral": {
+      "tests": 230,
+      "pass": 226,
+      "fail": 4
+    },
+    "sameFourInheritedFailures": true,
+    "newTests": 30,
+    "narrativeComparisons": 175,
+    "unchangedFiles": [
+      {
+        "name": "orb-engine-v68.js",
+        "sha256": "c9b521fd86a846ed6a3429e0902c32676cf9048f2be03fb985f27513af95a15b",
+        "unchanged": true
+      },
+      {
+        "name": "living-universe-core-v524.js",
+        "sha256": "ac575bcfacca3bb3b2ef15c449f6a07ffc8e547481ef1e55f2c41ad73f93136c",
+        "unchanged": true
+      },
+      {
+        "name": "living-universe-core-v524.css",
+        "sha256": "89a1008144a677cbf93129068849de34c76bae175fa4068c8ad17de12562e3a4",
+        "unchanged": true
+      },
+      {
+        "name": "styles.css",
+        "sha256": "1b8062722cf8807dda1357e39a35b65121afa1741f8b0634feafc0791104b217",
+        "unchanged": true
+      },
+      {
+        "name": "routes.js",
+        "sha256": "ba22adb09e5db952d5763c58e8a70c500f11c4e0c8297b93cca3dae5b572c99b",
+        "unchanged": true
+      },
+      {
+        "name": "data/cards.js",
+        "sha256": "18e5a1a3bcecf27fdb9c14c44c964a61f6eacfadc2f52ccaa76f0cbf60ee7cc3",
+        "unchanged": true
+      },
+      {
+        "name": "lib/tarot-state.js",
+        "sha256": "7082db146e8bb73e50d086949c1e81fe4c4994c993407fbe02cc5217d39cb6e5",
+        "unchanged": true
+      },
+      {
+        "name": "lib/daily-card.js",
+        "sha256": "7df0232afc2c0553bb109482f43795ee9f4434dde28aeeb3d6c1513b2cc48256",
+        "unchanged": true
+      },
+      {
+        "name": "spread-state-v310.js",
+        "sha256": "66ee2bd54059be69584626f3115a720eac2d9a79b0474a566d01e013c49669b4",
+        "unchanged": true
+      },
+      {
+        "name": "premium-entitlement-v310.js",
+        "sha256": "bbc2f493b574c40ec60c0245e555cad28358ef73f24ed9b8bcea9aedf9d7c513",
+        "unchanged": true
+      },
+      {
+        "name": "whit-alma-divina-core-v1.js",
+        "sha256": "65e36dc67273d9a2d28eac9a8a8355863c7c88078a3754ad3f89da79b3578e98",
+        "unchanged": true
+      },
+      {
+        "name": "whit-alma-divina-voz-v1.js",
+        "sha256": "5b8c817d0fce625ab36d52fd1402dcf7d6f9afefe28c80fedbb911d62742413d",
+        "unchanged": true
+      },
+      {
+        "name": "whit-alma-divina-tiragens-v1.js",
+        "sha256": "65187aea635ab897513dfc39f7870e7bc8740c3f45ccf4c8d3836e00f35ff11f",
+        "unchanged": true
+      },
+      {
+        "name": "whit-carta-do-dia-conteudo-v1.js",
+        "sha256": "24fea5e953393ab450a05d96d9726f8d6f3ffd1ae688560dbe1580d470b27b08",
+        "unchanged": true
+      },
+      {
+        "name": "worlds/library.js",
+        "sha256": "3fa62ea2ca9ed9baf37545e465ae3fe618eb3f4e750e00e88bbe893cdd05487e",
+        "unchanged": true
+      },
+      {
+        "name": "worlds/journal.js",
+        "sha256": "4de87cdebbd8c8bca6ca26b3ad3b968dba13f9f3031efe6e960d254e3dd1472a",
+        "unchanged": true
+      },
+      {
+        "name": "worlds/account.js",
+        "sha256": "7dd6d1b64c9fd82bf9b574f56c879d96af5401f2618152e3e3173a98743152be",
+        "unchanged": true
+      }
+    ],
+    "offlineCoreFiles": 50,
+    "offlineCoreExists": true,
+    "royalArchiveStress": {
+      "consultations": 8,
+      "bytes": 1975684,
+      "longestComplete": 11945,
+      "reloadExact": true
+    },
+    "diffWhitespacePassed": true
+  },
+  "limits": [
+    "Sem criptografia ou sincronização em nuvem",
+    "Sem certificação de políticas de banco/RLS",
+    "Autenticação testada com mocks; fluxo real pendente",
+    "iPhone/Safari, VoiceOver, Premium real, PWA e offline real pendentes",
+    "Quatro falhas herdadas na suíte geral",
+    "Exportação JSON sem restauração automática"
+  ]
+}

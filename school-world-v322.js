@@ -10,14 +10,14 @@ function moduleCards(module, cards) {
   return [];
 }
 
-function loadProgress() {
+function loadProgress(storage) {
   try {
-    const value = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    const value = JSON.parse(storage.getItem(STORAGE_KEY));
     return new Set(Array.isArray(value) ? value.filter(id => SCHOOL_MODULES.some(module => module.id === id)) : []);
   } catch { return new Set(); }
 }
 
-export function createSchoolWorld({ cards, showCard, announce }) {
+export function createSchoolWorld({ cards, showCard, announce, storage = globalThis.localStorage }) {
   const nodes = {
     search:document.querySelector('#schoolSearch'),
     modules:document.querySelector('#schoolModules'),
@@ -39,10 +39,10 @@ export function createSchoolWorld({ cards, showCard, announce }) {
   };
   let selectedId = SCHOOL_MODULES[0].id;
   let practiceOpen = false;
-  const completed = loadProgress();
+  let completed = loadProgress(storage);
 
   function save() {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...completed])); } catch {}
+    try { storage.setItem(STORAGE_KEY, JSON.stringify([...completed])); return true; } catch { return false; }
   }
 
   function selected() {
@@ -160,9 +160,9 @@ export function createSchoolWorld({ cards, showCard, announce }) {
     const module = selected();
     if (completed.has(module.id)) completed.delete(module.id);
     else completed.add(module.id);
-    save();
+    const saved=save();
     render();
-    announce(completed.has(module.id) ? `${module.title} concluído.` : `${module.title} voltou ao caminho de estudo.`);
+    announce(!saved ? 'Progresso mantido apenas nesta aba; não foi possível salvar no aparelho.' : completed.has(module.id) ? `${module.title} concluído.` : `${module.title} voltou ao caminho de estudo.`);
   });
   nodes.next.addEventListener('click', () => {
     const currentIndex = SCHOOL_MODULES.findIndex(module => module.id === selectedId);
@@ -174,5 +174,5 @@ export function createSchoolWorld({ cards, showCard, announce }) {
   });
 
   render();
-  return Object.freeze({ activate:render });
+  return Object.freeze({ activate:render, resetScope(){completed=loadProgress(storage);selectedId=SCHOOL_MODULES[0].id;practiceOpen=false;nodes.search.value='';render();}, openCard(card){const filter=card.arcanaCode==='major'?'major':card.court?'court':card.suitCode;selectedId=(SCHOOL_MODULES.find(module=>module.cardFilter===filter)||SCHOOL_MODULES[0]).id;practiceOpen=false;nodes.search.value='';render();} });
 }

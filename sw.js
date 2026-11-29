@@ -1,7 +1,8 @@
 /* Divina Bruxa 4.2.1 · Lançamento público. */
-const CACHE = 'divina-bruxa-3-shell-20261129-mesas-5';
+const CACHE = 'divina-bruxa-3-shell-20261129-memoria-6';
 const PREFIX = 'divina-bruxa-';
 const CORE = [
+  './private-storage-v6.js', './private-memory-panel-v6.js', './private-memory-v6.css',
   './whit-carta-do-dia-conteudo-v1.js',
   './whit-alma-divina-experiencia-v1.css', './whit-alma-divina-tiragens-v1.js', './whit-alma-divina-sessoes-v1.css', './whit-alma-divina-sessoes-v1.js', './whit-alma-divina-voz-v1.js', './whit-alma-divina-utils-v1.js', './whit-alma-divina-core-v1.js', './whit-alma-divina-base-v1.js', './whit-alma-divina-posicoes-v1.js', './whit-alma-divina-relacoes-v1.js',
   './index.html', './styles.css', './app.js', './manifest.webmanifest', './assets/orbe.webp',
@@ -11,7 +12,7 @@ const CORE = [
   './data/cards.js', './data/config.js', './data/consultations.js', './data/library.js', './data/media.js',
   './data/plans.js', './school-data-v322.js', './data/skins.js', './data/store.js', './data/worlds.js',
   './routes.js', './lib/daily-card.js', './lib/tarot-state.js', './premium-entitlement-v310.js', './spread-state-v310.js',
-  './worlds/account.js', './worlds/consultations.js', './worlds/journal.js', './worlds/library.js',
+  './account-world-v6.js', './worlds/consultations.js', './journal-world-v6.js', './worlds/library.js',
   './worlds/music.js', './premium-world-v310.js', './school-world-v322.js',
   './worlds/store.js', './videos-world-v311.js'
 ];
