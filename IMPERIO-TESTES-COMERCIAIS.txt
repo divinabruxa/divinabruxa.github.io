@@ -3,37 +3,41 @@ npm warn Unknown env config "http-proxy". This will stop working in the next maj
 > divina-bruxa-3-release@4.2.1 test:comercio
 > node --test comercio-*.test.mjs
 
-(node:382) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(node:430) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-✔ webhook recusa chave real antes de processar qualquer evento (54.548857ms)
-✔ webhook valida assinatura sobre corpo bruto e recusa repetição antiga (12.865352ms)
-✔ evento real com assinatura válida é recusado (3.896516ms)
-✔ moeda incorreta e valor fracionado são recusados antes do banco (6.973424ms)
-✔ payload excessivo não é enviado para o banco (4.785967ms)
-✔ evento testado e assinado encaminha identidade e valor ao RPC existente (4.272119ms)
-✔ detalhes internos do SQL não são devolvidos no erro (3.072557ms)
-✔ checkout exige autenticação (3.882404ms)
-✔ checkout de testes recusa chave real e fica fechado por padrão (5.781393ms)
-✔ checkout não concede acesso e recusa resposta do provedor em modo real (3.588252ms)
-✔ chave restrita de testes é aceita sem permitir chave restrita real (5.493826ms)
-✔ catálogo cobre exatamente as 15 modalidades e suas quantidades reais (1.01995ms)
-✔ todas as ofertas permanecem propostas sem autorização de cobrança (0.227091ms)
-✔ preserva preços solicitados e identifica entregas que ainda não existem (0.270368ms)
-✔ virada do dia considera Brasília, inclusive virada de ano (15.79519ms)
-✔ contrato ignora preço, proprietário e privilégios inseridos no corpo (0.587028ms)
-✔ duas tentativas diárias têm a mesma chave por conta, outras tiragens distinguem pedidos (0.581797ms)
-✔ ambiente recusa chave real e configuração indefinida (0.27047ms)
-✔ somente pagamento pago e sessão vinculada podem solicitar entrega atômica (0.588476ms)
-✔ Pix ou outro pagamento pendente aguarda; sucesso assíncrono pode entregar (0.195914ms)
-✔ falha, expiração e evento repetido não geram nova concessão (0.278125ms)
-✔ sucesso atrasado não restaura uma compra reembolsada, revogada ou contestada (0.165712ms)
-✔ eventos fora do contrato não são apresentados como pagamentos reconhecidos (0.146923ms)
-✔ pedido corrompido ou sem estado persistido não autoriza entrega (0.379847ms)
-ℹ tests 24
+✔ webhook recusa chave real antes de processar qualquer evento (70.156488ms)
+✔ webhook valida assinatura sobre corpo bruto e recusa repetição antiga (16.485813ms)
+✔ evento real com assinatura válida é recusado (8.952469ms)
+✔ moeda incorreta e valor fracionado são recusados antes do banco (6.376342ms)
+✔ payload excessivo não é enviado para o banco (5.626985ms)
+✔ evento testado e assinado encaminha identidade e valor ao RPC existente (4.108786ms)
+✔ detalhes internos do SQL não são devolvidos no erro (3.748234ms)
+✔ checkout exige autenticação (6.676449ms)
+✔ checkout de testes recusa chave real e fica fechado por padrão (7.012996ms)
+✔ checkout não concede acesso e recusa resposta do provedor em modo real (5.62155ms)
+✔ chave restrita de testes é aceita sem permitir chave restrita real (4.916436ms)
+✔ testes externos não executam sem autorização explícita de modo teste (112.279488ms)
+✔ credenciais no repositório são recusadas antes de serem lidas (77.699875ms)
+✔ chave real é recusada antes de invocar a CLI (77.41348ms)
+✔ sandbox expirado é recusado antes de invocar a CLI (164.455917ms)
+✔ catálogo cobre exatamente as 15 modalidades e suas quantidades reais (1.534897ms)
+✔ todas as ofertas permanecem propostas sem autorização de cobrança (0.337841ms)
+✔ preserva preços solicitados e identifica entregas que ainda não existem (0.205278ms)
+✔ virada do dia considera Brasília, inclusive virada de ano (21.085146ms)
+✔ contrato ignora preço, proprietário e privilégios inseridos no corpo (0.722453ms)
+✔ duas tentativas diárias têm a mesma chave por conta, outras tiragens distinguem pedidos (0.664459ms)
+✔ ambiente recusa chave real e configuração indefinida (0.281251ms)
+✔ somente pagamento pago e sessão vinculada podem solicitar entrega atômica (0.571065ms)
+✔ Pix ou outro pagamento pendente aguarda; sucesso assíncrono pode entregar (0.283766ms)
+✔ falha, expiração e evento repetido não geram nova concessão (0.442297ms)
+✔ sucesso atrasado não restaura uma compra reembolsada, revogada ou contestada (0.1467ms)
+✔ eventos fora do contrato não são apresentados como pagamentos reconhecidos (0.153815ms)
+✔ pedido corrompido ou sem estado persistido não autoriza entrega (0.262081ms)
+ℹ tests 28
 ℹ suites 0
-ℹ pass 24
+ℹ pass 28
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 225.942362
+ℹ duration_ms 559.957173
