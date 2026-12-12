@@ -1,0 +1,97 @@
+{
+  "method": "TypeScript removido com node:module stripTypeScriptTypes; parsing ESM Node, sem resolver SDKs Deno e sem executar backend.",
+  "results": [
+    {
+      "file": "account-delete/_shared/account-portability.mjs",
+      "parsePassed": true
+    },
+    {
+      "file": "account-delete/_shared/runtime.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "account-delete/account-delete/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "account-export/_shared/account-portability.mjs",
+      "parsePassed": true
+    },
+    {
+      "file": "account-export/_shared/runtime.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "account-export/account-export/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "account-sync-v189/account-sync-v189.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "admin-analytics-v322/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "admin-api/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "admin-media-v320/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "admin-owner/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "analytics-event/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "billing-account-v191/billing-account-v191.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "consultations-booking/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "consultations-email-webhook-v188/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "daily-card-account/daily-card-account-v189.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "home-ritual-summary/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "memoji-videos-v626/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "orb-skins-account/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "orb-skins-purchase-start/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "orb-skins-stripe-webhook/index.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "orbe-ai-chat/orbe-ai-chat-v190.ts",
+      "parsePassed": true
+    },
+    {
+      "file": "premium-entitlement/index.ts",
+      "parsePassed": true
+    }
+  ]
+}
