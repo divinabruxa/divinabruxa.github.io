@@ -1,0 +1,113 @@
+{
+  "checkedAt": "2026-12-12T16:24:49.319Z",
+  "supabase": {
+    "project": "divina-bruxa-staging",
+    "status": "INACTIVE",
+    "databaseAuditCompleted": false,
+    "backupDatabase": false,
+    "deployedFunctions": 19
+  },
+  "stripe": {
+    "account": "Divina Bruxa",
+    "livemode": true,
+    "readOnly": true,
+    "products": [
+      {
+        "id": "prod_VNIWJJWawQJXYb",
+        "name": "Pergunta",
+        "active": false,
+        "livemode": true,
+        "default_price": "price_1UMXvTJkYbL61ZQGAqZ02OJq"
+      },
+      {
+        "id": "prod_VNIWd41smjESqg",
+        "name": "Carta de Conselho",
+        "active": false,
+        "livemode": true,
+        "default_price": "price_1UMXvSJkYbL61ZQG5LBqxNU6"
+      },
+      {
+        "id": "prod_VNIWkEigYsha9B",
+        "name": "Leitura de Mente",
+        "active": false,
+        "livemode": true,
+        "default_price": "price_1UMXvRJkYbL61ZQG7QqxoYoL"
+      },
+      {
+        "id": "prod_VNIWCW5gJOmnE5",
+        "name": "Mesa Real Profissional",
+        "active": false,
+        "livemode": true,
+        "default_price": "price_1UMXvPJkYbL61ZQGAZZEi6rM"
+      },
+      {
+        "id": "prod_VNIWQPdBzX7x1S",
+        "name": "Orbe IA — 1500 créditos",
+        "active": false,
+        "livemode": true,
+        "default_price": "price_1UMXvOJkYbL61ZQGvYsFaYOG"
+      },
+      {
+        "id": "prod_VNIWl16liDJpU5",
+        "name": "Orbe IA — 600 créditos",
+        "active": false,
+        "livemode": true,
+        "default_price": "price_1UMXvNJkYbL61ZQGl5E7yXth"
+      },
+      {
+        "id": "prod_VNIWudex0Wc4Ea",
+        "name": "Orbe IA — 200 créditos",
+        "active": false,
+        "livemode": true,
+        "default_price": "price_1UMXvMJkYbL61ZQGoCNL9eag"
+      },
+      {
+        "id": "prod_VNIWAHfc2mZGJe",
+        "name": "Orbe IA",
+        "active": false,
+        "livemode": true,
+        "default_price": "price_1UMXvLJkYbL61ZQG4uQQUjm0"
+      },
+      {
+        "id": "prod_VNIV8kB996ERCY",
+        "name": "Divina Bruxa Premium",
+        "active": false,
+        "livemode": true,
+        "default_price": "price_1UMXuYJkYbL61ZQGBZY31Bph"
+      },
+      {
+        "id": "prod_V62m40zDyAUnw1",
+        "name": "Orbe Suprema",
+        "active": true,
+        "livemode": true,
+        "default_price": "price_1U5qgqJkYbL61ZQGDgrqRu8j"
+      },
+      {
+        "id": "prod_V62mOB1pLNohuw",
+        "name": "Orbe Premium",
+        "active": true,
+        "livemode": true,
+        "default_price": "price_1U5qgdJkYbL61ZQGu8WEmPcd"
+      }
+    ],
+    "hasMore": false,
+    "testConnectionAvailable": false,
+    "noChargeMade": true
+  },
+  "google": {
+    "connectorError": "subscription_required",
+    "indexingVerified": false,
+    "noPaidServicePurchased": true
+  },
+  "browser": {
+    "url": "https://divinabruxa.com.br/#/carta-do-dia",
+    "observed": [
+      "Home abriu com uma Orbe",
+      "Menu exibiu cinco intenções",
+      "Submenu Tarot exibiu quatro destinos",
+      "Carta do Dia abriu com data de Brasília"
+    ],
+    "inconclusive": "Timeout na ferramenta de navegador ao tentar revelar a carta; causa não determinada.",
+    "iphonePhysicalTested": false
+  }
+}

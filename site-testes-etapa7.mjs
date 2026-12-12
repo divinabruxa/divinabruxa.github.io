@@ -8,7 +8,7 @@ const root=fileURLToPath(new URL('./',import.meta.url));
 export const replacements=Object.freeze({'integrity.test.mjs':'site-integridade-etapa7.test.mjs','public-release.test.mjs':'site-publicacao-etapa7.test.mjs'});
 export async function testFiles(){
  const nested=(await readdir(new URL('./tests/',import.meta.url))).filter(n=>n.endsWith('.test.mjs')&&!Object.hasOwn(replacements,n)).sort().map(n=>'tests/'+n);
- const flat=(await readdir(new URL('./',import.meta.url))).filter(n=>n.endsWith('.test.mjs')&&(n.startsWith('whit-alma-divina-')||Object.values(replacements).includes(n))).sort();
+ const flat=(await readdir(new URL('./',import.meta.url))).filter(n=>n.endsWith('.test.mjs')&&(n.startsWith('whit-alma-divina-')||n.startsWith('comercio-')||Object.values(replacements).includes(n))).sort();
  return [...nested,...flat];
 }
 if(process.argv[1]===fileURLToPath(import.meta.url)){

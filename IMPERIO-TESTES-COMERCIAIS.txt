@@ -1,0 +1,38 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> divina-bruxa-3-release@4.2.1 test:comercio
+> node --test comercio-*.test.mjs
+
+(node:27) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ webhook recusa chave real antes de processar qualquer evento (103.096084ms)
+✔ webhook valida assinatura sobre corpo bruto e recusa repetição antiga (19.198862ms)
+✔ evento real com assinatura válida é recusado (7.000167ms)
+✔ moeda incorreta e valor fracionado são recusados antes do banco (12.698703ms)
+✔ payload excessivo não é enviado para o banco (9.818703ms)
+✔ evento testado e assinado encaminha identidade e valor ao RPC existente (4.646819ms)
+✔ detalhes internos do SQL não são devolvidos no erro (3.866577ms)
+✔ checkout exige autenticação (4.821647ms)
+✔ checkout de testes recusa chave real e fica fechado por padrão (9.102238ms)
+✔ checkout não concede acesso e recusa resposta do provedor em modo real (6.234256ms)
+✔ catálogo cobre exatamente as 15 modalidades e suas quantidades reais (1.383554ms)
+✔ todas as ofertas permanecem propostas sem autorização de cobrança (0.418478ms)
+✔ preserva preços solicitados e identifica entregas que ainda não existem (0.514795ms)
+✔ virada do dia considera Brasília, inclusive virada de ano (25.172691ms)
+✔ contrato ignora preço, proprietário e privilégios inseridos no corpo (0.615826ms)
+✔ duas tentativas diárias têm a mesma chave por conta, outras tiragens distinguem pedidos (0.426296ms)
+✔ ambiente recusa chave real e configuração indefinida (0.429308ms)
+✔ somente pagamento pago e sessão vinculada podem solicitar entrega atômica (0.677595ms)
+✔ Pix ou outro pagamento pendente aguarda; sucesso assíncrono pode entregar (0.346698ms)
+✔ falha, expiração e evento repetido não geram nova concessão (0.362662ms)
+✔ sucesso atrasado não restaura uma compra reembolsada, revogada ou contestada (0.131779ms)
+✔ eventos fora do contrato não são apresentados como pagamentos reconhecidos (0.349856ms)
+✔ pedido corrompido ou sem estado persistido não autoriza entrega (0.223473ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 362.02591

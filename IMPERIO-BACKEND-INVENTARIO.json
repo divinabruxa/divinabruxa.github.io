@@ -1,0 +1,385 @@
+{
+  "observedAt": "2026-12-12T16:22:01.755Z",
+  "project": "divina-bruxa-staging",
+  "projectStatus": "INACTIVE",
+  "note": "ACTIVE nas funções é status de implantação; não comprova execução com banco inativo.",
+  "functions": [
+    {
+      "id": "9a5279fa-df76-483c-93f6-28029040bb9b",
+      "slug": "account-export",
+      "name": "account-export",
+      "status": "ACTIVE",
+      "version": 4,
+      "created_at": 1787888464048,
+      "updated_at": 1788887253824,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_9a5279fa-df76-483c-93f6-28029040bb9b_4/source/account-export/index.ts",
+      "ezbr_sha256": "19675211336fad293fe6a787419f3c5a90c2e32b7dead8e850b8e36b5f1bf059",
+      "files": [
+        {
+          "name": "account-export/index.ts",
+          "bytes": 6566
+        },
+        {
+          "name": "_shared/account-portability.mjs",
+          "bytes": 7184
+        },
+        {
+          "name": "_shared/runtime.ts",
+          "bytes": 4851
+        }
+      ]
+    },
+    {
+      "id": "7a176237-3b90-437e-a96c-3713e4b3a78e",
+      "slug": "account-delete",
+      "name": "account-delete",
+      "status": "ACTIVE",
+      "version": 3,
+      "created_at": 1787888483390,
+      "updated_at": 1788887250451,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_7a176237-3b90-437e-a96c-3713e4b3a78e_3/source/account-delete/index.ts",
+      "ezbr_sha256": "3bcc2f497d9381cde4614bc52649871dec15d16aff840354c26e4501165b7f5c",
+      "files": [
+        {
+          "name": "account-delete/index.ts",
+          "bytes": 5143
+        },
+        {
+          "name": "_shared/account-portability.mjs",
+          "bytes": 7082
+        },
+        {
+          "name": "_shared/runtime.ts",
+          "bytes": 4851
+        }
+      ]
+    },
+    {
+      "id": "328010ec-ed02-4143-b665-c58fc386381a",
+      "slug": "orb-skins-account",
+      "name": "orb-skins-account",
+      "status": "ACTIVE",
+      "version": 1,
+      "created_at": 1787954026256,
+      "updated_at": 1787954026256,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_328010ec-ed02-4143-b665-c58fc386381a_1/source/index.ts",
+      "ezbr_sha256": "036acc2c18361cb45c17a696c97ba366e8ecbb3898bbcd945b461cc74eff1830",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 4011
+        }
+      ]
+    },
+    {
+      "id": "8bfb79bc-1e67-4cef-8ac0-b29cb79f1515",
+      "slug": "orb-skins-purchase-start",
+      "name": "orb-skins-purchase-start",
+      "status": "ACTIVE",
+      "version": 2,
+      "created_at": 1787955063468,
+      "updated_at": 1787956119973,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_8bfb79bc-1e67-4cef-8ac0-b29cb79f1515_2/source/index.ts",
+      "ezbr_sha256": "5800db6a82588523b07377bc9a7b477da2b901d262d35ff57766708a4f48c450",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 5046
+        }
+      ]
+    },
+    {
+      "id": "ead2614d-52d7-4697-87a7-0ee422cdb611",
+      "slug": "orb-skins-stripe-webhook",
+      "name": "orb-skins-stripe-webhook",
+      "status": "ACTIVE",
+      "version": 1,
+      "created_at": 1787955087904,
+      "updated_at": 1787955087904,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_ead2614d-52d7-4697-87a7-0ee422cdb611_1/source/index.ts",
+      "ezbr_sha256": "c3983b6159839dd10b113ff5f10bd8fc70936348c339802595fd3dd939d83ce1",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 5727
+        }
+      ]
+    },
+    {
+      "id": "7055e179-0212-4ba0-be4d-1f2f4f3cf61f",
+      "slug": "daily-card-account",
+      "name": "daily-card-account",
+      "status": "ACTIVE",
+      "version": 2,
+      "created_at": 1787955571176,
+      "updated_at": 1788887192730,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_7055e179-0212-4ba0-be4d-1f2f4f3cf61f_2/source/daily-card-account-v189.ts",
+      "ezbr_sha256": "78d245bf0d8731182a796296c8b17f71c3b570cbc5c25952bdb2a4c23e0add0a",
+      "files": [
+        {
+          "name": "daily-card-account-v189.ts",
+          "bytes": 6231
+        }
+      ]
+    },
+    {
+      "id": "801a84e0-b374-4bf3-8478-7f856d4518df",
+      "slug": "orbe-ai-chat",
+      "name": "orbe-ai-chat",
+      "status": "ACTIVE",
+      "version": 3,
+      "created_at": 1787958382562,
+      "updated_at": 1788892484114,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_801a84e0-b374-4bf3-8478-7f856d4518df_3/source/orbe-ai-chat-v190.ts",
+      "ezbr_sha256": "bbb8ef94b1a9b88074ba1363088cd6262556b69accfab51d1534f06224c5cec5",
+      "files": [
+        {
+          "name": "orbe-ai-chat-v190.ts",
+          "bytes": 27277
+        }
+      ]
+    },
+    {
+      "id": "337c9609-c248-4512-b25a-13c9fce42f6d",
+      "slug": "consultations-booking",
+      "name": "consultations-booking",
+      "status": "ACTIVE",
+      "version": 8,
+      "created_at": 1787959937481,
+      "updated_at": 1788826965019,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_337c9609-c248-4512-b25a-13c9fce42f6d_8/source/index.ts",
+      "ezbr_sha256": "fc219324d28479ff89b691e7eccd5339777c51c6570a11e705fb836564f603e7",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 21941
+        }
+      ]
+    },
+    {
+      "id": "6cb4a667-f66a-4a83-b54c-8025d3a19176",
+      "slug": "admin-owner",
+      "name": "admin-owner",
+      "status": "ACTIVE",
+      "version": 1,
+      "created_at": 1787960192491,
+      "updated_at": 1787960192491,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_6cb4a667-f66a-4a83-b54c-8025d3a19176_1/source/index.ts",
+      "ezbr_sha256": "53a4c51d8db0c0d9ba504c5bff833a94ec19b42f349ec44ab574c82679a65d62",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 5042
+        }
+      ]
+    },
+    {
+      "id": "2039c6ab-ac54-4284-b60b-7bafad54d8b2",
+      "slug": "analytics-event",
+      "name": "analytics-event",
+      "status": "ACTIVE",
+      "version": 1,
+      "created_at": 1787960219328,
+      "updated_at": 1787960219328,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_2039c6ab-ac54-4284-b60b-7bafad54d8b2_1/source/index.ts",
+      "ezbr_sha256": "bd207c79c29a5c84138eed43530febd94d5bb8176074f9ee2a3b48d0d3ac3fe0",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 2345
+        }
+      ]
+    },
+    {
+      "id": "91ca3518-9294-4c44-8904-eaa5c667944e",
+      "slug": "home-ritual-summary",
+      "name": "home-ritual-summary",
+      "status": "ACTIVE",
+      "version": 1,
+      "created_at": 1787965417498,
+      "updated_at": 1787965417498,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_91ca3518-9294-4c44-8904-eaa5c667944e_1/source/index.ts",
+      "ezbr_sha256": "11b6c13577b9173b185b8a9e2644c824cabb91f6dc0b00f39443ba2c82b280ba",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 3829
+        }
+      ]
+    },
+    {
+      "id": "5c8c8520-35e4-42b4-9688-31261a4384ad",
+      "slug": "admin-api",
+      "name": "admin-api",
+      "status": "ACTIVE",
+      "version": 11,
+      "created_at": 1788612556348,
+      "updated_at": 1789321034095,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_5c8c8520-35e4-42b4-9688-31261a4384ad_11/source/index.ts",
+      "ezbr_sha256": "0b250f50d8c0dd188837286c45b4a24eec5eeffcd393e257b848e468791b5256",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 56882
+        }
+      ]
+    },
+    {
+      "id": "f08e03f8-5b52-4d27-b2e5-360dff71f849",
+      "slug": "consultations-email-webhook-v188",
+      "name": "consultations-email-webhook-v188",
+      "status": "ACTIVE",
+      "version": 2,
+      "created_at": 1788826967016,
+      "updated_at": 1788827570524,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_f08e03f8-5b52-4d27-b2e5-360dff71f849_2/source/index.ts",
+      "ezbr_sha256": "b825954f8fc2edf9b41bf946f96b065ebc986cc3dc93f78c0c63209258a9e8b2",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 4274
+        }
+      ]
+    },
+    {
+      "id": "12a33dc8-39f8-4368-aa8e-e60ddc513842",
+      "slug": "account-sync-v189",
+      "name": "account-sync-v189",
+      "status": "ACTIVE",
+      "version": 2,
+      "created_at": 1788885900790,
+      "updated_at": 1788886703162,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_12a33dc8-39f8-4368-aa8e-e60ddc513842_2/source/account-sync-v189.ts",
+      "ezbr_sha256": "9d000bfa567747f21a05ea8531c381eb6120e4b24d7cbc5eeb2772d93ea4b87f",
+      "files": [
+        {
+          "name": "account-sync-v189.ts",
+          "bytes": 26643
+        }
+      ]
+    },
+    {
+      "id": "ff5ae7e7-2ed2-414f-a76f-8809d5f7fa55",
+      "slug": "billing-account-v191",
+      "name": "billing-account-v191",
+      "status": "ACTIVE",
+      "version": 1,
+      "created_at": 1788909080488,
+      "updated_at": 1788909080488,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_ff5ae7e7-2ed2-414f-a76f-8809d5f7fa55_1/source/billing-account-v191.ts",
+      "ezbr_sha256": "20b7aa02b0f2d9343838d87980806f476c46cbc52a688197c2704518abb43753",
+      "files": [
+        {
+          "name": "billing-account-v191.ts",
+          "bytes": 14744
+        }
+      ]
+    },
+    {
+      "id": "90e0a7b5-d29c-41de-91ae-ebf532f45aea",
+      "slug": "admin-media-v320",
+      "name": "admin-media-v320",
+      "status": "ACTIVE",
+      "version": 4,
+      "created_at": 1789093542348,
+      "updated_at": 1789336102717,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_90e0a7b5-d29c-41de-91ae-ebf532f45aea_4/source/index.ts",
+      "ezbr_sha256": "c0c06f92a1e3704a10ec1c58f6d72ae2d112ac7a92357e2ff45456403c94b9be",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 26839
+        }
+      ]
+    },
+    {
+      "id": "53b7f551-7fe8-4e44-ab9f-5b0562200339",
+      "slug": "admin-analytics-v322",
+      "name": "admin-analytics-v322",
+      "status": "ACTIVE",
+      "version": 2,
+      "created_at": 1789094371052,
+      "updated_at": 1789308088219,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_53b7f551-7fe8-4e44-ab9f-5b0562200339_2/source/index.ts",
+      "ezbr_sha256": "7dd05e5e704b35042b60a0167c16f913baf7f329e46236924d2c5682f34a475d",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 13788
+        }
+      ]
+    },
+    {
+      "id": "bc7ab849-ccee-4229-bd6b-e23ba36687f9",
+      "slug": "memoji-videos-v626",
+      "name": "memoji-videos-v626",
+      "status": "ACTIVE",
+      "version": 1,
+      "created_at": 1790247551825,
+      "updated_at": 1790247551825,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_bc7ab849-ccee-4229-bd6b-e23ba36687f9_1/source/index.ts",
+      "ezbr_sha256": "64b0bb6def0b1a40bb8e626c5d6cce857f8d0cf7af571edf9b180e51536fd13d",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 20978
+        }
+      ]
+    },
+    {
+      "id": "aa6e224d-178e-44eb-a3ef-674e4100031d",
+      "slug": "premium-entitlement",
+      "name": "premium-entitlement",
+      "status": "ACTIVE",
+      "version": 1,
+      "created_at": 1790280286713,
+      "updated_at": 1790280286713,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_aa6e224d-178e-44eb-a3ef-674e4100031d_1/source/index.ts",
+      "ezbr_sha256": "2afc79f58431cf6e13a86549f1f2db4439df059793701f9a72cec90eb7a76428",
+      "files": [
+        {
+          "name": "index.ts",
+          "bytes": 4206
+        }
+      ]
+    }
+  ]
+}
