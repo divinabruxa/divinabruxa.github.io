@@ -44,6 +44,8 @@ test('ambiente recusa chave real e configuração indefinida',()=>{
   assert.throws(()=>assertTestEnvironment({mode:'test',secretKey:'sk_live_example',checkoutEnabled:true}));
   assert.throws(()=>assertTestEnvironment({mode:'test',secretKey:'sk_test_example',checkoutEnabled:false}));
   assert.equal(assertTestEnvironment({mode:'test',secretKey:'sk_test_example',checkoutEnabled:true}),true);
+  assert.equal(assertTestEnvironment({mode:'test',secretKey:'rk_test_example',checkoutEnabled:true}),true);
+  assert.throws(()=>assertTestEnvironment({mode:'test',secretKey:'rk_live_example',checkoutEnabled:true}));
 });
 test('somente pagamento pago e sessão vinculada podem solicitar entrega atômica',()=>{
   assert.equal(paymentDecision({event:event(),order:order()}).action,'fulfill_atomically');

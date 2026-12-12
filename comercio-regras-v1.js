@@ -26,7 +26,7 @@ export function orderContract({verifiedUserId,sku,requestId,now=new Date()}){
   });
 }
 export function assertTestEnvironment({mode,secretKey,checkoutEnabled}){
-  if(mode!=='test'||!/^sk_test_[A-Za-z0-9]+$/.test(secretKey??''))throw new Error('test_environment_required');
+  if(mode!=='test'||!/^(?:sk|rk)_test_[A-Za-z0-9]+$/.test(secretKey??''))throw new Error('test_environment_required');
   if(checkoutEnabled!==true)throw new Error('checkout_disabled');
   return true;
 }

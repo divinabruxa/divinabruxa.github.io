@@ -42,7 +42,7 @@ Deno.serve(async(req:Request)=>{
   const priceId=String(mapping.provider_price_id||mapping.provider_product_id||"");
   if(!stripeSecret||!successUrl||!cancelUrl||!priceId) return json({ok:false,code:"STRIPE_TEST_NOT_CONFIGURED"},409);
   // Império 1: o nome da variável não garante que a chave seja de testes.
-  if(!/^sk_test_[A-Za-z0-9]+$/.test(stripeSecret)) return json({ok:false,code:"TEST_KEY_REQUIRED"},503);
+  if(!/^(?:sk|rk)_test_[A-Za-z0-9]+$/.test(stripeSecret)) return json({ok:false,code:"TEST_KEY_REQUIRED"},503);
   if(env("STRIPE_TEST_CHECKOUT_ENABLED")!=="true") return json({ok:false,code:"TEST_CHECKOUT_DISABLED"},409);
   const form=new URLSearchParams();
   form.set("mode","payment"); form.set("success_url",successUrl); form.set("cancel_url",cancelUrl); form.set("client_reference_id",user.id);

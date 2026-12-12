@@ -68,3 +68,10 @@ test('checkout não concede acesso e recusa resposta do provedor em modo real',a
   const h=await handler('orb-skins-purchase-start',{db:checkoutDB(),env:{STRIPE_TEST_CHECKOUT_ENABLED:'true',STAGING_CHECKOUT_SUCCESS_URL:'https://example.invalid/success',STAGING_CHECKOUT_CANCEL_URL:'https://example.invalid/cancel'},fetcher:async()=>Response.json({id:'cs_live_unit',url:'https://checkout.stripe.com/unit',livemode:true})});
   const r=await h(buyRequest());assert.equal(r.status,502);assert.equal((await r.json()).code,'STRIPE_TEST_CHECKOUT_FAILED');
 });
+
+test('chave restrita de testes é aceita sem permitir chave restrita real',async()=>{
+  for(const [key,expected] of [['rk_test_example',200],['rk_live_example',503]]){
+    const h=await handler('orb-skins-stripe-webhook',{env:{STRIPE_TEST_SECRET_KEY:key},db:{rpc:async()=>({data:{unitTest:true},error:null})}});
+    const r=await h(request(event()));assert.equal(r.status,expected);
+  }
+});

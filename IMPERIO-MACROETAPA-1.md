@@ -2,6 +2,8 @@
 
 Data: 12 de dezembro de 2026. Plano atual: **15 macroetapas**.
 
+**Atualização posterior:** banco reativado no plano gratuito, permissões inspecionadas e dois endpoints de testes corrigidos/implantados. Veja `IMPERIO-CONTINUACAO-20261212.md`; as observações abaixo preservam o retrato da auditoria inicial.
+
 **Situação: auditoria estática e inventário dos serviços concluídos; auditoria operacional ainda bloqueada. Esta entrega não é um lançamento comercial nem uma certificação de produção.**
 
 Base examinada: `divinabruxa/divinabruxa.github.io`, commit `135570fcc190d9da47aad4b4555753abb84a8867`. Trabalho isolado na branch `work/imperio-realidades-20261212`. Nenhuma cobrança, mudança de plano ou implantação em produção foi realizada.

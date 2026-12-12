@@ -46,7 +46,7 @@ Deno.serve(async(req:Request)=>{
   const service=env("SUPABASE_SERVICE_ROLE_KEY");
   if(!stripeSecret||!webhookSecret||!url||!service) return json({received:false,code:"STRIPE_TEST_NOT_CONFIGURED"},503);
 
-  if(!/^sk_test_[A-Za-z0-9]+$/.test(stripeSecret)) return json({received:false,code:"TEST_KEY_REQUIRED"},503);
+  if(!/^(?:sk|rk)_test_[A-Za-z0-9]+$/.test(stripeSecret)) return json({received:false,code:"TEST_KEY_REQUIRED"},503);
   const size=Number(req.headers.get("content-length")||0);
   if(size>262144) return json({received:false,code:"BODY_TOO_LARGE"},413);
   const raw=await req.text();

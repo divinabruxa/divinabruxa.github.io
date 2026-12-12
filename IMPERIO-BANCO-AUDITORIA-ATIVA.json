@@ -1,0 +1,808 @@
+{
+  "checkedAt": "2026-12-12T16:45:29.756Z",
+  "projectStatus": "ACTIVE_HEALTHY",
+  "plan": "free",
+  "restoredWithoutPlanChange": true,
+  "databaseMetadata": {
+    "grants": [
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "ai_wallets",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "SELECT",
+        "with_hierarchy": "YES"
+      },
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "daily_cards",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "SELECT",
+        "with_hierarchy": "YES"
+      },
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "entitlements",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "SELECT",
+        "with_hierarchy": "YES"
+      },
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "journal_entries",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "INSERT",
+        "with_hierarchy": "NO"
+      },
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "journal_entries",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "SELECT",
+        "with_hierarchy": "YES"
+      },
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "journal_entries",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "UPDATE",
+        "with_hierarchy": "NO"
+      },
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "journal_entries",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "DELETE",
+        "with_hierarchy": "NO"
+      },
+      {
+        "grantee": "anon",
+        "grantor": "postgres",
+        "table_name": "product_catalog",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "SELECT",
+        "with_hierarchy": "YES"
+      },
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "product_catalog",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "SELECT",
+        "with_hierarchy": "YES"
+      },
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "purchases",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "SELECT",
+        "with_hierarchy": "YES"
+      },
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "tarot_readings",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "INSERT",
+        "with_hierarchy": "NO"
+      },
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "tarot_readings",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "SELECT",
+        "with_hierarchy": "YES"
+      },
+      {
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "table_name": "tarot_readings",
+        "is_grantable": "NO",
+        "table_schema": "public",
+        "table_catalog": "postgres",
+        "privilege_type": "DELETE",
+        "with_hierarchy": "NO"
+      }
+    ],
+    "tables": [
+      {
+        "rls": true,
+        "name": "whit_context_grants",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "whit_memories",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "whit_settings",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "tarot_spread_sessions_v213",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "video_episodes",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "admin_request_limits_v547",
+        "force_rls": true
+      },
+      {
+        "rls": true,
+        "name": "ai_conversations",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "tarot_readings",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "ai_wallets",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "ai_credit_ledger",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "account_deletion_receipts",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "product_catalog",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "purchases",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "entitlements",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "analytics_events",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "consultation_status_history",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "consultation_services",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "orb_skin_products",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "orb_skin_preferences",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "orb_skin_entitlements",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "orb_skins",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "music_releases",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "music_tracks",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "tarot_episode_cards",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "tarot_episodes",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "admin_owners",
+        "force_rls": true
+      },
+      {
+        "rls": true,
+        "name": "admin_sessions",
+        "force_rls": true
+      },
+      {
+        "rls": true,
+        "name": "consultation_requests",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "profiles",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "consent_events",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "privacy_requests",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "affiliate_link_checks",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "affiliate_categories",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "affiliate_products",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "affiliate_store_settings",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "user_settings",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "journal_entries",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "admin_runtime_flags",
+        "force_rls": true
+      },
+      {
+        "rls": true,
+        "name": "notification_preferences",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "notifications",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "admin_recovery_codes",
+        "force_rls": true
+      },
+      {
+        "rls": true,
+        "name": "notification_campaigns",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "tarot_seasons",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "admin_audit_events",
+        "force_rls": true
+      },
+      {
+        "rls": true,
+        "name": "consultation_price_versions",
+        "force_rls": true
+      },
+      {
+        "rls": true,
+        "name": "consultation_email_notifications",
+        "force_rls": true
+      },
+      {
+        "rls": true,
+        "name": "school_progress",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "school_favorites",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "daily_cards",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "school_sync_state",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "ai_usage",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "ai_messages",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "ai_feature_flags",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "billing_subscriptions_v191",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "memoji_videos",
+        "force_rls": false
+      },
+      {
+        "rls": true,
+        "name": "billing_receipts_v191",
+        "force_rls": false
+      }
+    ],
+    "policies": [
+      {
+        "cmd": "ALL",
+        "qual": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "ai_wallets",
+        "permissive": "RESTRICTIVE",
+        "policyname": "account_active_v201",
+        "schemaname": "public",
+        "with_check": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)"
+      },
+      {
+        "cmd": "SELECT",
+        "qual": "(( SELECT auth.uid() AS uid) = user_id)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "ai_wallets",
+        "permissive": "PERMISSIVE",
+        "policyname": "read own ai wallet",
+        "schemaname": "public",
+        "with_check": null
+      },
+      {
+        "cmd": "ALL",
+        "qual": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "billing_receipts_v191",
+        "permissive": "RESTRICTIVE",
+        "policyname": "account_active_v201",
+        "schemaname": "public",
+        "with_check": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)"
+      },
+      {
+        "cmd": "SELECT",
+        "qual": "(( SELECT auth.uid() AS uid) = user_id)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "billing_receipts_v191",
+        "permissive": "PERMISSIVE",
+        "policyname": "read own billing receipts v191",
+        "schemaname": "public",
+        "with_check": null
+      },
+      {
+        "cmd": "ALL",
+        "qual": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "daily_cards",
+        "permissive": "RESTRICTIVE",
+        "policyname": "account_active_v201",
+        "schemaname": "public",
+        "with_check": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)"
+      },
+      {
+        "cmd": "SELECT",
+        "qual": "(( SELECT auth.uid() AS uid) = user_id)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "daily_cards",
+        "permissive": "PERMISSIVE",
+        "policyname": "daily_cards_select_own",
+        "schemaname": "public",
+        "with_check": null
+      },
+      {
+        "cmd": "ALL",
+        "qual": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "entitlements",
+        "permissive": "RESTRICTIVE",
+        "policyname": "account_active_v201",
+        "schemaname": "public",
+        "with_check": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)"
+      },
+      {
+        "cmd": "SELECT",
+        "qual": "(( SELECT auth.uid() AS uid) = user_id)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "entitlements",
+        "permissive": "PERMISSIVE",
+        "policyname": "read own entitlements",
+        "schemaname": "public",
+        "with_check": null
+      },
+      {
+        "cmd": "ALL",
+        "qual": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "journal_entries",
+        "permissive": "RESTRICTIVE",
+        "policyname": "account_active_v201",
+        "schemaname": "public",
+        "with_check": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)"
+      },
+      {
+        "cmd": "ALL",
+        "qual": "(( SELECT auth.uid() AS uid) = user_id)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "journal_entries",
+        "permissive": "PERMISSIVE",
+        "policyname": "manage own private journal",
+        "schemaname": "public",
+        "with_check": "(( SELECT auth.uid() AS uid) = user_id)"
+      },
+      {
+        "cmd": "SELECT",
+        "qual": "(active = true)",
+        "roles": [
+          "public"
+        ],
+        "tablename": "product_catalog",
+        "permissive": "PERMISSIVE",
+        "policyname": "read active catalog",
+        "schemaname": "public",
+        "with_check": null
+      },
+      {
+        "cmd": "ALL",
+        "qual": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "purchases",
+        "permissive": "RESTRICTIVE",
+        "policyname": "account_active_v201",
+        "schemaname": "public",
+        "with_check": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)"
+      },
+      {
+        "cmd": "SELECT",
+        "qual": "(( SELECT auth.uid() AS uid) = user_id)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "purchases",
+        "permissive": "PERMISSIVE",
+        "policyname": "read own purchases",
+        "schemaname": "public",
+        "with_check": null
+      },
+      {
+        "cmd": "ALL",
+        "qual": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "tarot_readings",
+        "permissive": "RESTRICTIVE",
+        "policyname": "account_active_v201",
+        "schemaname": "public",
+        "with_check": "( SELECT account_access_is_active_v201() AS account_access_is_active_v201)"
+      },
+      {
+        "cmd": "INSERT",
+        "qual": null,
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "tarot_readings",
+        "permissive": "PERMISSIVE",
+        "policyname": "create own tarot readings",
+        "schemaname": "public",
+        "with_check": "(( SELECT auth.uid() AS uid) = user_id)"
+      },
+      {
+        "cmd": "DELETE",
+        "qual": "(( SELECT auth.uid() AS uid) = user_id)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "tarot_readings",
+        "permissive": "PERMISSIVE",
+        "policyname": "delete own tarot readings",
+        "schemaname": "public",
+        "with_check": null
+      },
+      {
+        "cmd": "SELECT",
+        "qual": "(( SELECT auth.uid() AS uid) = user_id)",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "tarot_readings",
+        "permissive": "PERMISSIVE",
+        "policyname": "read own tarot readings",
+        "schemaname": "public",
+        "with_check": null
+      }
+    ],
+    "functions": [
+      {
+        "args": "p_provider text, p_provider_event_id text, p_provider_object_id text, p_provider_product_id text, p_user_id uuid, p_event_type text, p_amount_brl_cents integer, p_platform text, p_payload_fingerprint text",
+        "name": "process_orb_skin_billing_event_server",
+        "schema": "public",
+        "definer": false,
+        "anon_exec": false,
+        "user_exec": false
+      },
+      {
+        "args": "",
+        "name": "get_or_create_daily_card",
+        "schema": "public",
+        "definer": true,
+        "anon_exec": false,
+        "user_exec": false
+      },
+      {
+        "args": "p_user_id uuid",
+        "name": "get_or_create_daily_card_for_user",
+        "schema": "public",
+        "definer": true,
+        "anon_exec": false,
+        "user_exec": false
+      },
+      {
+        "args": "p_provider text, p_provider_event_id text, p_provider_object_id text, p_provider_product_id text, p_user_id uuid, p_event_type text, p_amount_brl_cents integer, p_platform text, p_payload_fingerprint text",
+        "name": "process_orb_skin_billing_event",
+        "schema": "private",
+        "definer": true,
+        "anon_exec": false,
+        "user_exec": false
+      },
+      {
+        "args": "",
+        "name": "log_orb_skin_entitlement_event",
+        "schema": "private",
+        "definer": true,
+        "anon_exec": false,
+        "user_exec": false
+      },
+      {
+        "args": "p_user_id uuid, p_local_date date, p_timezone text",
+        "name": "get_or_create_daily_card",
+        "schema": "private",
+        "definer": true,
+        "anon_exec": false,
+        "user_exec": false
+      },
+      {
+        "args": "p_user_id uuid, p_request_id uuid, p_command text, p_product_key text, p_purchase_id uuid, p_platform text",
+        "name": "process_billing_sandbox_command_v191",
+        "schema": "public",
+        "definer": false,
+        "anon_exec": false,
+        "user_exec": false
+      },
+      {
+        "args": "p_user_id uuid, p_request_id uuid, p_command text, p_product_key text, p_purchase_id uuid, p_platform text",
+        "name": "process_billing_sandbox_command_v191",
+        "schema": "private",
+        "definer": true,
+        "anon_exec": false,
+        "user_exec": false
+      }
+    ]
+  },
+  "checks": {
+    "rls_tables": 56,
+    "simulator_gate": {
+      "singleton": true,
+      "updated_at": "2026-09-08T23:11:09.047733+00:00",
+      "environment": "staging",
+      "automatic_tax_enabled": false,
+      "production_authorized": false,
+      "stripe_webhook_enabled": false,
+      "customer_portal_enabled": false,
+      "real_billing_authorized": false,
+      "stripe_checkout_enabled": false,
+      "sandbox_simulator_enabled": true,
+      "tax_registration_confirmed": false
+    },
+    "daily_constraints": [
+      "CHECK (((card_id >= 0) AND (card_id <= 77)))",
+      "PRIMARY KEY (user_id, local_date)",
+      "FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE"
+    ],
+    "unprotected_tables": 0,
+    "billing_constraints": [
+      "CHECK ((environment = ANY (ARRAY['staging'::text, 'production'::text])))",
+      "PRIMARY KEY (id)",
+      "CHECK ((platform = ANY (ARRAY['web'::text, 'ios'::text, 'android'::text])))",
+      "FOREIGN KEY (product_key) REFERENCES product_catalog(product_key)",
+      "CHECK (((provider IS NULL) OR (provider = ANY (ARRAY['divina_sandbox'::text, 'stripe_test'::text, 'google_play_test'::text, 'app_store_test'::text]))))",
+      "CHECK ((status = ANY (ARRAY['pending'::text, 'paid'::text, 'refunded'::text, 'revoked'::text, 'disputed'::text, 'failed'::text])))",
+      "FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE"
+    ],
+    "simulator_privileges": {
+      "anon_execute": false,
+      "authenticated_execute": false
+    },
+    "financial_client_writes": 0
+  },
+  "issues": {
+    "issues": [
+      {
+        "id": "auth_leaked_password_protection",
+        "title": "Leaked Password Protection Disabled",
+        "description": "Leaked password protection is currently disabled.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "auth_leaked_password_protection",
+            "resource": {
+              "type": "auth",
+              "name": "Auth",
+              "schema": null
+            },
+            "detail": "Supabase Auth prevents the use of compromised passwords by checking against HaveIBeenPwned.org. Enable this feature to enhance security.",
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "id": "authenticated_security_definer_function_executable",
+        "title": "Signed-In Users Can Execute SECURITY DEFINER Function",
+        "description": "Detects `SECURITY DEFINER` functions that are callable by signed-in users. Revoke `EXECUTE`, switch the function to `SECURITY INVOKER`, or move it out of your exposed API schema if signed-in users should not call it.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable",
+        "affected_count": 2,
+        "affected": [
+          {
+            "id": "authenticated_security_definer_function_executable_public_account_access_is_active_v201_",
+            "resource": {
+              "type": "function",
+              "name": "account_access_is_active_v201()",
+              "schema": "public"
+            },
+            "detail": "Function `public.account_access_is_active_v201()` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/account_access_is_active_v201`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+            "severity": "warning"
+          },
+          {
+            "id": "authenticated_security_definer_function_executable_public_account_control_v201_",
+            "resource": {
+              "type": "function",
+              "name": "account_control_v201()",
+              "schema": "public"
+            },
+            "detail": "Function `public.account_control_v201()` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/account_control_v201`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+            "severity": "warning"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ]
+  },
+  "notes": [
+    "Sem leitura de textos privados ou dados individuais de clientes.",
+    "Consulta de privilégios não substitui teste ponta a ponta com usuários distintos.",
+    "Nenhuma alteração de esquema nem migração aplicada nesta continuidade.",
+    "Totais aproximados de linhas retornados por list_tables não foram usados para inferir clientes ou vendas."
+  ]
+}

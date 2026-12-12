@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-12-12T16:45:29.756Z",
+  "environment": "staging",
+  "sourceBackupsVerified": true,
+  "noRealCharge": true,
+  "deployments": [
+    {
+      "id": "8bfb79bc-1e67-4cef-8ac0-b29cb79f1515",
+      "slug": "orb-skins-purchase-start",
+      "name": "orb-skins-purchase-start",
+      "status": "ACTIVE",
+      "version": 4,
+      "created_at": 1787955063468,
+      "updated_at": 1797093829617,
+      "verify_jwt": true,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_8bfb79bc-1e67-4cef-8ac0-b29cb79f1515_4/source/index.ts",
+      "ezbr_sha256": "a2e37189a9e8af97b5933b82c6ce7e3a812ac030dc3cada84d579466c735afbd"
+    },
+    {
+      "id": "ead2614d-52d7-4697-87a7-0ee422cdb611",
+      "slug": "orb-skins-stripe-webhook",
+      "name": "orb-skins-stripe-webhook",
+      "status": "ACTIVE",
+      "version": 3,
+      "created_at": 1787955087904,
+      "updated_at": 1797093831399,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_kyphdsamyygavmkzyezr_ead2614d-52d7-4697-87a7-0ee422cdb611_3/source/index.ts",
+      "ezbr_sha256": "77c83d37792fc04b53d250b7180c82d0754267ee765b096a7503e43ef9de6fd5"
+    }
+  ],
+  "httpChecks": [
+    {
+      "name": "webhook-get",
+      "response": "{\"received\":false,\"code\":\"METHOD_NOT_ALLOWED\"}\nHTTP:405\n"
+    },
+    {
+      "name": "webhook-unsigned",
+      "response": "{\"received\":false,\"code\":\"STRIPE_TEST_NOT_CONFIGURED\"}\nHTTP:503\n"
+    },
+    {
+      "name": "checkout-unauthenticated",
+      "response": "{\"code\":\"UNAUTHORIZED_NO_AUTH_HEADER\",\"message\":\"Missing authorization header\"}\nHTTP:401\n"
+    }
+  ],
+  "limitations": [
+    "Checkout de tarot não implementado por estes endpoints de skins.",
+    "Chaves e assinatura de webhook de teste não configuradas; fluxo ponta a ponta não testado.",
+    "Nenhuma cobrança real autorizada por esta implantação."
+  ]
+}
