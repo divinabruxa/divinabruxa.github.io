@@ -2,6 +2,8 @@
 
 Atualização: a reativação e a implantação de duas funções de testes foram executadas diretamente. Consulte `IMPERIO-CONTINUACAO-20261212.md` antes das instruções históricas abaixo. Não é necessária instalação manual para essas ações.
 
+**Continuidade dos testes Stripe:** foi provisionado um sandbox temporário independente e cinco verificações da API passaram. Veja `IMPERIO-STRIPE-SANDBOX.md`. Esse ambiente não está vinculado à conta real e não ativa vendas.
+
 ## Estado desta versão
 
 Auditoria estática, backup, catálogo proposto e correções candidatas. **Não é loja em produção, não desbloqueia leituras pagas e não altera os produtos Stripe existentes.** A primeira versão comercial ainda depende da conclusão da auditoria operacional e da integração/testes ponta a ponta.

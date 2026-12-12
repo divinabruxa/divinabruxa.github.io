@@ -1,0 +1,62 @@
+{
+  "observedAt": "2026-12-12T17:04:54.619Z",
+  "environment": "temporary_stripe_sandbox",
+  "accountId": "acct_1UlscYPxkupolTGY",
+  "expiresAt": "2026-12-19",
+  "linkedToExistingDivinaBruxaAccount": false,
+  "requiresClaim": true,
+  "cliVersion": "1.56.3",
+  "cases": [
+    {
+      "name": "payment_intent_approved",
+      "passed": true,
+      "providerObjectId": "pi_3UlthuPxkupolTGY0hasL2dE",
+      "amountCents": 290,
+      "currency": "brl",
+      "livemode": false
+    },
+    {
+      "name": "identical_request_reuses_payment_intent",
+      "passed": true,
+      "providerObjectId": "pi_3UlthuPxkupolTGY0hasL2dE",
+      "livemode": false
+    },
+    {
+      "name": "test_refund_succeeded",
+      "passed": true,
+      "providerObjectId": "re_3UlthuPxkupolTGY0HNqnadw",
+      "amountCents": 290,
+      "currency": "brl",
+      "livemode": false,
+      "modeVerifiedUsing": "associated_charge.livemode"
+    },
+    {
+      "name": "test_decline_rejected",
+      "passed": true,
+      "providerObjectId": "pi_3Ultj3PxkupolTGY01KbYOk4",
+      "errorCode": "card_declined",
+      "livemode": false
+    },
+    {
+      "name": "hosted_checkout_created_but_not_paid",
+      "passed": true,
+      "providerObjectId": "cs_test_a0ngHKipc3gwr6bXtq9T66y5JbUSvCjGjoAlvyvEEhQMDTIDTmuV3eXDQ5",
+      "amountCents": 290,
+      "currency": "brl",
+      "status": "open",
+      "paymentStatus": "unpaid",
+      "livemode": false
+    }
+  ],
+  "allPassed": true,
+  "realMoneyMoved": false,
+  "readingsOrCreditsGranted": false,
+  "supabaseWebhookConfigured": false,
+  "hostedCheckoutCompleted": false,
+  "limitations": [
+    "PaymentIntent e reembolso são testes separados do Checkout hospedado.",
+    "O teste visual parou por falha de foco da ferramenta do navegador; nenhum formulário foi submetido.",
+    "Não valida entrega paga, RLS, assinatura recorrente, Pix real, webhook em Supabase ou recuperação de leitura.",
+    "Sandbox temporário expira se não for vinculado; não é conta comercial em produção."
+  ]
+}

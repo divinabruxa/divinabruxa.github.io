@@ -2,6 +2,8 @@
 
 Data: 12/12/2026. Escopo: reativação no plano atual, auditoria de permissões e implantação das correções dos endpoints de testes existentes.
 
+**Atualização posterior dos testes Stripe:** o desenvolvimento ganhou um sandbox temporário sem login no painel, com cinco verificações externas concluídas. Veja `IMPERIO-STRIPE-SANDBOX.md`; as observações deste relatório preservam a verificação anterior do backend.
+
 ## Entregue e verificado
 
 1. Reativação do projeto `divina-bruxa-staging` solicitada pela API e confirmada com estado `ACTIVE_HEALTHY`. Organização no plano **free**, sem upgrade ou contratação.
